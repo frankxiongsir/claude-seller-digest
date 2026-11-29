@@ -1,0 +1,48 @@
+{
+ "day": "2026-11-28",
+ "since": "2026-11-22",
+ "n": 21,
+ "min": 138,
+ "med": 290,
+ "max": 449,
+ "headline": "没有一家保封号",
+ "top": [
+  {
+   "price": 138,
+   "from": false,
+   "level": "unstated",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 230,
+   "from": false,
+   "level": "unstated",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 238,
+   "from": false,
+   "level": "first_login",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 250,
+   "from": false,
+   "level": "first_login",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 252,
+   "from": false,
+   "level": "first_login",
+   "risk": "mid",
+   "conflict": true
+  }
+ ],
+ "line1": "3 家<em>只保首登</em>：能登录一次就算交付，之后被封不管。",
+ "line2": "最贵的标到 <em>¥449</em>，是最低价的 3.3 倍；21 家说法前后矛盾。"
+}
