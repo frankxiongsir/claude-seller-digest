@@ -1,0 +1,82 @@
+{
+  "title": "Claude 公开卖家帖每日汇总",
+  "post_date_et": "2026-11-29",
+  "window": {
+    "label": "ET natural day 2026-11-29 00:00–2026-11-30 00:00",
+    "start_et": "2026-11-29 00:00 ET",
+    "end_et": "2026-11-30 00:00 ET",
+    "start_utc": "2026-11-29T05:00:00Z",
+    "end_utc": "2026-11-30T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "type": "daily_digest",
+  "status": "pending",
+  "fetched_at_et": "2026-11-30 09:20–09:23 ET",
+  "verified_at_et": "评论 2026-11-30 09:29 ET；落地页 2026-11-30 09:29–09:32 ET 只读 webFetch（执行环境网络）。本次未做浏览器复查。catfk.com/shop/asi 第一次正文为空，第二次返回 500；www.16688.store/goods/G92423815、www.16688.store/shop/S291091、www.16688.com.cn/shop/S744042 正文为空；chejiu.vip 商品目录未加载（显示“正在读取商品与支付方式”）；www.Oicai.cn 仅见首页总则，商品表为“请选择左侧分类”；hypeai.cc Pro 商品页标题写已售罄且明确不质保封号；WhiteAI 首页可见价目但未见原帖所写“24 小时内首次登录”条文。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未下单。评论检索多数会话仍返回 next_token，未继续翻页。",
+  "prices_as_of_et": "评论 2026-11-30 09:29 ET；落地页 2026-11-30 09:29–09:32 ET 只读 webFetch（执行环境网络）。本次未做浏览器复查。catfk.com/shop/asi 第一次正文为空，第二次返回 500；www.16688.store/goods/G92423815、www.16688.store/shop/S291091、www.16688.com.cn/shop/S744042 正文为空；chejiu.vip 商品目录未加载（显示“正在读取商品与支付方式”）；www.Oicai.cn 仅见首页总则，商品表为“请选择左侧分类”；hypeai.cc Pro 商品页标题写已售罄且明确不质保封号；WhiteAI 首页可见价目但未见原帖所写“24 小时内首次登录”条文。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未下单。评论检索多数会话仍返回 next_token，未继续翻页。",
+  "comments_at_et": "2026-11-30 09:29 ET",
+  "prepared_at_et": "2026-11-30T09:36:11.225697-05:00",
+  "timezone": "America/New_York (ET, UTC-5)",
+  "post_count": 20,
+  "sort": "impression_count desc, reply_count desc, like_count desc",
+  "notes": "2026-11-29 ET 完整自然日日报。窗口内合格新帖 20 条，已按检索时点互动指标排序归档，未用其他日期凑数。状态为 pending，向用户发送成功后再改为 delivered。互动指标取检索时点，不以评论或落地页复查覆盖。落地页经执行环境网络只读 webFetch，未做浏览器复查。过滤统计：窗口内 708 条新帖（已推荐 ID 命中 0 条，当时已推荐库 344 条），原始命中 969 条、检索 46 页，粗筛卖家帖后经自动与人工排除行业讨论、教程、买家经历、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，实际合格 20 条。",
+  "counts": {
+    "unique_posts_in_window": 708,
+    "already_recommended_in_window": 0,
+    "already_recommended_total_ids": 344,
+    "raw_hits": 969,
+    "search_pages": 46,
+    "rough_ok": 370,
+    "kept_offer": 181,
+    "hist_dupes": 4,
+    "sameday_dupes": 7,
+    "final_candidates": 170,
+    "qualified_pending": 20,
+    "qualified": 20
+  },
+  "queries": [
+    {
+      "query": "Claude (质保封号 OR 封号包赔 OR 封号退款 OR 按天退款 OR 封号就赔 OR 秒封退款 OR 封号包换 OR 不成功退款) -is:retweet",
+      "pages": 5,
+      "hits": 77,
+      "note": "5 页，最后一页 0 条，窗口已穷尽"
+    },
+    {
+      "query": "Claude (成品号 OR 代充 OR 出号 OR 补货 OR 现货 OR 开号 OR 稳定号) -is:retweet",
+      "pages": 20,
+      "hits": 446,
+      "note": "20 页，最后一页 0 条，窗口已穷尽"
+    },
+    {
+      "query": "Claude (KYC OR 门户验证 OR 过k OR 过K OR Portal) (退款 OR 质保 OR 包过 OR 秒过 OR 验证 OR 代过) -is:retweet",
+      "pages": 10,
+      "hits": 205,
+      "note": "10 页，最后一页 0 条，窗口已穷尽"
+    },
+    {
+      "query": "Claude (出售 OR 卖号 OR 账号) (Pro OR Max OR Ultra OR 成品 OR 代充) -is:retweet",
+      "pages": 11,
+      "hits": 241,
+      "note": "11 页，最后一页 0 条，窗口已穷尽"
+    }
+  ],
+  "tool": "connectors/x search_posts_all",
+  "files": [
+    "digest.md",
+    "Claude卖家帖日报_2026-11-29_ET.md",
+    "posts.json",
+    "metadata.json",
+    "day.json",
+    "verification.md",
+    "verification.json",
+    "digest-verification.md",
+    "digest-verification.json"
+  ],
+  "metrics_note": "互动指标取检索时点 2026-11-30 09:20–09:23 ET，不以随后复查覆盖。",
+  "github_sync": {
+    "status": "pending",
+    "repo": "https://github.com/frankxiongsir/claude-seller-digest",
+    "target": "https://github.com/frankxiongsir/claude-seller-digest",
+    "branch": "main"
+  }
+}
