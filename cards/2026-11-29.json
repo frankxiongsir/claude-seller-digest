@@ -1,0 +1,48 @@
+{
+ "day": "2026-11-29",
+ "since": "2026-11-23",
+ "n": 20,
+ "min": 135,
+ "med": 310,
+ "max": 450,
+ "headline": "没有一家保封号",
+ "top": [
+  {
+   "price": 135,
+   "from": false,
+   "level": "instant_refund",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 138,
+   "from": false,
+   "level": "unstated",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 179.52,
+   "from": true,
+   "level": "no_ban",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 230,
+   "from": false,
+   "level": "unstated",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 250,
+   "from": false,
+   "level": "first_login",
+   "risk": "high",
+   "conflict": true
+  }
+ ],
+ "line1": "1 家<em>秒封/KYC 失败可退</em>：只管交付当下，用着被封不管。",
+ "line2": "最贵的标到 <em>¥450</em>，是最低价的 3.3 倍；20 家说法前后矛盾。"
+}
