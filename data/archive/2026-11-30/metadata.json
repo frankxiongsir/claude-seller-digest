@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-01T09:40:00-05:00",
   "fetched_at_et": "2026-12-01 09:13–09:20 ET",
   "verified_at_et": "评论 2026-12-01 09:23 ET（第 20 条 09:27 ET）；落地页 2026-12-01 09:24–09:27 ET 只读 webFetch 与 curl（执行环境网络），未做浏览器复查。www.16688.store / 16688.store 三个店铺页与 memai.vip 正文为空（前端壳页）；wzyp.cn 返回 WAF 验证页；onlyai.pro 商品表为「请选择左侧分类」；shop.ccapi.us 本次未见 Claude 商品；TG 链接只读公开预览，未加群。aika.yokpon.com 价目由 HTML aria-label 读取。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未注册、未下单、未联系卖家。评论检索多数会话仍返回 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-01 09:23 ET（第 20 条 09:27 ET）；落地页 2026-12-01 09:24–09:27 ET 只读 webFetch 与 curl（执行环境网络），未做浏览器复查。www.16688.store / 16688.store 三个店铺页与 memai.vip 正文为空（前端壳页）；wzyp.cn 返回 WAF 验证页；onlyai.pro 商品表为「请选择左侧分类」；shop.ccapi.us 本次未见 Claude 商品；TG 链接只读公开预览，未加群。aika.yokpon.com 价目由 HTML aria-label 读取。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未注册、未下单、未联系卖家。评论检索多数会话仍返回 next_token，未继续翻页。",
@@ -20,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-11-30 ET 完整自然日日报。窗口内合格新帖 20 条，按检索时点互动指标排序，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。互动指标取检索时点 2026-12-01 09:13–09:20 ET，不以评论或落地页复查覆盖。过滤统计：原始命中 1234 条、检索 56 页，窗口内去重 880 条（已推荐 ID 命中 0 条，当时已推荐库 364 条）；粗筛 466 条，自动卖家意图筛选 279 条，同卖家与历史相似去重后 198 条候选；人工逐条排除行业讨论、教程、买家经历、销售日记、抽奖、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，实际合格 20 条。",
+  "notes": "2026-11-30 ET 完整自然日日报。窗口内合格新帖 20 条，按检索时点互动指标排序，未用其他日期凑数。已于 2026-12-01 09:40 ET 在聊天中完整交付。互动指标取检索时点 2026-12-01 09:13–09:20 ET，不以评论或落地页复查覆盖。过滤统计：原始命中 1234 条、检索 56 页，窗口内去重 880 条（已推荐 ID 命中 0 条，当时已推荐库 364 条）；粗筛 466 条，自动卖家意图筛选 279 条，同卖家与历史相似去重后 198 条候选；人工逐条排除行业讨论、教程、买家经历、销售日记、抽奖、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，实际合格 20 条。",
   "counts": {
     "unique_posts_in_window": 880,
     "already_recommended_in_window": 0,
