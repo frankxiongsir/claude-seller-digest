@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-02T09:38:00-05:00",
   "fetched_at_et": "2026-12-02 09:11–09:19 ET",
   "verified_at_et": "评论 2026-12-02 09:21 ET；落地页 2026-12-02 09:22–09:26 ET 只读 curl 与 webFetch（执行环境网络），未做浏览器复查。16688.store 三个页面为前端壳页无正文；wzyp.cn 返回 WAF 验证页；loranai.top/item/762 与 ccshop.space/item/597 返回「该商品暂未上架」；nanbei.ka8.ai 返回 403；ok589.com 返回 500；hongyuhub、zzaibox、mianbaoshuai、nanbei-ai、onlyai 卡网只见店铺总则，商品表未加载；TG 链接只读公开预览，未加群。sibus.app 服务条款版本为 2026-12-02.1（抓取日），未必等于发帖当日版本。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未注册、未下单、未联系卖家。评论检索多数会话仍返回 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-02 09:21 ET；落地页 2026-12-02 09:22–09:26 ET 只读 curl 与 webFetch（执行环境网络），未做浏览器复查。16688.store 三个页面为前端壳页无正文；wzyp.cn 返回 WAF 验证页；loranai.top/item/762 与 ccshop.space/item/597 返回「该商品暂未上架」；nanbei.ka8.ai 返回 403；ok589.com 返回 500；hongyuhub、zzaibox、mianbaoshuai、nanbei-ai、onlyai 卡网只见店铺总则，商品表未加载；TG 链接只读公开预览，未加群。sibus.app 服务条款版本为 2026-12-02.1（抓取日），未必等于发帖当日版本。落地页条款为本次访问所见，不代表发帖当日页面。未登录、未注册、未下单、未联系卖家。评论检索多数会话仍返回 next_token，未继续翻页。",
@@ -20,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-01 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。互动指标取检索时点 2026-12-02 09:11–09:19 ET，不以评论或落地页复查覆盖。过滤统计：原始命中 1519 条、检索 66 页，窗口内去重 1070 条（已推荐 ID 命中 0 条，当时已推荐库 384 条）；粗筛 587 条，自动卖家意图筛选 305 条，同卖家与历史相似去重后 208 条候选；人工逐条排除行业讨论、教程、买家经历、销售日记、抽奖、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
+  "notes": "2026-12-01 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-02 09:38 ET 在聊天中完整交付。互动指标取检索时点 2026-12-02 09:11–09:19 ET，不以评论或落地页复查覆盖。过滤统计：原始命中 1519 条、检索 66 页，窗口内去重 1070 条（已推荐 ID 命中 0 条，当时已推荐库 384 条）；粗筛 587 条，自动卖家意图筛选 305 条，同卖家与历史相似去重后 208 条候选；人工逐条排除行业讨论、教程、买家经历、销售日记、抽奖、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
   "counts": {
     "unique_posts_in_window": 1070,
     "already_recommended_in_window": 0,
