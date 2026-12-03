@@ -10,17 +10,17 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-03T09:48:00-05:00",
   "fetched_at_et": "2026-12-03 09:20–09:31 ET",
   "verified_at_et": "评论 2026-12-03 09:27–09:30 ET（每帖 conversation_id 首页最多 25 条）；落地页 2026-12-03 09:2x–09:3x ET 只读 curl，未做浏览器复查。whiteaishop.com 请求失败/500；haoyue.ai、shierai.top、gaobudongai.com、catfk.com 为前端壳页无商品表；wzyp.cn 返回 WAF 验证页；aixiaodian.vip 只见店铺总则；hypeai.cc 商品页全文可读；hellomy.vip 首页与 xiaoxun-ai.vercel.app meta 可读；TG 链接未访问；未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。评论检索多数会话仍返回 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-03 09:27–09:30 ET（每帖 conversation_id 首页最多 25 条）；落地页 2026-12-03 09:2x–09:3x ET 只读 curl，未做浏览器复查。whiteaishop.com 请求失败/500；haoyue.ai、shierai.top、gaobudongai.com、catfk.com 为前端壳页无商品表；wzyp.cn 返回 WAF 验证页；aixiaodian.vip 只见店铺总则；hypeai.cc 商品页全文可读；hellomy.vip 首页与 xiaoxun-ai.vercel.app meta 可读；TG 链接未访问；未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。评论检索多数会话仍返回 next_token，未继续翻页。",
   "comments_at_et": "2026-12-03 09:27–09:30 ET",
-  "prepared_at_et": "2026-12-03T09:36:33-05:00",
+  "prepared_at_et": "2026-12-03T09:48:25-05:00",
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-02 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。搜索页检索 2026-12-03 09:20 ET 前后，入选帖指标与全文取 2026-12-03 09:27–09:31 ET 的 get_posts_by_ids，不以随后复查覆盖。过滤统计：原始命中 1392 条、检索 63 页（含 4 个空页确认），窗口内去重 1048 条（已推荐 ID 命中 0 条，当时已推荐库 404 条）；粗筛 551 条，自动卖家意图筛选 249 条，同卖家与历史相似去重后 192 条候选；再人工回看浏览量 ≥700 的候选与被自动筛掉的高浏览帖，排除行业讨论、教程、买家经历、销售日记、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
+  "notes": "2026-12-02 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-03T09:48:00-05:00 完整交付，已追加 recommended.json。搜索页检索 2026-12-03 09:20 ET 前后，入选帖指标与全文取 2026-12-03 09:27–09:31 ET 的 get_posts_by_ids，不以随后复查覆盖。过滤统计：原始命中 1392 条、检索 63 页（含 4 个空页确认），窗口内去重 1048 条（已推荐 ID 命中 0 条，当时已推荐库 404 条）；粗筛 551 条，自动卖家意图筛选 249 条，同卖家与历史相似去重后 192 条候选；再人工回看浏览量 ≥700 的候选与被自动筛掉的高浏览帖，排除行业讨论、教程、买家经历、销售日记、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
   "counts": {
     "unique_posts_in_window": 1048,
     "already_recommended_in_window": 0,
@@ -82,8 +82,9 @@
     "posts_without_external_shop_link": 11
   },
   "github_sync": {
-    "status": "pending",
+    "status": "synced",
     "repo": "https://github.com/frankxiongsir/claude-seller-digest",
-    "branch": "main"
+    "branch": "main",
+    "archive_commit": "b4d7ed2df3f47a45a67e4be4146dcbdd86ad3653"
   }
 }

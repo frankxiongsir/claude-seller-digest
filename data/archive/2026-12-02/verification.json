@@ -187,7 +187,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra 现货",
-          "category": "ultra",
+          "category": "max20",
           "amount": null
         }
       ]
@@ -404,7 +404,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra 美区成品号（直降）",
-          "category": "ultra",
+          "category": "max20",
           "amount": null
         }
       ]
@@ -859,7 +859,7 @@
         {
           "source": "原帖",
           "product": "Claude Max 美区免 K 成品号（降价）",
-          "category": "max",
+          "category": "other",
           "amount": null
         }
       ]
@@ -976,7 +976,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra / CC Max20 美区免 K 成品号",
-          "category": "ultra",
+          "category": "max20",
           "amount": 2200,
           "currency": "CNY",
           "currency_assumed": true
@@ -1250,7 +1250,7 @@
         {
           "source": "原帖",
           "product": "Claude Max（域名邮箱）",
-          "category": "max",
+          "category": "other",
           "amount": 1520,
           "currency": "CNY",
           "currency_assumed": true
@@ -1258,7 +1258,7 @@
         {
           "source": "原帖",
           "product": "Claude Max（账号密码）",
-          "category": "max",
+          "category": "other",
           "amount": 1350,
           "currency": "CNY",
           "currency_assumed": true
@@ -1266,7 +1266,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra（域名邮箱）",
-          "category": "ultra",
+          "category": "max20",
           "amount": 2650,
           "currency": "CNY",
           "currency_assumed": true
@@ -1274,7 +1274,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra（账号密码）",
-          "category": "ultra",
+          "category": "max20",
           "amount": 2400,
           "currency": "CNY",
           "currency_assumed": true

@@ -61,8 +61,8 @@
       "label": "day.json"
     }
   ],
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-03T09:48:00-05:00",
   "posts": [
     {
       "n": 1,
