@@ -1114,7 +1114,7 @@
         {
           "source": "原帖",
           "product": "Claude Max 美区免 K 成品号（降价）",
-          "category": "max5",
+          "category": "other",
           "amount": null
         }
       ],
@@ -1640,7 +1640,7 @@
         {
           "source": "原帖",
           "product": "Claude Max（域名邮箱）",
-          "category": "max5",
+          "category": "other",
           "amount": 1520,
           "currency": "CNY",
           "currency_assumed": true
@@ -1648,7 +1648,7 @@
         {
           "source": "原帖",
           "product": "Claude Max（账号密码）",
-          "category": "max5",
+          "category": "other",
           "amount": 1350,
           "currency": "CNY",
           "currency_assumed": true
