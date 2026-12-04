@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-04T09:39:00-05:00",
   "fetched_at_et": "2026-12-04 09:14–09:25 ET",
   "verified_at_et": "评论 2026-12-04 09:22 ET（每帖 conversation_id 首页最多 25 条）；落地页 2026-12-04 09:23–09:26 ET 只读 curl，未做浏览器复查。loranai.top 商品页（item/46、item/127）与 hypeai.cc 商品页全文可读；aiking88.store、ai1hc.com 只见店铺总则；xingchenai.store、whiteaishop.com 返回 HTTP 500；soon.ka8.ai 返回 403；wzyp.cn 返回 WAF 验证页；16688.com.cn/16688.store 为前端壳页无商品表；其余帖无外部商品页或 t.co 链接未展开；TG 链接未访问；未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。评论检索多数会话仍返回 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-04 09:22 ET（每帖 conversation_id 首页最多 25 条）；落地页 2026-12-04 09:23–09:26 ET 只读 curl，未做浏览器复查。loranai.top 商品页（item/46、item/127）与 hypeai.cc 商品页全文可读；aiking88.store、ai1hc.com 只见店铺总则；xingchenai.store、whiteaishop.com 返回 HTTP 500；soon.ka8.ai 返回 403；wzyp.cn 返回 WAF 验证页；16688.com.cn/16688.store 为前端壳页无商品表；其余帖无外部商品页或 t.co 链接未展开；TG 链接未访问；未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。评论检索多数会话仍返回 next_token，未继续翻页。",
@@ -20,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-03 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。搜索页检索 2026-12-04 09:14–09:20 ET，入选帖指标与全文取 2026-12-04 09:21–09:25 ET 的 get_posts_by_ids，不以随后复查覆盖。过滤统计：原始命中 1303 条、检索 77 页（含空页确认），窗口内去重 975 条（已推荐 ID 命中 0 条，当时已推荐库 424 条）；粗筛 495 条，自动卖家意图筛选 240 条，同卖家与历史相似去重后 182 条候选；再人工回看浏览量 ≥150 的候选与被自动筛掉的高浏览帖，排除行业讨论、教程、买家经历、销售日记、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
+  "notes": "2026-12-03 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-04T09:39:00-05:00 完整交付，已追加 recommended.json。搜索页检索 2026-12-04 09:14–09:20 ET，入选帖指标与全文取 2026-12-04 09:21–09:25 ET 的 get_posts_by_ids，不以随后复查覆盖。过滤统计：原始命中 1303 条、检索 77 页（含空页确认），窗口内去重 975 条（已推荐 ID 命中 0 条，当时已推荐库 424 条）；粗筛 495 条，自动卖家意图筛选 240 条，同卖家与历史相似去重后 182 条候选；再人工回看浏览量 ≥150 的候选与被自动筛掉的高浏览帖，排除行业讨论、教程、买家经历、销售日记、非 Claude 商品、API 中转及与历史已推荐实质重复的广告后，合格且进入前 20 的 20 条。",
   "counts": {
     "unique_posts_in_window": 975,
     "already_recommended_in_window": 0,
@@ -62,6 +62,14 @@
       "note": "同样按 6 小时切片翻页（5+11+3+5 页；11–17 切片出现多个 0 条但仍带 next_token 的页，继续翻到无 next_token），窗口已穷尽"
     }
   ],
+  "manual_exclusion_examples": [
+    "@vc0jt 2128401194481774609（浏览 23408，仅「史上最划算的代充网站」一句加 yc5.xyz 链接）：同店同链接已在 11-17/11-20/11-26 已推荐帖出现，本帖无新价格或条款，按实质重复排除。@loi_jinli 2128649819111731516（38930）、@wei_xiao65473 2128418941509001502（20399）为招行万事达卡/订阅教程；@Jackson77li、@CryptoJHK、@ai_chuhai、@NoraBestAI、@gaobudongai 2128379476052791473 等高浏览帖为行业评论、传闻、教程，均不是卖家服务帖；@kevinsims3087 2128453443077705777（6252）为抽奖名单。",
+    "@PpGg1414559 2128671487737606425（浏览 1081，同日 21:03 ET 调价说明）：与已入选 2128665274232799384 为同一批调价，按同日重复排除；@258Aria 2128651498485850266（681）：价目表正文与 @PpGg1414559 2128448391105626284 逐行相同，按重复排除（未推断两账号关系）。",
+    "@baofuzailushang 2128392918918672549（2215）与 2128684719336460722（1015）：KYC 95/门户 185、秒封与不通过包退，与 11-29 已推荐帖同价同条款，按实质重复排除；@FateZzoo 2128456968394457459（3200）：persona 80/portal 138，与 12-02 已推荐 2128178941919949184 同文；@MingXiang652521 2128378765608964156（3186）等约 10 条「先过审、后付款」模板：与 12-02 已推荐 2128188274665738669 无新价格或条款；@bHodVVkxT278630 2128503860872568987（1967）：与 11-29 已推荐店铺帖同类且条款更少；@wangweiaigg 2128694156663070882（365）：与 12-01 已推荐「免 k 成品号」帖同类；@r86HlbZz7xPUAQe 2128653962035474465（637）：与 11-23 已推荐帖同店同条款；@edk_ns39964 等 43 条与历史已推荐同文，自动历史去重命中。",
+    "@20060702zyl 2128461209158701323（2970）：帖文被截断，Claude 仅「环境配置方案（34 页）¥12.5」教程文档，不是账号或代充；@gaobudongai 2128363415941038469（2224）、@wzznoejackmu9k1 2128473228968640777（2068）、@qwewqe11aq 2128467563042763105（1896）为销售日记/出货日报，无价格或条款；@tunogya 2128665148588241378（842）为同行辩论帖，声明不提供 KYC；@yangjerry666 2128405231927267694（2611）与 @ikai_freedom01 2128497177341427861（4424）为求货/求合作；@KeKeYa88 2128684634238304684（2499）为卡网禁售通知；@lixf888、@dingxiaopi、@nic0203、@octopusaia 等为提醒、经验、教程帖。",
+    "排名第 20 名之后、浏览较低但含售后条款的合格帖（浏览为搜索页读数，未逐条核查评论/落地页）：@jiahaovodf 2128361980646055963（约 168，「Pro/Max/Ultra 质保封号，一人一机一号，若封号可以补号或按剩余天数退还，全都不用过 KYC」）、@jiajinchen6 2128480835712258421（约 158，KYC 80、不过退款）、@GgTh9396 2128406846952374554（约 142，日区手工号「保二次过K、保首登、保订阅」）、@warrendyz 2128537953811206165（约 138，首登质保）、@rudyxdot 2128556126769943014（约 124，KYC「10 分钟内封禁退款」Persona 90/Portal 170）、@momoming88 2128670624121798692（约 100，越南 Pro ¥329、首登+30 天订阅质保）、@Anthonvvila 2128361676244418576（约 98，门户验证「账户秒封退款」）；按浏览规则未进入前 20，也未改写入选。",
+    "入选帖中第 12 条 @assumeSi、第 17 条 @realai1hc、第 20 条 @skysmilectx 等只有一句广告或批发宣传，无价格与条款，因窗口内浏览较高的合格帖不足而入选（均如实标「未核实」），不是因为条款更好。"
+  ],
   "tool": "x search_posts_all（公共 X 读取，max_results 请求 100 但单次最多返回 25；按 6 小时切片翻页；入选帖用 get_posts_by_ids 取全文）",
   "files": [
     "digest.md",
@@ -70,7 +78,8 @@
     "metadata.json",
     "verification.md",
     "verification.json",
-    "day.json"
+    "day.json",
+    "pending_recommended.json"
   ],
   "metrics_note": "互动指标取 2026-12-04 09:21–09:25 ET 的 get_posts_by_ids 读数，不以随后复查覆盖。",
   "verification_coverage": {
@@ -81,8 +90,15 @@
     "posts_without_external_shop_link": 8
   },
   "github_sync": {
-    "status": "pending",
+    "status": "pushed_pending",
     "repo": "https://github.com/frankxiongsir/claude-seller-digest",
-    "branch": "main"
+    "branch": "main",
+    "commit": "f9de399cfa57b7a037b564b9ddad0e2d5e210e39",
+    "commit_url": "https://github.com/frankxiongsir/claude-seller-digest/commit/f9de399cfa57b7a037b564b9ddad0e2d5e210e39",
+    "parent": "078cbb51469fec2233cc617f3870e2fc8318882e",
+    "later_card_commit": "5eb4e7dab4e7d9a7e45ca396f7a9e41b85b25001",
+    "remote_verified_at_et": "2026-12-04 (after cloud agent run)",
+    "feed_check": "passed",
+    "vercel": "READY"
   }
 }
