@@ -1,0 +1,48 @@
+{
+ "day": "2026-12-03",
+ "since": "2026-11-27",
+ "n": 36,
+ "min": 45,
+ "med": 290,
+ "max": 459,
+ "headline": "只有 1 家自称封号包赔",
+ "top": [
+  {
+   "price": 45,
+   "from": false,
+   "level": "ban_claim",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 119,
+   "from": false,
+   "level": "first_login",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 126,
+   "from": false,
+   "level": "no_ban",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 135,
+   "from": false,
+   "level": "instant_refund",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 136,
+   "from": false,
+   "level": "no_ban",
+   "risk": "high",
+   "conflict": true
+  }
+ ],
+ "line1": "2 家<em>明确不保封号</em>：写明了封号不售后。",
+ "line2": "最贵的标到 <em>¥459</em>，是最低价的 10.2 倍；30 家说法前后矛盾。"
+}
