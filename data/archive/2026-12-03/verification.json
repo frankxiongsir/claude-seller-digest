@@ -1,0 +1,1233 @@
+[
+  {
+    "rank": 1,
+    "id": "2128448391105626284",
+    "url": "https://x.com/PpGg1414559/status/2128448391105626284",
+    "handle": "PpGg1414559",
+    "conclusion": "价目表帖，Claude 为 iOS 官方直充，不是封号质保：商品页明写封号不属于质保、掉订阅不退，仅在没开通成功时提供 Apple ID 让买家自行尝试退款（成功后扣 40 元/15%）。第三方有一条第一人称负面自述（退款纠纷），均未核实成交。",
+    "service": "LORAN AI 多品类价目表（零售/代理价），Claude 部分：Pro 月卡 131r、Max 5x 760r（官方直充/iOS 订阅到你自己的号，不是成品号）",
+    "terms_as_written": "原帖只写「多规格的只写了现在对得上的那一档，其他档、质保和库存都以商品页为准，别只看帖子下单」；Claude 行没有质保或退款条款",
+    "key_gap": "原帖不含 Claude 的售后条款；条款只能在商品页读到：Claude 直充没开通成功时只给 Apple ID 让买家自己找苹果退款、成功后扣 40 元；掉订阅不退、账号被封「不属于质保」",
+    "warranty_level": "no_ban",
+    "warranty_note": "原帖未写 Claude 售后；商品页 loranai.top/item/46 与 /item/127 明确写「账号被封禁不属于质保」「会员期间掉订阅没有办法退款」。",
+    "evidence": {
+      "seller_post": "原帖：整张价目表，Claude 两行（Pro 月卡 131r、Max 5x 760r）；「多规格的只写了现在对得上的那一档，其他档、质保和库存都以商品页为准」。帖子开头是对另一卖家的辱骂性言辞，不属于条款。以上为卖家自述。",
+      "seller_comment": "已抓取的最新 25 条回复中没有作者回复；回复总数 107，仅读最新一页。",
+      "landing": {
+        "url": "https://loranai.top/item/46",
+        "price": "Pro 官方直充月卡 ¥126（页面显示 0 库存、预订发货）；Max 5x ¥750／20x ¥1460（/item/127，库存「所剩无几」、可预订）",
+        "terms": "2026-12-04 09:23 ET 只读：Pro 直充页写「给你自己的 Claude 账号充值（iOS，欧洲随机地区），不是成品号」「风控很严，也有小概率不到账」「唯一的售后：没开通成功时给你苹果 ID，不保证能给，让你自己尝试退款」「会员期间掉订阅，没有办法退款」「账号被封禁不属于质保」，苹果退款到账后每笔扣 40 元；账号须 2026-09-15 前注册且已过 KYC。Max 页写「充 Claude 5x/20x 相当于赌博：11 月 14–17 日销出 60 单，最终不到账 12 例，其中 9 个 Apple ID 退款成功，其余退款的 Apple ID 被封」，不到账或掉订阅只提供 Apple ID，退款成功扣 15%，「账号被封禁不属于质保」。已提交的卡密算已使用。"
+      },
+      "third_party": [
+        {
+          "handle": "Token_lin",
+          "url": "https://x.com/Token_lin/status/2128760887293157853",
+          "created_at_et": "2026-12-04 02:58 ET",
+          "quote": "我买了他一个苹果充值Claude 结果充值失败 退款和他扯皮了五天 苹果账号封之前我已经提交退款申请了，最后账号封了 不给退款 真TM的恶心",
+          "note": "第一人称负面自述，称买过该卖家的苹果充值 Claude 失败后退款纠纷；与商品页「苹果 ID 被封则不再处理」规则方向一致，但交易本身未核实",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "longtengznd8",
+          "url": "https://x.com/longtengznd8/status/2128789771174715422",
+          "created_at_et": "2026-12-04 04:53 ET",
+          "quote": "这就是一个骗子平台吧，看到很多人说买了不发货的 也不退款",
+          "note": "转述「很多人说」，无自己的订单信息",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "SevNox7",
+          "url": "https://x.com/SevNox7/status/2128842832865812494",
+          "created_at_et": "2026-12-04 08:24 ET",
+          "quote": "我特么看见零售卖105的，都啥心态啊，挣点渣银子不够担风险的",
+          "note": "称见到别处零售价 105，未说明商品，未核实",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 月卡（官方直充）",
+          "category": "pro",
+          "amount": 131,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max 5x（官方订阅）",
+          "category": "max5",
+          "amount": 760,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "Claude Pro 官方直充月卡（当前）",
+          "category": "pro",
+          "amount": 126,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "Claude MAX 5x iOS 官方订阅（当前）",
+          "category": "max5",
+          "amount": 750,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "原帖零售价 Claude Pro 131 元，商品页当天已调为 126 元（同作者当晚 20:38 另帖也写 126），属调价，不是矛盾；但商品页当时显示 0 库存/预订。",
+      "同一卖家的另一条帖（2128355265787637793）自称「封号也不管」，与本帖一致，没有任何页面承诺封号赔付。"
+    ],
+    "missing": [
+      "回复 107 条仅读最新 25 条，更早回复未读。",
+      "原帖 Claude 行没有质保、退款文字，需读商品页才知道范围；商品页为 2026-12-04 所见，发帖时点未必相同。",
+      "@Token_lin 称的订单号、截图未见。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET：已见最新 25 条（回复总数 107），仍有 next_token；商品页 loranai.top/item/46、/item/127 只读 curl 成功。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/PpGg1414559/status/2128448391105626284",
+      "https://x.com/Token_lin/status/2128760887293157853",
+      "https://x.com/longtengznd8/status/2128789771174715422",
+      "https://x.com/SevNox7/status/2128842832865812494",
+      "https://loranai.top/item/46"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 2,
+    "id": "2128403823609975051",
+    "url": "https://x.com/KeKeYa88/status/2128403823609975051",
+    "handle": "KeKeYa88",
+    "conclusion": "未核实且不是现行封号质保：帖子叙述作者过去的质保封号业务，作者在评论里确认该业务正在调整；可买的成品号未写任何封号条款。「退款7w」为自述。",
+    "service": "Claude 成品号小店（美区 20x 有现货）；帖子主体讲作者此前的「Claude 质保封号」业务（经连坐后缩小 team 规模、客户主动多付费）并称在制定新规则",
+    "terms_as_written": "原帖：「Claude质保封号退款 我的客户居然不要？！」「我的Claude质保封号经过连坐后 最近重新开业 把team人数锐减」「最坏最坏的结果也就是再给大家退一次款」「在制定新规则期间 急需Claude的朋友也可以在我的小店购买成品号…20x美区有现货」；未写质保天数、赔付方式、成品号的售后",
+    "key_gap": "标题自称「质保封号退款」，但作者在评论里写「目前质保封号还在调整业务」，帖中卖的成品号没有写任何封号售后；「退款7w」为作者自述，无凭证",
+    "warranty_level": "unstated",
+    "warranty_note": "原帖讲的是此前的质保封号业务和新规则制定中；当前可买的成品号没有写质保。评论中作者明确「质保封号还在调整业务」。不能把它认定为现行封号质保。",
+    "evidence": {
+      "seller_post": "原帖：作者称客户不要「质保封号退款」、反而一次性转三个月费用，业务因连坐缩小 team、有人「蒸馏」搞事，「敢退款7w的商家」；制定新规则期间可买成品号，美区 20x 有现货。附图 5 张（图内文字未解析）、链接 12-01 旧帖。以上为卖家自述。",
+      "seller_comment": "作者在评论回复 @yangw273195（问「现在pro成品号还有质保封号的吗」）：「目前质保封号还在调整业务～我们的成品号也不错哟」（12-03 23:10 ET）。",
+      "landing": null,
+      "third_party": [
+        {
+          "handle": "yangw273195",
+          "url": "https://x.com/yangw273195/status/2128698408080961622",
+          "created_at_et": "2026-12-03 22:50 ET",
+          "quote": "现在pro成品号还有质保封号的吗",
+          "note": "买家询问，答案见卖家评论：质保封号还在调整",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "adgaiiiiilllll",
+          "url": "https://x.com/adgaiiiiilllll/status/2128408374803083490",
+          "created_at_et": "2026-12-03 03:37 ET",
+          "quote": "上电视了 鸭哥的信誉还是很棒的  新的订阅模式搞快搞快😂",
+          "note": "旁观者的称赞，未写具体成交或赔付",
+          "sentiment": "positive"
+        },
+        {
+          "handle": "ProdipK14557870",
+          "url": "https://x.com/ProdipK14557870/status/2128501602449584460",
+          "created_at_et": "2026-12-03 09:48 ET",
+          "quote": "提供 Claude KYC 认证服务，成功率 80% 以上 ... 办理 Claude KYC 需提供您的 Session Key",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 20x 成品号（美区，现货）",
+          "category": "max20",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [
+      "标题称「质保封号退款」，作者本人评论称该业务「还在调整」；帖中成品号无售后文字。"
+    ],
+    "missing": [
+      "现行成品号的价格、质保、退款条款未见。",
+      "链接的 12-01 旧帖不在本日窗口，未并入。",
+      "附图文字未解析；评论 7 条仍有 next_token。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 7 条（含作者 2 条回复、1 条其他商家广告），仍有 next_token；帖内无外部商品页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/KeKeYa88/status/2128403823609975051",
+      "https://x.com/yangw273195/status/2128698408080961622",
+      "https://x.com/adgaiiiiilllll/status/2128408374803083490",
+      "https://x.com/ProdipK14557870/status/2128501602449584460"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 3,
+    "id": "2128542053143650533",
+    "url": "https://x.com/WhiteAi66/status/2128542053143650533",
+    "handle": "WhiteAi66",
+    "conclusion": "未核实：只有「质保之内退款不墨迹」一句，质保范围未定义；买家问「被封是否包售后」在已抓取范围内未见答复。不能当作封号质保。",
+    "service": "WhiteAI 开放代理（9.9 元限时成为代理参与分润，支持 API 接入），背景是 Claude 成品号 200 多单交付",
+    "terms_as_written": "原帖：「只要是质保之内，退款绝对不墨迹，我们赔得起，也心甘情愿赔」；未写质保天数、范围（首登/订阅/封号）与退款方式",
+    "key_gap": "「质保之内」的范围没有定义；帖子本身是招代理，不是商品价格页；商品页打不开",
+    "warranty_level": "unstated",
+    "warranty_note": "只有「质保之内退款不墨迹」一句，质保天数与是否覆盖封号均未写。",
+    "evidence": {
+      "seller_post": "原帖：「经过两百多单 Claude 成品号的交付」，供应链「从人工交付发展到现货交付」，「只要是质保之内，退款绝对不墨迹」，限时 9.9 元成为代理参与订单分润并支持 API 接入；附 1 张图、网站 whiteaishop.com。以上为卖家自述。",
+      "seller_comment": "作者在评论回复 @zfy6868（问交付是否一条龙开箱即用）：「对的哦，邮箱，配置教程，和修改密码教程，上号教程」；对另一位问利润的回复为「返」。",
+      "landing": {
+        "url": "http://whiteaishop.com",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：http:// 返回 HTTP 500，未读到商品页与条款"
+      },
+      "third_party": [
+        {
+          "handle": "Kongfangzi1",
+          "url": "https://x.com/Kongfangzi1/status/2128692366307733893",
+          "created_at_et": "2026-12-03 22:26 ET",
+          "quote": "你这里卖出去的账号如果被封了，包售后吗？",
+          "note": "买家提问；在已抓取范围内没有看到作者对封号售后的答复",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "WhiteAI 代理（限时）",
+          "category": "other",
+          "amount": 9.9,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "质保天数与覆盖范围（首登/订阅/封号）。",
+      "Claude 成品号的价格与现行商品页（网站 500）。",
+      "「两百多单」无交叉证据。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 9 条（含作者 4 条回复），仍有 next_token；商品页无法读取。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/WhiteAi66/status/2128542053143650533",
+      "https://x.com/Kongfangzi1/status/2128692366307733893",
+      "http://whiteaishop.com"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 4,
+    "id": "2128487060059406592",
+    "url": "https://x.com/KeKeYa88/status/2128487060059406592",
+    "handle": "KeKeYa88",
+    "conclusion": "未核实：原帖无价格与售后，作者评论明确免 k 号「不带续」；86 份和 1 例跳 k 为自述。",
+    "service": "美区 Claude 免 K Pro 成品号（自动发货，走量），称累计卖出 86 份",
+    "terms_as_written": "原帖：「累计卖了86份啦 目前只有一个人反馈出现了跳k的情况 还是很稳定的」「走量的模式 薄利多销 毕竟自动发货」；无质保、退款条款",
+    "key_gap": "「只有一个人反馈跳 k」是作者自述的反馈统计，无法交叉；作者在评论承认「免k的我们不带续」",
+    "warranty_level": "unstated",
+    "warranty_note": "原帖与评论都没有质保/退款条款；评论写「这个免k的我们不带续」（不续费）。",
+    "evidence": {
+      "seller_post": "原帖：美区 Claude 免 k Pro 成品号销量最好，累计 86 份，仅 1 人反馈跳 k；自动发货，薄利多销；附 16688 卡网商品链接与 3 个 t.co 链接。以上为卖家自述。",
+      "seller_comment": "作者评论：「可以你自己续 这个免k的我们不带续」（回复 @weibeidong 问能否续费）、「毕竟走量价格」。",
+      "landing": {
+        "url": "https://www.16688.com.cn/goods/G74324765",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：返回 1970 字节的前端壳页（无商品表与条款正文）"
+      },
+      "third_party": [
+        {
+          "handle": "cxjwin",
+          "url": "https://x.com/cxjwin/status/2128497992185651685",
+          "created_at_et": "2026-12-03 09:34 ET",
+          "quote": "这价格还不错",
+          "note": "未写价格和是否购买",
+          "sentiment": "positive"
+        },
+        {
+          "handle": "nothing2sa94371",
+          "url": "https://x.com/nothing2sa94371/status/2128769974848414161",
+          "created_at_et": "2026-12-04 03:34 ET",
+          "quote": "有人成功续费上没？",
+          "note": "提问，无答复",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "ProdipK14557870",
+          "url": "https://x.com/ProdipK14557870/status/2128502560084697235",
+          "created_at_et": "2026-12-03 09:52 ET",
+          "quote": "提供 Claude KYC 认证服务，成功率 80% 以上 ...",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "美区 Claude 免 K Pro 成品号",
+          "category": "pro",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "价格、质保、退款条款；「86 份」「1 人跳 k」无独立证据。",
+      "16688 商品页读不到正文。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 11 条（含作者 4 条回复），仍有 next_token；商品页只见壳页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/KeKeYa88/status/2128487060059406592",
+      "https://x.com/cxjwin/status/2128497992185651685",
+      "https://x.com/nothing2sa94371/status/2128769974848414161",
+      "https://x.com/ProdipK14557870/status/2128502560084697235",
+      "https://www.16688.com.cn/goods/G74324765"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 5,
+    "id": "2128355265787637793",
+    "url": "https://x.com/PpGg1414559/status/2128355265787637793",
+    "handle": "PpGg1414559",
+    "conclusion": "已核对：原帖与商品页一致，明确不保封号、不保掉订阅，唯一售后是给 Apple ID 让买家自行尝试退款（成功后扣 40 元；Max 扣 15%）。本条不是封号质保。",
+    "service": "Claude 官方直充 Pro 月卡 131r（充到买家自己的号，iOS 渠道、欧洲随机地区，非成品号）；Max 5x/20x 760r/1488r",
+    "terms_as_written": "原帖：「会员期间掉了没法退，封号也不管。不到账只给你苹果 ID，你自己去跟苹果退，不保证能退，ID 还可能被封；退成功后每笔扣 40r 手续费」；「Max…上次一批 60 单，最终有 12 单不到账」",
+    "key_gap": "这是一条把风险说在前面的帖子：明确不保封号、不保掉订阅，唯一售后是给 Apple ID 让买家自行尝试退款；账号须 2026-09-15 前注册且已过 KYC",
+    "warranty_level": "no_ban",
+    "warranty_note": "原帖「封号也不管」「会员期间掉了没法退」，商品页同样写「账号被封禁不属于质保」。",
+    "evidence": {
+      "seller_post": "原帖：「Claude 官方直充，不是稳的」，Pro 月卡 131r 已售 1800+，iOS 渠道、欧洲随机地区、不是成品号；风控严，条件符合也有小概率不到账；会员期间掉了不退，封号不管；不到账只给 Apple ID，退成功每笔扣 40r；号须 2026-09-15 前注册、已过 KYC；Max 5x/20x 760r/1488r，称上次 60 单有 12 单不到账。以上为卖家自述。",
+      "seller_comment": "作者评论只有一个表情回复（@gongmi45r3）；无补充条款。",
+      "landing": {
+        "url": "https://loranai.top/item/46",
+        "price": "Pro 官方直充月卡 ¥126（0 库存/预订）；Max 5x ¥750／20x ¥1460（/item/127）",
+        "terms": "2026-12-04 09:23 ET 只读：与原帖一致，并写明「本商品唯一的质保：没开通成功时，给你苹果 ID 让你尝试退款，不保证能给…无其他任何售后」「账号被封禁不属于质保」「卡密提交一次就算已使用，只按 ✅ 处理」；Max 页退款成功扣 15%（帖中未写，帖里 Max 部分未提这一比例）。"
+      },
+      "third_party": [
+        {
+          "handle": "gongmi45r3",
+          "url": "https://x.com/gongmi45r3/status/2128400918685372593",
+          "created_at_et": "2026-12-03 03:08 ET",
+          "quote": "确实是很低的价格了，131是目前看到最低的哈",
+          "note": "价格评论，未说明是否购买",
+          "sentiment": "positive"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 官方直充月卡",
+          "category": "pro",
+          "amount": 131,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max 5x",
+          "category": "max5",
+          "amount": 760,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max 20x",
+          "category": "max20",
+          "amount": 1488,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "Claude Pro 直充（当前）",
+          "category": "pro",
+          "amount": 126,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "原帖 Max 5x 760/20x 1488，商品页当前 750/1460，属调价。",
+      "商品页 Max 部分写退款成功扣 15%，原帖只写 Pro 扣 40r。"
+    ],
+    "missing": [
+      "评论仅 3 条，无买家成交/退款反馈。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 3 条（含作者 2 条），仍有 next_token；商品页 item/46、item/127 只读 curl 成功。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/PpGg1414559/status/2128355265787637793",
+      "https://x.com/gongmi45r3/status/2128400918685372593",
+      "https://loranai.top/item/46"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 6,
+    "id": "2128665274232799384",
+    "url": "https://x.com/PpGg1414559/status/2128665274232799384",
+    "handle": "PpGg1414559",
+    "conclusion": "已核对价格；封号不属于质保，只在不到账/掉订阅时提供 Apple ID 自行尝试退款。有第三方第一人称负面自述（退款纠纷），未核实。",
+    "service": "LORAN AI 当日调价价目表（Claude 部分：Pro 官方直充月卡 126、MAX iOS 官方订阅 5x 750／20x 1460，即将售罄）",
+    "terms_as_written": "原帖 Claude 行：「Pro 官方直充月卡：126」「MAX iOS 官方订阅：5x 750，20x 1460，即将售罄」；无 Claude 质保/退款文字（同帖 GPT/Gemini 行有各自质保说明，不适用于 Claude）",
+    "key_gap": "价格与商品页当前价一致；帖中「质保全程」等字样属于 GPT/Gemini 商品，不能套用到 Claude",
+    "warranty_level": "no_ban",
+    "warranty_note": "帖内 Claude 行未写售后；商品页写「账号被封禁不属于质保」。同作者 12-03 00:06 帖写「封号也不管」。",
+    "evidence": {
+      "seller_post": "原帖：回复另一卖家的价格战言论，附整张价目表；Claude：Pro 官方直充月卡 126，MAX iOS 官方订阅 5x 750、20x 1460（即将售罄）。同作者 21:03 ET 另有调价说明帖（2128671487737606425，浏览约 1081），内容为同批调价，本日按同日重复未单列。以上为卖家自述。",
+      "seller_comment": "已抓取的 3 条回复中没有作者回复。",
+      "landing": {
+        "url": "https://loranai.top/item/127",
+        "price": "Max 5x ¥750／20x ¥1460；Pro 直充 ¥126（/item/46）",
+        "terms": "2026-12-04 09:23 ET 只读：与上一条相同——Max 页写「账号被封禁不属于质保」，不到账/掉订阅只提供 Apple ID 自行尝试退款、成功后扣 15%；Pro 页写「会员期间掉订阅没有办法退款」。"
+      },
+      "third_party": [
+        {
+          "handle": "Token_lin",
+          "url": "https://x.com/Token_lin/status/2128793845823676824",
+          "created_at_et": "2026-12-04 05:09 ET",
+          "quote": "大哥 我也有料 Claude充值失败不给退款 AppleID封之前申请退款 结果账号登不进去了 给苹果客服打电话 客户明确说已经退款完成了",
+          "note": "第一人称负面自述（与同作者在首条价目表帖下的评论一致），称 Claude 充值失败后退款纠纷；未核实",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "258Aria",
+          "url": "https://x.com/258Aria/status/2128740303180091859",
+          "created_at_et": "2026-12-04 01:36 ET",
+          "quote": "你们两个笑死兄弟了，越骂越有热度我都想加入了",
+          "note": "旁观调侃",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 官方直充月卡",
+          "category": "pro",
+          "amount": 126,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude MAX iOS 5x",
+          "category": "max5",
+          "amount": 750,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude MAX iOS 20x",
+          "category": "max20",
+          "amount": 1460,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "Claude Pro 直充",
+          "category": "pro",
+          "amount": 126,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "Claude MAX 5x / 20x",
+          "category": "max5",
+          "amount": 750,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "同帖里 GPT/Gemini 行写有「质保全程」，Claude 行与商品页都没有封号质保。"
+    ],
+    "missing": [
+      "回复仅 3 条；@Token_lin 称的订单与截图未见。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 3 条，仍有 next_token；商品页只读 curl 成功。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/PpGg1414559/status/2128665274232799384",
+      "https://x.com/Token_lin/status/2128793845823676824",
+      "https://x.com/258Aria/status/2128740303180091859",
+      "https://loranai.top/item/127"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 7,
+    "id": "2128388466073575578",
+    "url": "https://x.com/Hypewangyolo/status/2128388466073575578",
+    "handle": "Hypewangyolo",
+    "conclusion": "已核对价格；条款为「验证不通过/验证通过后 5 分钟内秒封」全额退，商品页明确 5 分钟后封号不退。不保后期封号。",
+    "service": "Claude KYC 认证代办（普通 KYC / Portal 门户 KYC），限时特价",
+    "terms_as_written": "原帖：「秒封全额退款」「选了国家可多次退出重进，刷出国家选项」「建议别用刚注册就弹 K 的号试」；未写后期封号如何处理",
+    "key_gap": "帖子只写「秒封全额退款」，商品页限定：验证通过后 5 分钟内秒封才全额退，5 分钟后封号不算在内、不予退款；未通过也全额退。属只保验证成功/秒封，不保后期封号",
+    "warranty_level": "instant_refund",
+    "warranty_note": "只涵盖验证不通过与验证通过后 5 分钟内秒封；5 分钟后封号不算在内。不保后期封号。",
+    "evidence": {
+      "seller_post": "原帖：Claude KYC 限时特价，普通 ¥80（代理 ¥70）、门户 ¥150（代理 ¥140），秒封全额退款；选了国家可多次退出重进；建议别用刚注册就弹 K 的号试。以上为卖家自述。",
+      "seller_comment": "作者在已抓取评论中无回复。",
+      "landing": {
+        "url": "https://hypeai.cc/p/catalog-claude-kyc-1",
+        "price": "韩国路线 ¥80（原 ¥150）；门户 Portal ¥150（原 ¥250）；促销截止 2026-12-10 14:28",
+        "terms": "2026-12-04 09:23 ET 只读：标题「Claude KYC 认证服务（成功率极高，秒封和未通过全额退款）」；正文「秒封全额退款（限验证通过后 5 分钟内）；通过 5 分钟后如果封号不算在内，不予以退款」「未通过或认证通过后 5 分钟内秒封均全额退款，超过 5 分钟后封号不算在内」；门户验证需 UU 远程、保持在线，否则「造成的问题我们均不处理」；已选了国家的号不要下单。商品页另有 5.x 手续费等支付说明（支付宝 +6.8%）。"
+      },
+      "third_party": [
+        {
+          "handle": "ProdipK14557870",
+          "url": "https://x.com/ProdipK14557870/status/2128501528596209804",
+          "created_at_et": "2026-12-03 09:48 ET",
+          "quote": "提供 Claude KYC 认证服务，成功率 80% 以上 ...",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "dongfangjibai39",
+          "url": "https://x.com/dongfangjibai39/status/2128719769516015803",
+          "created_at_et": "2026-12-04 00:15 ET",
+          "quote": "Claude越南🇻🇳， 手搓账号，单人单卡独立Ip， 日产50+ 合作可私信或加Tg",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 普通 KYC",
+          "category": "kyc",
+          "amount": 80,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude 门户 KYC",
+          "category": "kyc",
+          "amount": 150,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "KYC 韩国路线（促销价）",
+          "category": "kyc",
+          "amount": 80,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "商品页",
+          "product": "KYC 门户 Portal（促销价）",
+          "category": "kyc",
+          "amount": 150,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "原帖「秒封全额退款」未写时限，商品页限定为通过后 5 分钟内；与同卖家 11-22 帖「认证后秒封只收 5% 手续费」相比，退款条款已变（现为全额）。"
+    ],
+    "missing": [
+      "未见第一人称买家成交或退款反馈；「代理价」商品页需登录，未核实。",
+      "「成功率极高」无统计。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 3 条（全为广告），仍有 next_token；商品页全文可读。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/Hypewangyolo/status/2128388466073575578",
+      "https://x.com/ProdipK14557870/status/2128501528596209804",
+      "https://x.com/dongfangjibai39/status/2128719769516015803",
+      "https://hypeai.cc/p/catalog-claude-kyc-1"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 8,
+    "id": "2128694504337084592",
+    "url": "https://x.com/zhemu_ai/status/2128694504337084592",
+    "handle": "zhemu_ai",
+    "conclusion": "未核实：Claude 行只给价格（Pro 直充 151、MAX 800 起），无售后条款；「封号订阅都管」仅限 ChatGPT 行。",
+    "service": "AI 会员代充小店自我介绍价目（ChatGPT 为主；Claude：Pro 直充 151、MAX 800 起）",
+    "terms_as_written": "原帖 Claude 行：「Pro 直充 151」「MAX 800 起，即将售罄，手慢无」；质保字样（「质保全程，封号订阅都管」）只出现在 ChatGPT Plus 成品号行",
+    "key_gap": "帖中「封号订阅都管」只写在 ChatGPT 行，不能套用到 Claude；Claude 行没有任何售后条款",
+    "warranty_level": "unstated",
+    "warranty_note": "Claude 行未写质保；「质保全程，封号订阅都管」属 ChatGPT Plus 成品号。",
+    "evidence": {
+      "seller_post": "原帖：业余做「二道贩子」AI 会员代充；ChatGPT Plus 成品号 59（质保全程，封号订阅都管）、Gemini 代开 3 个月 8 块（掉了没售后）；Claude Pro 直充 151、MAX 800 起；自动发货，USDT/支付宝，有代理入口。以上为卖家自述。",
+      "seller_comment": "作者只在评论里回复寒暄，无条款补充。",
+      "landing": {
+        "url": "https://aiking88.store/",
+        "price": null,
+        "terms": "2026-12-04 09:23 ET 只读：只见店铺总则——「售后需提供订单号+商品名称+问题截图」「已查看、兑换或使用的商品，售后规则以商品页面说明为准」「本站所售会员渠道充值服务，主要面向海外用户…暂不支持中国大陆地区用户购买或使用」；商品列表为前端渲染，未读到 Claude 商品页。"
+      },
+      "third_party": [
+        {
+          "handle": "RomanempireHoly",
+          "url": "https://x.com/RomanempireHoly/status/2128776011139690747",
+          "created_at_et": "2026-12-04 03:58 ET",
+          "quote": "店都能自己上夜班了，老板还得打白班",
+          "note": "调侃，与条款无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 直充",
+          "category": "pro",
+          "amount": 151,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude MAX（起）",
+          "category": "max5",
+          "amount": 800,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "店铺总则写「暂不支持中国大陆地区用户购买或使用」，与帖子面向代充用户的口径需买家自行确认（未核实实际执行）。"
+    ],
+    "missing": [
+      "Claude 商品页的现行价格、售后与退款规则未读到。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 7 条（含作者 3 条寒暄），仍有 next_token；落地页仅店铺总则。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/zhemu_ai/status/2128694504337084592",
+      "https://x.com/RomanempireHoly/status/2128776011139690747",
+      "https://aiking88.store/"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 9,
+    "id": "2128480451111387266",
+    "url": "https://x.com/mrchenweilai/status/2128480451111387266",
+    "handle": "mrchenweilai",
+    "conclusion": "未核实：只有「全程质保」宣传语，买家问封号退款，作者答「放心，有客服」，无任何具体条款。",
+    "service": "GPT、Claude、Gemini 会员代充网站推广（带链接）",
+    "terms_as_written": "原帖：「价格透明｜快速到账｜全程质保」「绝无套路」；未写 Claude 的具体商品、质保天数、范围",
+    "key_gap": "「全程质保」没有定义范围；商品页 403",
+    "warranty_level": "unstated",
+    "warranty_note": "只有「全程质保」四个字，未定义覆盖首登、订阅或封号。",
+    "evidence": {
+      "seller_post": "原帖：「全网最优惠 AI 会员代充」，GPT、Claude、Gemini 热门会员，「价格透明｜快速到账｜全程质保」；附网站 soon.ka8.ai。以上为卖家自述。",
+      "seller_comment": "作者对 @NiceDocx（问「封了后退款么？质保多久呢?」）回复：「这个放心。里面有客服。问好感觉可以就下单」，未给质保天数或封号条款。",
+      "landing": {
+        "url": "https://soon.ka8.ai",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：HTTP 403 Forbidden（nginx），未读到页面"
+      },
+      "third_party": [
+        {
+          "handle": "NiceDocx",
+          "url": "https://x.com/NiceDocx/status/2128679854879178832",
+          "created_at_et": "2026-12-03 21:36 ET",
+          "quote": "封了后退款么？质保多久呢?咨询一下哈",
+          "note": "买家提问；作者答「这个放心。里面有客服」，未写条款",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "NearPump",
+          "url": "https://x.com/NearPump/status/2128750618487726133",
+          "created_at_et": "2026-12-04 02:17 ET",
+          "quote": "你们的服务真的可靠吗？这种代充方式会不会导致账户被封啊？我有点担心安全性问题。",
+          "note": "提问",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 会员代充",
+          "category": "pro",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "质保天数、范围；Claude 商品与价格；商品页。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 11 条（含作者 3 条回复），仍有 next_token；商品页 403。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/mrchenweilai/status/2128480451111387266",
+      "https://x.com/NiceDocx/status/2128679854879178832",
+      "https://x.com/NearPump/status/2128750618487726133",
+      "https://soon.ka8.ai"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 10,
+    "id": "2128438086191169543",
+    "url": "https://x.com/risingjerrys8/status/2128438086191169543",
+    "handle": "risingjerrys8",
+    "conclusion": "未核实：质保项列到首登与订阅，没有封号条款；价格 Pro 300/Max 1200/Ultra 2200 为自述；不能说成封号质保。",
+    "service": "美区免 KYC Claude 成品号（Pro / Max / Ultra），附 AI 客服售后",
+    "terms_as_written": "原帖：「质保首登、质保订阅、质保美区iOS免KYC账户、质保独享使用、质保美国ISP、质保环境部署、质保专人海底捞式服务」，「只要你消费了，和产品相关的问题全部给你解决」；没有写「质保封号」或封号赔付",
+    "key_gap": "质保项列表里没有封号；「和产品相关的问题全部给你解决」是口头承诺，未定义；「RSI 专属 AI 客服」的能力为作者自述",
+    "warranty_level": "first_login",
+    "warranty_note": "质保项为首登、订阅、美区 iOS 免 KYC 账户、独享、美国 ISP、环境部署、专人服务；未写封号赔付或退款。",
+    "evidence": {
+      "seller_post": "原帖：之前客户已开始续费；列出七项「质保」；Pro 300、Max 1200、Ultra 2200；设计了「RSI 专属 AI 客服」；联系方式在主页（TG/QQ）。以上为卖家自述。",
+      "seller_comment": "已抓取评论中作者无回复。",
+      "landing": null,
+      "third_party": [
+        {
+          "handle": "WillsonMa1",
+          "url": "https://x.com/WillsonMa1/status/2128550862150947309",
+          "created_at_et": "2026-12-03 13:04 ET",
+          "quote": "天天这么放炮。不如数据留口袋里揣着自己看着舒服了才真叫续费第一",
+          "note": "对「续费」说法的质疑，非买家自述",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "dongfangjibai39",
+          "url": "https://x.com/dongfangjibai39/status/2128713321105039632",
+          "created_at_et": "2026-12-03 23:49 ET",
+          "quote": "Claude越南🇻🇳， 手搓账号，单人单卡独立Ip， 日产50+ ...",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 成品号",
+          "category": "pro",
+          "amount": 300,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max 成品号",
+          "category": "max5",
+          "amount": 1200,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Ultra 成品号",
+          "category": "max20",
+          "amount": 2200,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "「续费」只是卖家自述，无买家证据；与同作者 12-03（已交付日）帖的 Ultra 2200 价格一致，Pro/Max 价格为新增。"
+    ],
+    "missing": [
+      "未写封号处理、换号/退款方式；各质保项的期限未写；主页联系方式未访问。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 3 条，仍有 next_token；帖内无外部商品页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/risingjerrys8/status/2128438086191169543",
+      "https://x.com/WillsonMa1/status/2128550862150947309",
+      "https://x.com/dongfangjibai39/status/2128713321105039632"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 11,
+    "id": "2128538323509813533",
+    "url": "https://x.com/jjjj2087631/status/2128538323509813533",
+    "handle": "jjjj2087631",
+    "conclusion": "未核实：Claude 仅一行 Pro 直充 139 元，无售后；其余是 Gemini/GPT 条款，不能套用。",
+    "service": "每日 AI 价格表（Gemini/GPT/Codex 为主；Claude：Pro 直充月卡 139，充到买家自己号）",
+    "terms_as_written": "原帖 Claude 行只有「Claude Pro 直充月卡 139，充到你自己号上」；无质保、退款条款；Gemini 行写有「质保首登」「掉订阅不补不退」等，不适用 Claude",
+    "key_gap": "Claude 只有一行价格；店铺商品页 500，读不到条款",
+    "warranty_level": "unstated",
+    "warranty_note": "Claude 行未写任何售后。",
+    "evidence": {
+      "seller_post": "原帖：每日 AI 价格表，Gemini 三个月代开 12.9（只保开通，掉订阅不补不退）、Ultra 代开 429–715、GPT Plus 成品 49.9/59.9、Claude Pro 直充月卡 139、Codex 点数、邮箱与接码；附 xingchenai.store 链接与价目图。以上为卖家自述。",
+      "seller_comment": "无评论回复。",
+      "landing": {
+        "url": "http://xingchenai.store",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：HTTP 500，未读到商品页（item/777 为谷歌邮箱）"
+      },
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 直充月卡",
+          "category": "pro",
+          "amount": 139,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "Claude 直充的到账规则、质保与退款（店铺页读不到）。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 1 条（仅原帖自身），仍有 next_token；商品页 500。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/jjjj2087631/status/2128538323509813533",
+      "http://xingchenai.store"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 12,
+    "id": "2128366678203650456",
+    "url": "https://x.com/assumeSi/status/2128366678203650456",
+    "handle": "assumeSi",
+    "conclusion": "未核实：只有一句广告语，无价格基准、无条款；不能把「12 折」「源头」写成价格或保障。",
+    "service": "Claude（Opus 5.5）账号出售，帖内只写「12 折、补货了、A 厂源头」，未写商品形态",
+    "terms_as_written": "原帖只有一句「claude，opus 5.5  12折，补货了，A 厂源头，速来。」及一条指向 12-02 @MinakoOikawa 帖的链接；无质保、退款、封号条款",
+    "key_gap": "措辞与 12-02 已推荐帖 @MinakoOikawa 2128024251475374104（「0.1 折」）相近，且链接指向该帖；本帖没有价格基准、商品形态、交付与售后",
+    "warranty_level": "unstated",
+    "warranty_note": "未写任何售后条款。",
+    "evidence": {
+      "seller_post": "原帖：「claude，opus 5.5  12折，补货了，A 厂源头，速来。」附指向 x.com/MinakoOikawa/status/2128024251475374104 的链接。以上为卖家自述，「A 厂源头」无法交叉核实。",
+      "seller_comment": "无评论回复。",
+      "landing": null,
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 账号（Opus 5.5，12 折）",
+          "category": "pro",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [
+      "帖子措辞与链接的 12-02 帖相近（该帖为「0.1 折」）；本日报只作文字比对，不推断两账号关系。"
+    ],
+    "missing": [
+      "价格基准、商品形态、交付方式、售后与联系方式。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 1 条（仅原帖自身）；帖内链接指向 X 站内帖。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/assumeSi/status/2128366678203650456"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 13,
+    "id": "2128392737162694755",
+    "url": "https://x.com/lang_yu308/status/2128392737162694755",
+    "handle": "lang_yu308",
+    "conclusion": "未核实：Claude 是否有售、价格多少均不明；只写「质保订阅」，不涉及封号。",
+    "service": "AI 代充网站推荐式广告（ChatGPT、Claude 等会员代充，自动发货）",
+    "terms_as_written": "原帖：「支持 ChatGPT、Claude 等AI会员代充,质保订阅!」「自动发货,出厂价」；只写「质保订阅」，没写封号",
+    "key_gap": "「Pro 5x 667」没有标明是哪个产品，不能确认是 Claude；质保仅订阅",
+    "warranty_level": "unstated",
+    "warranty_note": "只写「质保订阅」，未写封号；Claude 具体价格不明。",
+    "evidence": {
+      "seller_post": "原帖：「发现一个价格挺实惠的 AI 充值网站」，支持 ChatGPT、Claude 等 AI 会员代充，质保订阅；GPT Plus 110、Pro 5x 667；自动发货、出厂价；附 16688 卡网链接。以上为发帖者自述，措辞像推荐而非自营，未说明与店铺关系。",
+      "seller_comment": "无作者回复。",
+      "landing": {
+        "url": "https://www.16688.com.cn/shop/S433985",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：返回 1970 字节前端壳页，无商品表与条款"
+      },
+      "third_party": [
+        {
+          "handle": "FeXh6ns",
+          "url": "https://x.com/FeXh6ns/status/2128463522313248787",
+          "created_at_et": "2026-12-03 07:17 ET",
+          "quote": "批发Plus  双质保 43R 月抛 质保28天",
+          "note": "其他商家在评论区打广告，与本帖无关",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Pro 5x（未标明产品）",
+          "category": "other",
+          "amount": 667,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "「Pro 5x」产品不明。"
+    ],
+    "missing": [
+      "Claude 商品、价格、质保天数；商品页。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 2 条，仍有 next_token；商品页壳页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/lang_yu308/status/2128392737162694755",
+      "https://x.com/FeXh6ns/status/2128463522313248787",
+      "https://www.16688.com.cn/shop/S433985"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 14,
+    "id": "2128374799894561134",
+    "url": "https://x.com/JunmoPro/status/2128374799894561134",
+    "handle": "JunmoPro",
+    "conclusion": "未核实：原帖写明 30 天内首次封号免费换号（第二次 30%、第三次不换，组织停用/违规使用除外），属封号换号质保，非退款；无商品页、无买家反馈可交叉。",
+    "service": "Claude Team 套餐成品独立账号（Team Standard ¥299 / Team Premium ¥1299），可选 IP＋环境部署 +¥100",
+    "terms_as_written": "原帖：「30天质保，首次封号免费换」「质保期内，合规使用且组织正常：首次封号：免费更换；第二次封号：收取套餐金额的30%；第三次封号：不再更换」「组织停用及违规使用不适用换号政策」「我们不承诺永不封号」",
+    "key_gap": "是换号而非退款；仅 30 天内；第二次需付 30%；组织停用与「违规使用」排除，违规的界定未写；同时写「成品独立账号交付」，作者在评论里提到「私人车，并非大量开车」，含义未解释",
+    "warranty_level": "ban_claim",
+    "warranty_note": "30 天内首次封号免费换号，第二次收 30%，第三次不换；组织停用与违规使用除外。是封号换号质保，不是退款，也不是封号赔付。",
+    "evidence": {
+      "seller_post": "原帖：Claude Team 299 元起，两档（Standard 5 小时额度为 Pro 的 1.25 倍；Premium 6.25 倍、含「Fable」权益），成品独立账号、可开发票；30 天质保、首次封号免费换、第二次收 30%、第三次不换；组织停用及违规使用不适用；IP＋环境一条龙另 100 元；私信咨询。以上为卖家自述。",
+      "seller_comment": "作者评论：对 @jiangbuxi 问是否接代理答「接的，有量可谈，可定制车」；对 @VNNMFXIe8m22399 问「没站点吗？」答「暂时没上，私人车，并非大量开车」（12-04 08:54 ET）。",
+      "landing": null,
+      "third_party": [
+        {
+          "handle": "VNNMFXIe8m22399",
+          "url": "https://x.com/VNNMFXIe8m22399/status/2128444344004989306",
+          "created_at_et": "2026-12-03 06:00 ET",
+          "quote": "没站点吗？",
+          "note": "提问，作者答暂无站点",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "benpaodewali",
+          "url": "https://x.com/benpaodewali/status/2128697483102675088",
+          "created_at_et": "2026-12-03 22:46 ET",
+          "quote": "怎么联系呀",
+          "note": "提问，作者答「看图」",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Team Standard",
+          "category": "teams",
+          "amount": 299,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Team Premium",
+          "category": "teams",
+          "amount": 1299,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "IP＋环境部署（可选）",
+          "category": "other",
+          "amount": 100,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "原帖「成品独立账号」与评论「私人车」措辞需买家自行确认是否为拼车/共享（本日报不作判断）。",
+      "「首次封号免费换」与「组织停用不适用」并存：被组织层面停用时不换。"
+    ],
+    "missing": [
+      "「合规使用」「违规使用」的界定；换号的时限与交付速度；未见商品页或下单入口；第一人称买家反馈未见。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 8 条（含作者 4 条回复），仍有 next_token；帖内无外部商品页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/JunmoPro/status/2128374799894561134",
+      "https://x.com/VNNMFXIe8m22399/status/2128444344004989306",
+      "https://x.com/benpaodewali/status/2128697483102675088"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 15,
+    "id": "2128357723616215072",
+    "url": "https://x.com/du2123hs74/status/2128357723616215072",
+    "handle": "du2123hs74",
+    "conclusion": "未核实：只写「带质保」，范围不明；批发价 220/2000 为自述。",
+    "service": "Claude Pro / Ultra 过 KYC 成品号批发（Pro 一卡一 IP 带质保；Ultra）",
+    "terms_as_written": "原帖：「大量出ccpro过kyc成品号一卡一ip带质保，100个起订220/件 大量出ccultra过kyc成品号2000/件」；「带质保」未写天数与范围",
+    "key_gap": "批发起订量 100 个；质保内容未写；作者在评论里对散户问「卖吗」没有答复",
+    "warranty_level": "unstated",
+    "warranty_note": "「带质保」未定义天数与是否覆盖封号。",
+    "evidence": {
+      "seller_post": "原帖：大量出 cc Pro 过 kyc 成品号（一卡一 IP、带质保）100 个起订 220/件；Ultra 过 kyc 成品号 2000/件。以上为卖家自述。",
+      "seller_comment": "作者只对两位买家回「来了来了」，对散户/续费问题无答复。",
+      "landing": null,
+      "third_party": [
+        {
+          "handle": "alangdegushia",
+          "url": "https://x.com/alangdegushia/status/2128440596859895913",
+          "created_at_et": "2026-12-03 05:45 ET",
+          "quote": "加一下微呗，散户卖吗？能续费不？",
+          "note": "买家提问，已抓取范围无作者答复",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "guochen622",
+          "url": "https://x.com/guochen622/status/2128370246017053069",
+          "created_at_et": "2026-12-03 01:06 ET",
+          "quote": "下午好，加一个吧~(～￣▽￣)～",
+          "note": "想加联系方式，无成交信息",
+          "sentiment": "neutral"
+        }
+      ],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 过 KYC 成品号（100 起订）",
+          "category": "pro",
+          "amount": 220,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Ultra 过 KYC 成品号",
+          "category": "max20",
+          "amount": 2000,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "质保天数与范围；联系方式；商品页。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 4 条（含作者 2 条），仍有 next_token；帖内无外部商品页。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/du2123hs74/status/2128357723616215072",
+      "https://x.com/alangdegushia/status/2128440596859895913",
+      "https://x.com/guochen622/status/2128370246017053069"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 16,
+    "id": "2128711412633485757",
+    "url": "https://x.com/Allinrxw/status/2128711412633485757",
+    "handle": "Allinrxw",
+    "conclusion": "未核实：Claude Max 5x 820 元只写「质保订阅」，不含封号条款；页面读不到。",
+    "service": "AI 商城实时价格清单（ChatGPT/Gemini 为主；Claude：Max 5x 官方正规代充 CDK ¥820）",
+    "terms_as_written": "原帖 Claude 行：「Claude Max 5x 官方正规代充 CDK（高阶 5 倍额度 / 免手续 / 质保订阅，人工代充联系拍）：￥820」；只写质保订阅，没写封号",
+    "key_gap": "Claude 仅一行；同帖其他行有「质保封号」等写法，仅限 ChatGPT 商品；店铺页 WAF 拦截",
+    "warranty_level": "unstated",
+    "warranty_note": "Claude Max 行只写「质保订阅」，未写封号；天数未写。",
+    "evidence": {
+      "seller_post": "原帖：24 小时自动发货价目清单，ChatGPT Plus/Pro、Gemini、Claude Max 5x CDK 820（质保订阅）等；附 wzyp.cn/shop/allin。以上为卖家自述。",
+      "seller_comment": "无评论回复。",
+      "landing": {
+        "url": "https://wzyp.cn/shop/allin",
+        "price": null,
+        "terms": "",
+        "inaccessible": "2026-12-04 09:23 ET 只读 curl：返回 WAF 验证页（CF_APP_WAF），无商品内容"
+      },
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Max 5x 官方代充 CDK",
+          "category": "max5",
+          "amount": 820,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "Claude Max 的质保天数、到账规则、退款；商品页。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 0 条回复；商品页被 WAF 拦截。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/Allinrxw/status/2128711412633485757",
+      "https://wzyp.cn/shop/allin"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 17,
+    "id": "2128422316774461543",
+    "url": "https://x.com/realai1hc/status/2128422316774461543",
+    "handle": "realai1hc",
+    "conclusion": "未核实：批发广告，无 Claude 价格与条款；官网只说「质保以商品页为准」。",
+    "service": "AI 会员供货源头/批发（ChatGPT、Claude、Gemini、Grok），面向代充分销",
+    "terms_as_written": "原帖：「闲鱼卖 AI 会员的供货源头…ChatGPT、Claude、Gemini、Grok 批发都能走」；无价格、质保、退款",
+    "key_gap": "未指明 Claude 商品形态；官网总则写「退换与质保以商品页说明为准」，商品列表为前端渲染",
+    "warranty_level": "unstated",
+    "warranty_note": "原帖与官网首页均无具体条款，只说以商品页为准。",
+    "evidence": {
+      "seller_post": "原帖：供货源头来了，「全网中间商好多都是在这拿货」，Claude 等批发都能走，想搞代充的冲；附网站 ai1hc.com。以上为卖家自述，「中间商都在这拿货」无法核实。",
+      "seller_comment": "无评论回复。",
+      "landing": {
+        "url": "https://ai1hc.com/",
+        "price": null,
+        "terms": "2026-12-04 09:25 ET 只读：首页写「本店提供 ChatGPT、Claude、Gemini、Grok 等 AI 工具订阅服务」「退换与质保以商品页说明为准」「代理限时特价专业会员 30 元，尊享会员 88 元」；商品目录为前端渲染，未读到 Claude 商品。"
+      },
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 批发（品类未明）",
+          "category": "pro",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "Claude 商品、价格、质保；「源头」无证据。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，已见 1 条（仅原帖自身）；官网首页可读。未登录、未下单。",
+    "evidence_links": [
+      "https://x.com/realai1hc/status/2128422316774461543",
+      "https://ai1hc.com/"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 18,
+    "id": "2128519980287479879",
+    "url": "https://x.com/RenxiaoETHBTC/status/2128519980287479879",
+    "handle": "RenxiaoETHBTC",
+    "conclusion": "未核实：原帖自称 30 天内封号 100% 退款或换新，属卖家自述且无条件细则、无商品页、无买家印证；不要当成已核实的封号赔付。",
+    "service": "印尼一手 Claude 货源（Ultra / Max / Pro），「特殊的订阅充值方式」，私信 DM",
+    "terms_as_written": "原帖：「30天质保期内若出现封号，支持100%退款或免费换新」「账号极稳」；未写封号认定、退款时限、换号条件；「特殊的订阅充值方式」未解释",
+    "key_gap": "是帖内少数明确写封号退款/换号的条目，但无商品页、无条件细则、无买家反馈；价格单位「U」未说明",
+    "warranty_level": "ban_claim",
+    "warranty_note": "原帖自称 30 天质保期内封号可 100% 退款或免费换新；条件与流程未写，无第三方印证。",
+    "evidence": {
+      "seller_post": "原帖：印尼一手 Claude 货源，因采用「特殊的订阅充值方式」，30 天质保期内封号支持 100% 退款或免费换新；Ultra 260U / Max 150U / Pro 45U；私信 DM。以上为卖家自述。",
+      "seller_comment": "无评论回复（已抓取范围仅原帖自身）。",
+      "landing": null,
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Ultra（U）",
+          "category": "max20",
+          "amount": 260,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max（U）",
+          "category": "max5",
+          "amount": 150,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Pro（U）",
+          "category": "pro",
+          "amount": 45,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ]
+    },
+    "conflicts": [
+      "「账号极稳」与「质保期内封号退款或换新」并存，属卖家自述；无法判断实际封号率。"
+    ],
+    "missing": [
+      "封号认定标准、申请方式、退款时限；价格币种；货源与充值方式细节；买家反馈。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，仅见原帖自身，仍有 next_token；帖内无外部商品页。未联系卖家。",
+    "evidence_links": [
+      "https://x.com/RenxiaoETHBTC/status/2128519980287479879"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 19,
+    "id": "2128558911586529736",
+    "url": "https://x.com/Jackaback123/status/2128558911586529736",
+    "handle": "Jackaback123",
+    "conclusion": "未核实：出现「赔付版本」字样，但没有任何赔付条款、价格或联系方式；不能当作封号赔付。",
+    "service": "面向企业客户的 Claude Ultra「赔付版本」套餐（称自带柬埔寨团队，有外国人做 KYC 与续费）",
+    "terms_as_written": "原帖：「我们只做赔付版本的Claude Ultra套餐，还同时可以这么低的价格」「只接触企业客户」「有一个专属的外国人帮你做KYC和稳定续费」；未写赔付条件、金额、期限",
+    "key_gap": "只出现「赔付版本」一词，赔什么、何时赔、赔多少均未写；价格未给；背景叙述（柬埔寨农场、上千员工）为自述，无法核实",
+    "warranty_level": "unstated",
+    "warranty_note": "「赔付版本」无条款，不能认定为封号赔付。",
+    "evidence": {
+      "seller_post": "原帖：称只做赔付版本的 Claude Ultra、价格低，因自身在柬埔寨有农场和员工、能长期支付与验证；只接企业客户；建议追求稳定的人别买「不质保、来路不明的号」。以上为卖家自述，无法交叉核实。",
+      "seller_comment": "无评论回复。",
+      "landing": null,
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Ultra 套餐（赔付版本）",
+          "category": "max20",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "价格、赔付条件、联系方式、商品页；公司/团队信息无证据。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，仅见原帖自身，仍有 next_token；帖内 t.co 链接未展开、未访问。未联系卖家。",
+    "evidence_links": [
+      "https://x.com/Jackaback123/status/2128558911586529736"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  },
+  {
+    "rank": 20,
+    "id": "2128412622718714103",
+    "url": "https://x.com/skysmilectx/status/2128412622718714103",
+    "handle": "skysmilectx",
+    "conclusion": "未核实：只有「还在做 KYC/门户」一句，无价格与条款。",
+    "service": "Claude KYC 与门户验证代办（称昨天封号潮后仍可做，价格优惠）",
+    "terms_as_written": "原帖：「Claude kyc和门户验证依旧进行中」「价格还能优惠」；无价格、退款、质保条款",
+    "key_gap": "未给价格与秒封/不通过的处理；链接未展开",
+    "warranty_level": "unstated",
+    "warranty_note": "未写任何售后。",
+    "evidence": {
+      "seller_post": "原帖：Claude kyc 和门户验证依旧进行中，经过昨天的封号很多商家做不了，我这依然可以做，价格还能优惠，欢迎咨询（附 t.co 链接）。以上为卖家自述。",
+      "seller_comment": "无评论回复。",
+      "landing": null,
+      "third_party": [],
+      "cross_checked_prices": [
+        {
+          "source": "原帖",
+          "product": "Claude KYC / 门户验证",
+          "category": "kyc",
+          "amount": null
+        }
+      ]
+    },
+    "conflicts": [],
+    "missing": [
+      "价格、退款/质保条款、下单入口；链接目标未访问。"
+    ],
+    "coverage": "评论检索 2026-12-04 09:22 ET，仅见原帖自身，仍有 next_token；帖内 t.co 链接未展开、未访问。未联系卖家。",
+    "evidence_links": [
+      "https://x.com/skysmilectx/status/2128412622718714103"
+    ],
+    "comments_fetched_at_et": "2026-12-04 09:22 ET"
+  }
+]
