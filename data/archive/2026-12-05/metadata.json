@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-06T09:33:57-05:00",
   "fetched_at_et": "检索 2026-12-06 09:11–09:15 ET；入选帖全文与指标 2026-12-06 09:16 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
   "verified_at_et": "评论 2026-12-06 09:17 ET–09:17 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-06 09:17 ET–09:18 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.thop.ng 店铺首页可读；ai-melody.shop、xingchenai.store 只读到店铺总则（商品目录为脚本加载）；zhanghao.today、yc5.xyz、16688.com.cn 商品页为前端壳页无正文；soon.ka8.ai 返回 403；t.me 只读到群预览；mushroomproxies.com 为代理服务注册页；QQ/微信/Telegram 私聊未访问；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论均仍有 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-06 09:17 ET–09:17 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-06 09:17 ET–09:18 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.thop.ng 店铺首页可读；ai-melody.shop、xingchenai.store 只读到店铺总则（商品目录为脚本加载）；zhanghao.today、yc5.xyz、16688.com.cn 商品页为前端壳页无正文；soon.ka8.ai 返回 403；t.me 只读到群预览；mushroomproxies.com 为代理服务注册页；QQ/微信/Telegram 私聊未访问；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论均仍有 next_token，未继续翻页。",
@@ -20,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-05 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。",
+  "notes": "2026-12-05 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-06T09:33:57-05:00 完整交付，已追加 recommended.json。",
   "queries": [
     {
       "id": "q1",
@@ -196,6 +196,21 @@
     "after_sameday_dupe": 161,
     "selected": 20
   },
+  "manual_exclusion_examples": [
+    "@gaobudongai KYC ¥78/门户 ¥138：与 12-04 日报已推荐帖价格条款相同",
+    "@bHodVVkxT278630 越南真人 KYC Max/Ultra 成品号：与 12-04 已推荐帖实质相同",
+    "@portertech 门户/非门户 80/160：与 12-03 已推荐帖价格相同",
+    "@wzznoejackmu9k1 售出第 7 天：价格与 12-02 已推荐帖相同，无新条款",
+    "@MingXiang652521 多条「先过审后付款、不过及秒封全额退」：与历史已推荐帖条款相同",
+    "@vc0jt、@Ai3yl、@mrchenweilai 同文多发：每人只取浏览最高一条",
+    "@kevinsims3087 收号帖、@LaukyLiu 求购：买家帖",
+    "@bangbuilds、@Leviwoyun、@junzpeak、@lbang_2580：支付教程或泛讨论",
+    "@fanfankp、@Su6689、@themianoo：羊毛日报",
+    "@PpGg1414559 ChatGPT 成品号、@fwqgo_com VPS、@zaihexx Muse：非 Claude 商品",
+    "@qwewqe11aq：销售日记",
+    "@xiaoheiwan2026：环境租用服务，非账号/KYC 商品",
+    "@fgwwff（质保+600 封号补）、@Oi_StudioX、@mumu1547 等：合格但浏览量未进前 20"
+  ],
   "verification_coverage": {
     "comments": "每帖 conversation_id 搜索首页最多 25 条（2026-12-06 09:17 ET–09:17 ET）",
     "landing_ok": [
@@ -234,6 +249,15 @@
     "day.json"
   ],
   "github_sync": {
-    "status": "pending"
+    "status": "pushed_pending",
+    "repo": "https://github.com/frankxiongsir/claude-seller-digest",
+    "branch": "main",
+    "commit": "84cbb993b602e0e95e2e6d8b29cbbd8c349cbc95",
+    "commit_url": "https://github.com/frankxiongsir/claude-seller-digest/commit/84cbb993b602e0e95e2e6d8b29cbbd8c349cbc95",
+    "parent": "f21afb8e81686b95ff1006be6694ce1ce9482dcd",
+    "later_card_commit": "a53b7054f0f7926579baecd012500743bf76cad4",
+    "remote_verified_at_et": "2026-12-06 09:35 ET",
+    "feed_check": "passed",
+    "vercel": "READY"
   }
 }
