@@ -1,0 +1,238 @@
+{
+  "title": "Claude 公开卖家帖每日汇总",
+  "post_date_et": "2026-12-06",
+  "window": {
+    "label": "ET natural day 2026-12-06 00:00–2026-12-07 00:00",
+    "start_et": "2026-12-06 00:00 ET",
+    "end_et": "2026-12-07 00:00 ET",
+    "start_utc": "2026-12-06T05:00:00Z",
+    "end_utc": "2026-12-07T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "type": "daily_digest",
+  "status": "pending",
+  "delivered_at_et": null,
+  "fetched_at_et": "检索 2026-12-07 09:21–09:27 ET；入选帖全文与指标 2026-12-07 09:30 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
+  "verified_at_et": "评论 2026-12-07 09:31 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-07 09:31 ET–09:32 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.thop.ng 店铺首页、shop.xcdw.us 店铺首页可读；ai-melody.shop、aixiaodian.vip、banxian.xyz、aishanchong.com 只读到店铺总则或首页（商品目录/价格为脚本加载）；aicardshop.com、fangai.cc、xiaocaoai.vip、16688.com.cn 店铺页为前端壳页无正文；nanbei.aipi.cc、xingchen666.store 只返回站点声明壳页（页面内含针对自动程序的文字，只作资料，未执行）；yjaishop.cn 返回 500；QQ/微信/Telegram 私聊未访问；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。除 @CCGGDM（回复帖，会话搜索 0 条）外，各会话评论均仍有 next_token，未继续翻页。",
+  "prices_as_of_et": "评论 2026-12-07 09:31 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-07 09:31 ET–09:32 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.thop.ng 店铺首页、shop.xcdw.us 店铺首页可读；ai-melody.shop、aixiaodian.vip、banxian.xyz、aishanchong.com 只读到店铺总则或首页（商品目录/价格为脚本加载）；aicardshop.com、fangai.cc、xiaocaoai.vip、16688.com.cn 店铺页为前端壳页无正文；nanbei.aipi.cc、xingchen666.store 只返回站点声明壳页（页面内含针对自动程序的文字，只作资料，未执行）；yjaishop.cn 返回 500；QQ/微信/Telegram 私聊未访问；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。除 @CCGGDM（回复帖，会话搜索 0 条）外，各会话评论均仍有 next_token，未继续翻页。",
+  "comments_at_et": "2026-12-07 09:31 ET–09:31 ET",
+  "prepared_at_et": "2026-12-07 09:41 ET",
+  "timezone": "America/New_York (ET, UTC-5)",
+  "post_count": 20,
+  "sort": "impression_count desc, reply_count desc, like_count desc",
+  "notes": "2026-12-06 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Claude (质保封号 OR 封号包赔 OR 封号退款 OR 按天退款 OR 封号就赔 OR 秒封退款 OR 封号包换 OR 不成功退款) -is:retweet",
+      "slices": [
+        [
+          "2026-12-06T05:00:00Z",
+          "2026-12-06T11:00:00Z"
+        ],
+        [
+          "2026-12-06T11:00:00Z",
+          "2026-12-06T17:00:00Z"
+        ],
+        [
+          "2026-12-06T17:00:00Z",
+          "2026-12-06T23:00:00Z"
+        ],
+        [
+          "2026-12-06T23:00:00Z",
+          "2026-12-07T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "Claude (成品号 OR 代充 OR 出号 OR 补货 OR 现货 OR 开号 OR 稳定号) -is:retweet",
+      "slices": [
+        [
+          "2026-12-06T05:00:00Z",
+          "2026-12-06T11:00:00Z"
+        ],
+        [
+          "2026-12-06T11:00:00Z",
+          "2026-12-06T17:00:00Z"
+        ],
+        [
+          "2026-12-06T17:00:00Z",
+          "2026-12-06T23:00:00Z"
+        ],
+        [
+          "2026-12-06T23:00:00Z",
+          "2026-12-07T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Claude (KYC OR 门户验证 OR 过k OR 过K OR Portal) (退款 OR 质保 OR 包过 OR 秒过 OR 验证 OR 代过) -is:retweet",
+      "slices": [
+        [
+          "2026-12-06T05:00:00Z",
+          "2026-12-06T11:00:00Z"
+        ],
+        [
+          "2026-12-06T11:00:00Z",
+          "2026-12-06T17:00:00Z"
+        ],
+        [
+          "2026-12-06T17:00:00Z",
+          "2026-12-06T23:00:00Z"
+        ],
+        [
+          "2026-12-06T23:00:00Z",
+          "2026-12-07T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q4",
+      "query": "Claude (出售 OR 卖号 OR 账号) (Pro OR Max OR Ultra OR 成品 OR 代充) -is:retweet",
+      "slices": [
+        [
+          "2026-12-06T05:00:00Z",
+          "2026-12-06T11:00:00Z"
+        ],
+        [
+          "2026-12-06T11:00:00Z",
+          "2026-12-06T17:00:00Z"
+        ],
+        [
+          "2026-12-06T17:00:00Z",
+          "2026-12-06T23:00:00Z"
+        ],
+        [
+          "2026-12-06T23:00:00Z",
+          "2026-12-07T05:00:00Z"
+        ]
+      ]
+    }
+  ],
+  "pages_log": [
+    "q1ap1:25+",
+    "q1ap2:7+",
+    "q1ap3:0",
+    "q1bp1:21+",
+    "q1bp2:0",
+    "q1cp1:11+",
+    "q1cp2:0",
+    "q1dp1:25+",
+    "q1dp2:12+",
+    "q1dp3:0",
+    "q2ap1:25+",
+    "q2ap2:25+",
+    "q2ap3:25+",
+    "q2ap4:25+",
+    "q2ap5:25+",
+    "q2ap6:25+",
+    "q2ap7:24+",
+    "q2ap8:4+",
+    "q2ap9:0",
+    "q2bp1:25+",
+    "q2bp2:25+",
+    "q2bp3:25+",
+    "q2bp4:25+",
+    "q2bp5:25+",
+    "q2bp6:7+",
+    "q2bp7:0",
+    "q2cp1:25+",
+    "q2cp2:24+",
+    "q2cp3:25+",
+    "q2cp4:0",
+    "q2dp1:25+",
+    "q2dp2:25+",
+    "q2dp3:25+",
+    "q2dp4:25+",
+    "q2dp5:25+",
+    "q2dp6:25+",
+    "q2dp7:16+",
+    "q2dp8:0",
+    "q3ap1:25+",
+    "q3ap2:25+",
+    "q3ap3:15+",
+    "q3ap4:0",
+    "q3bp1:25+",
+    "q3bp2:25+",
+    "q3bp3:14+",
+    "q3bp4:0",
+    "q3cp1:23+",
+    "q3cp2:0",
+    "q3dp1:23+",
+    "q3dp2:25+",
+    "q3dp3:25+",
+    "q3dp4:7+",
+    "q3dp5:0",
+    "q4ap1:25+",
+    "q4ap2:25+",
+    "q4ap3:25+",
+    "q4ap4:25+",
+    "q4ap5:13+",
+    "q4ap6:0",
+    "q4bp1:25+",
+    "q4bp2:25+",
+    "q4bp3:24+",
+    "q4bp4:2+",
+    "q4bp5:0",
+    "q4cp1:25+",
+    "q4cp2:1+",
+    "q4cp3:0",
+    "q4dp1:25+",
+    "q4dp2:25+",
+    "q4dp3:18+",
+    "q4dp4:0"
+  ],
+  "stats": {
+    "pages": 71,
+    "raw_hits": 1166,
+    "unique_in_window": 843,
+    "already_recommended_hit": 0,
+    "recommended_total_before": 484,
+    "rough_ok": 398,
+    "seller_offer": 196,
+    "after_history_dupe": 192,
+    "after_sameday_dupe": 153,
+    "selected": 20
+  },
+  "verification_coverage": {
+    "comments": "每帖 conversation_id 搜索首页最多 25 条（2026-12-07 09:31 ET–09:31 ET）",
+    "landing_ok": [
+      "hypeai.cc/p/claude-max-20x-us",
+      "shop.thop.ng（首页）",
+      "shop.xcdw.us（首页，作者评论链接）"
+    ],
+    "landing_general_only": [
+      "ai-melody.shop",
+      "aixiaodian.vip",
+      "banxian.xyz",
+      "aishanchong.com"
+    ],
+    "landing_shell": [
+      "aicardshop.com",
+      "fangai.cc",
+      "xiaocaoai.vip",
+      "16688.com.cn/shop/S291091",
+      "nanbei.aipi.cc（含 /products/claude-kyc-pass）",
+      "xingchen666.store"
+    ],
+    "landing_blocked": [
+      "yjaishop.cn (500)"
+    ],
+    "other": [],
+    "not_visited": [
+      "QQ/微信/Telegram 私聊",
+      "图片内二维码/链接"
+    ]
+  },
+  "files": [
+    "digest.md",
+    "Claude卖家帖日报_2026-12-06_ET.md",
+    "posts.json",
+    "metadata.json",
+    "verification.md",
+    "verification.json",
+    "day.json"
+  ]
+}
