@@ -1,0 +1,1602 @@
+{
+  "schema": "claude-seller-digest/day@1",
+  "date": "2026-12-07",
+  "window": {
+    "label": "ET natural day 2026-12-07 00:00–2026-12-08 00:00",
+    "start_et": "2026-12-07 00:00 ET",
+    "end_et": "2026-12-08 00:00 ET",
+    "start_utc": "2026-12-07T05:00:00Z",
+    "end_utc": "2026-12-08T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "fetched_at_et": "检索 2026-12-08 09:11–09:15 ET；入选帖全文与指标 2026-12-08 09:28 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
+  "verified_at_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
+  "prices_as_of_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
+  "metrics_evening_et": "2026-12-08 09:28 ET",
+  "scanned_count": 890,
+  "intro": "窗口内去重后独立帖 890 条（已推荐 ID 命中 0 条）。排除行业泛讨论、教程、买家经历、收号帖、销售日记、羊毛帖、非 Claude 商品、API 中转、同文重复广告以及与历史已推荐实质重复（无新价格或新条款）的广告后，按浏览量、回复数、点赞数排序取前 20 条合格新帖。",
+  "highlights": [
+    {
+      "title": "本日条数",
+      "body": "窗口内去重 890 条，人工确认合格新帖按浏览量、回复数、点赞数取前 20 条。"
+    },
+    {
+      "title": "自称封号质保 2 条",
+      "body": "第 11 条 @kevinsims3087：原帖「质保全程30天封号及订阅」，卖家自述，赔付方式未写，店铺页读不到；第 15 条 @Jackaback123：「托管方案包一次封号赔偿」，仅限托管方案。"
+    },
+    {
+      "title": "KYC 只保不通过/秒封",
+      "body": "第 1 条 @xiaocao（「不过包退，秒封也包退」）、第 13 条 @Aliadafu（认证「秒封或者没过都不收费」，成品号「不质保封号」）、第 19 条 @ikun_dio（「10 分钟内质保，验证被封包退」），均不包后期封号。"
+    },
+    {
+      "title": "明确不保封号 / 仅保首登订阅",
+      "body": "第 10 条 @Hypewangyolo 商品页「只质保首登，封号等情况均不保」；第 20 条 @lipengyouup 原帖「成品号质保首登，不保封号」；第 3 条 @ahamme35638 商品页「质保仅覆盖首次登录」；第 2 条 @daitu0822「带IP质保首登」；第 12 条 @heerxuan54188 只写「质保掉订阅」。"
+    },
+    {
+      "title": "原帖与落地页不一致",
+      "body": "第 14 条 @WhiteAi66 原帖「限时售价仅需 1488 元」，商品页单件 ¥1538、2 件起每件 ¥1488；第 10 条 X 链接卡片描述仍写 ¥299/月。"
+    }
+  ],
+  "coverage": [
+    "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
+    "互动指标取 2026-12-08 09:28 ET 读数，不以复查覆盖。第三方评论均为自述，未核实成交。"
+  ],
+  "downloads": [
+    {
+      "name": "digest.md",
+      "path": "archive/2026-12-07/digest.md",
+      "href": "archive/2026-12-07/digest.md",
+      "label": "digest.md"
+    },
+    {
+      "name": "posts.json",
+      "path": "archive/2026-12-07/posts.json",
+      "href": "archive/2026-12-07/posts.json",
+      "label": "posts.json"
+    },
+    {
+      "name": "day.json",
+      "path": "archive/2026-12-07/day.json",
+      "href": "archive/2026-12-07/day.json",
+      "label": "day.json"
+    }
+  ],
+  "status": "pending",
+  "delivered_at_et": null,
+  "posts": [
+    {
+      "n": 1,
+      "id": "2129926481656840646",
+      "url": "https://x.com/xiaocao/status/2129926481656840646",
+      "handle": "xiaocao",
+      "name": "王小草",
+      "text": "Claude KYC/门户验证\n这两天没发，不是不做了\n而是忙的根本没时间发推\nPersona非门户 80r，Portal门户 160r\n拍完直接发链接就行\n不过包退，秒封也包退\nhttps://t.co/BKNXV72IYU https://t.co/rmXnoKdIk3",
+      "created_at": "2026-12-07T13:10:20.000Z",
+      "created_at_et": "2026-12-07 08:10 ET",
+      "metrics": {
+        "impression_count": 8567,
+        "reply_count": 10,
+        "like_count": 31,
+        "repost_count": 2,
+        "quote_count": 1,
+        "bookmark_count": 19
+      },
+      "links": [
+        "https://xiaocaoai.vip"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude KYC/门户验证代办：Persona 非门户 80r，Portal 门户 160r（r 通常指人民币，原帖未写币种）",
+        "cover": "KYC 服务：不过包退、秒封也包退（卖家自述；只覆盖验证不通过与秒封，未写后期封号）",
+        "diff": "「秒封」的时间窗口（多少分钟内算秒封）原帖未写。；落地页为壳页，无法核对现价。",
+        "price_label": "Claude KYC Persona 非门户验证 ¥80（币种未写，按人民币记）（原帖）；Claude KYC Portal 门户验证 ¥160（币种未写，按人民币记）（原帖）"
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "instant_refund",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "Claude KYC Persona 非门户验证",
+          "category": "kyc",
+          "amount": 80,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "Claude KYC Portal 门户验证",
+          "category": "kyc",
+          "amount": 160,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ],
+      "warranty_note": "原帖是 Claude KYC/门户验证代办报价：Persona 非门户 80r，Portal 门户 160r，并写「不过包退，秒封也包退」。这是卖家自述的 KYC 不通过/秒封退款，没有说覆盖验证之后的后期封号，也没写「秒封」的时间窗口。该作者历史已推荐帖（11-24 Persona 110 起 / Portal 200 起；11-27 Persona 95r / Portal 195r）价格更高，本条价格更低，属实质新价格；12-07 交付的 @xiaocao 帖是代充站上线帖，内容不同。落地页 xiaocaoai.vip 只读 GET 返回 200 但去掉脚本后只有「Loading…」，是前端壳页，读不到价格与条款。评论首页多为同行拉客或合作，没有第一人称成交或退款反馈。",
+      "seller_post": "原帖：「Claude KYC/门户验证」「Persona非门户 80r，Portal门户 160r」「拍完直接发链接就行」「不过包退，秒封也包退」。",
+      "seller_comment": "作者回复 @MikuBiu53778 / @iccm2017「联系我即可」，未补充退款窗口或流程。",
+      "landing": {
+        "url": "https://xiaocaoai.vip",
+        "price": "",
+        "terms": "只读 GET 返回 200，但页面去掉脚本后只有「Loading…」（前端壳页）。未读到价格或售后条款。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "MAyPPOP",
+          "id": "2130239844429545732",
+          "url": "https://x.com/MAyPPOP/status/2130239844429545732",
+          "quote": "专业过kyc 不过不收！！！ 秒封退款， 出售成品号",
+          "note": "同行在评论区拉客，不是买家反馈",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "iccm2017",
+          "id": "2129953222962163771",
+          "url": "https://x.com/iccm2017/status/2129953222962163771",
+          "quote": "过kyc很简单的，自己生成个证件就能过",
+          "note": "第三方观点，不是交易反馈",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "MikuBiu53778",
+          "id": "2130191763495420188",
+          "url": "https://x.com/MikuBiu53778/status/2130191763495420188",
+          "quote": "我生成了过不了啊",
+          "note": "第三方自述，未说明是否在该卖家处办理。未核实",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "ali_yukii",
+          "id": "2130258801768972557",
+          "url": "https://x.com/ali_yukii/status/2130258801768972557",
+          "quote": "want to sell Claude KYC 10$",
+          "note": "同行拉客",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "「秒封」的时间窗口（多少分钟内算秒封）原帖未写。",
+        "落地页为壳页，无法核对现价。"
+      ],
+      "missing": [
+        "无第一人称成功退款记录。",
+        "已读 13 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 13 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 返回 200，但页面去掉脚本后只有「Loading…」（前端壳页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖是 Claude KYC/门户验证代办报价：Persona 非门户 80r，Portal 门户 160r，并写「不过包退，秒封也包退」。这是卖家自述的 KYC 不通过/秒封退款，没有说覆盖验证之后的后期封号，也没写「秒封」的时间窗口。该作者历史已推荐帖（11-24 Persona 110 起 / Portal 200 起；11-27 Persona 95r / Portal 195r）价格更高，本条价格更低，属实质新价格；12-07 交付的 @xiaocao 帖是代充站上线帖，内容不同。落地页 xiaocaoai.vip 只读 GET 返回 200 但去掉脚本后只有「Loading…」，是前端壳页，读不到价格与条款。评论首页多为同行拉客或合作，没有第一人称成交或退款反馈。\n- 卖家自述：原帖：「Claude KYC/门户验证」「Persona非门户 80r，Portal门户 160r」「拍完直接发链接就行」「不过包退，秒封也包退」。\n- 作者评论：作者回复 @MikuBiu53778 / @iccm2017「联系我即可」，未补充退款窗口或流程。\n- 落地页：只读 GET 返回 200，但页面去掉脚本后只有「Loading…」（前端壳页）。未读到价格或售后条款。未核实"
+    },
+    {
+      "n": 2,
+      "id": "2129907455123407331",
+      "url": "https://x.com/daitu0822/status/2129907455123407331",
+      "handle": "daitu0822",
+      "name": "Crypto带土",
+      "text": "代充网站上新：Claude 5x 20x 美区免K成品号，带IP质保首登。\n\n交付格式：邮箱----密码----2fa-----sk----IP\n\nClaude 5x 1350元，Claude 20x 2450元。 https://t.co/0D7SAkRgOa",
+      "created_at": "2026-12-07T11:54:43.000Z",
+      "created_at_et": "2026-12-07 06:54 ET",
+      "metrics": {
+        "impression_count": 4713,
+        "reply_count": 4,
+        "like_count": 7,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 8
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 5x / 20x 美区免 K 成品号，带 IP：5x 1350 元，20x 2450 元；交付格式 邮箱----密码----2fa-----sk----IP",
+        "cover": "质保首登（原帖「带IP质保首登」），未写封号",
+        "diff": "「质保首登」的时长、首登失败是换号还是退款未写。",
+        "price_label": "Claude 5x 美区免 K 成品号（带 IP） ¥1350（原帖）；Claude 20x 美区免 K 成品号（带 IP） ¥2450（原帖）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": false
+      },
+      "warranty_level": "first_login",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "Claude 5x 美区免 K 成品号（带 IP）",
+          "category": "max5",
+          "amount": 1350,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "原帖",
+          "product": "Claude 20x 美区免 K 成品号（带 IP）",
+          "category": "max20",
+          "amount": 2450,
+          "currency": "CNY",
+          "currency_assumed": false
+        }
+      ],
+      "warranty_note": "原帖是代充网站上新帖：Claude 5x 20x 美区免 K 成品号，「带IP质保首登」，5x 1350 元、20x 2450 元。售后只写质保首登，没有封号保障。该作者历史已推荐帖是 11 月的门户验证、Pro 成品号帖，没有 5x/20x 这一报价，属新商品。同日 @258Aria（329 浏览）和 @dong03257（66 浏览）发了同一文案，按同日同文只取浏览最高的本条。原帖外链只有图片，没有店铺链接，无法核对落地页。作者在评论自述「目前先不做pro了」「最近东南亚的成品听说不太稳定，目前先上美区的」；第三方有一条「工单客服没人啊」的负面自述，未附订单信息。",
+      "seller_post": "原帖：「代充网站上新：Claude 5x 20x 美区免K成品号，带IP质保首登。」「交付格式：邮箱----密码----2fa-----sk----IP」「Claude 5x 1350元，Claude 20x 2450元。」",
+      "seller_comment": "作者自回复「目前先不做pro了，价格太贵，性价比不高。最近东南亚的成品听说不太稳定，目前先上美区的，后续稳定了，会上东南亚的。」；回复 @wodaxia「目前代充不接」。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "gzLi623",
+          "id": "2130137829011607960",
+          "url": "https://x.com/gzLi623/status/2130137829011607960",
+          "quote": "工单客服没人啊",
+          "note": "第一人称负面自述，未附订单信息。未核实",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "wodaxia",
+          "id": "2129950495385194883",
+          "url": "https://x.com/wodaxia/status/2129950495385194883",
+          "quote": "咨询下，代充的话 是需要将本人“  邮箱----密码----2fa-----sk----IP“ 都需要给你吗？",
+          "note": "询问，作者答「目前代充不接」",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "jay_home39410",
+          "id": "2130112810080415978",
+          "url": "https://x.com/jay_home39410/status/2130112810080415978",
+          "quote": "很多也跳 kyc 了。没什么利润",
+          "note": "第三方观点",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "「质保首登」的时长、首登失败是换号还是退款未写。"
+      ],
+      "missing": [
+        "无店铺链接可核对。",
+        "已读 8 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 8 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无店铺外链（仅图片），未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖是代充网站上新帖：Claude 5x 20x 美区免 K 成品号，「带IP质保首登」，5x 1350 元、20x 2450 元。售后只写质保首登，没有封号保障。该作者历史已推荐帖是 11 月的门户验证、Pro 成品号帖，没有 5x/20x 这一报价，属新商品。同日 @258Aria（329 浏览）和 @dong03257（66 浏览）发了同一文案，按同日同文只取浏览最高的本条。原帖外链只有图片，没有店铺链接，无法核对落地页。作者在评论自述「目前先不做pro了」「最近东南亚的成品听说不太稳定，目前先上美区的」；第三方有一条「工单客服没人啊」的负面自述，未附订单信息。\n- 卖家自述：原帖：「代充网站上新：Claude 5x 20x 美区免K成品号，带IP质保首登。」「交付格式：邮箱----密码----2fa-----sk----IP」「Claude 5x 1350元，Claude 20x 2450元。」\n- 作者评论：作者自回复「目前先不做pro了，价格太贵，性价比不高。最近东南亚的成品听说不太稳定，目前先上美区的，后续稳定了，会上东南亚的。」；回复 @wodaxia「目前代充不接」。\n- 落地页：原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+    },
+    {
+      "n": 3,
+      "id": "2129946533122740402",
+      "url": "https://x.com/ahamme35638/status/2129946533122740402",
+      "handle": "ahamme35638",
+      "name": "会日语的小方（10月份我要赢）",
+      "text": "很多人问我平时 GPT Plus 和 Claude Pro 怎么开最省事：\n不想折腾外币卡和风控的，GPT 直接充自己号（¥115.57，质保一个月），Claude 直接上美区成品号+家宽IP套餐（¥348），支付宝就能买，免注册。\n有需要的放这了 👉 https://t.co/8KHsX4jIFc",
+      "created_at": "2026-12-07T14:30:00.000Z",
+      "created_at_et": "2026-12-07 09:30 ET",
+      "metrics": {
+        "impression_count": 3874,
+        "reply_count": 1,
+        "like_count": 2,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 1
+      },
+      "links": [
+        "https://shop.weremoonlight75.site/products"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude Pro 美区成品免 K 号 + 家宽 IP 套餐 ¥348（落地页另有不带 IP 款 ¥308）；GPT Plus 直充 ¥115.57 属 GPT 商品",
+        "cover": "落地页商品名标注「质保首次登陆」，明确不是全周期或永久不封号保证",
+        "diff": "原帖没写售后，商品页限定为首次登录质保。",
+        "price_label": "Claude Pro 美区成品免 K 号（带一个月家宽 IP） ¥348（原帖/商品页）；Claude Pro 美区成品免 K 号（不带 IP） ¥308（落地页列表）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": true
+      },
+      "warranty_level": "first_login",
+      "prices": [
+        {
+          "source": "原帖/商品页",
+          "product": "Claude Pro 美区成品免 K 号（带一个月家宽 IP）",
+          "category": "pro",
+          "amount": 348,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "落地页列表",
+          "product": "Claude Pro 美区成品免 K 号（不带 IP）",
+          "category": "pro",
+          "amount": 308,
+          "currency": "CNY",
+          "currency_assumed": false
+        }
+      ],
+      "warranty_note": "原帖推荐 Claude「美区成品号+家宽IP套餐（¥348）」，没在正文写售后。链接商品页「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆）」现价 CNY 348.00，页面写「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」，即只保首登、不保封号。作者在评论只补发了链接。该作者在已推荐库中没有历史帖。",
+      "seller_post": "原帖：「Claude 直接上美区成品号+家宽IP套餐（¥348），支付宝就能买，免注册。」",
+      "seller_comment": "作者在评论区自回复一条店铺链接，无文字补充。",
+      "landing": {
+        "url": "https://shop.weremoonlight75.site/products/claude-pro-us-account-with-ip",
+        "price": "CNY 348.00（带一个月家宽 IP）；不带 IP 款 308.00",
+        "terms": "只读 GET 成功（商品页；列表页 /products 也成功）。「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆）」「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」「付款后联系 TG 人工交付」。"
+      },
+      "third_party": [],
+      "conflicts": [
+        "原帖没写售后，商品页限定为首次登录质保。"
+      ],
+      "missing": [
+        "评论首页只有作者自己补的链接，无第三方反馈。",
+        "已读 1 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 1 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（商品页；列表页 /products 也成功）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖推荐 Claude「美区成品号+家宽IP套餐（¥348）」，没在正文写售后。链接商品页「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆）」现价 CNY 348.00，页面写「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」，即只保首登、不保封号。作者在评论只补发了链接。该作者在已推荐库中没有历史帖。\n- 卖家自述：原帖：「Claude 直接上美区成品号+家宽IP套餐（¥348），支付宝就能买，免注册。」\n- 作者评论：作者在评论区自回复一条店铺链接，无文字补充。\n- 落地页：只读 GET 成功（商品页；列表页 /products 也成功）。「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆）」「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」「付款后联系 TG 人工交付」。"
+    },
+    {
+      "n": 4,
+      "id": "2129892686702534757",
+      "url": "https://x.com/yangjerry666/status/2129892686702534757",
+      "handle": "yangjerry666",
+      "name": "yang jerry （提供各种AI服务）",
+      "text": "本人链动小铺提供\"美区 CVP（Cyber Verification Program ）\"服务了！\n速度快，服务稳！\n过了decision后保2天，2天内无法用mythos模型全额退款！\n\n另：本人小铺还提供代充、成品号、KYC认证等各项服务！\n\n需要的朋友可以看我的主页私聊/加群联系！\n#GPT #Claude #cyber #KYC",
+      "created_at": "2026-12-07T10:56:02.000Z",
+      "created_at_et": "2026-12-07 05:56 ET",
+      "metrics": {
+        "impression_count": 3609,
+        "reply_count": 4,
+        "like_count": 16,
+        "repost_count": 1,
+        "quote_count": 0,
+        "bookmark_count": 30
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "美区 CVP（Cyber Verification Program）代办服务，价格原帖未写；另称小铺提供代充、成品号、KYC 认证",
+        "cover": "CVP 认证服务：过了 decision 后保 2 天，2 天内无法用 mythos 模型全额退款（限定于能否使用 mythos 模型，不是封号质保）",
+        "diff": "CVP 价格、decision 的含义、2 天从何时起算均未写。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖宣布链动小铺提供「美区 CVP（Cyber Verification Program）」服务，写「过了decision后保2天，2天内无法用mythos模型全额退款」。这条退款只针对 CVP 通过后 2 天内无法使用 mythos 模型，没有写封号赔付，价格也没写。该作者历史已推荐帖（11-17）是白号/成品号/KYC 服务，没有 CVP，属新服务。作者评论给出店铺链接 wzyp.cn/shop/876AVROP 并回答「Defense Access」；该店铺页只读 GET 返回 200 但内容是 WAF 验证页，读不到商品与条款。评论区有多条第三方同行「联系tg @biologmder也有cvp还有成品」拉客，没有买家反馈。",
+      "seller_post": "原帖：「本人链动小铺提供\"美区 CVP（Cyber Verification Program ）\"服务了！」「过了decision后保2天，2天内无法用mythos模型全额退款！」「另：本人小铺还提供代充、成品号、KYC认证等各项服务！」",
+      "seller_comment": "作者回复 @advait_ml「Defense Access」；回复 @bbblue29964523「可以看 [店铺链接]」；回复 @Tting06527「可以加我QQ 591124281」；回复 @GarielRSA「搞KYC的挺多的，这个cvp服务的人不多」。",
+      "landing": {
+        "url": "https://wzyp.cn/shop/876AVROP",
+        "price": "",
+        "terms": "只读 GET 返回 200，但页面是 WAF 验证页（CF_APP_WAF），无店铺正文。未读到 CVP 商品价格或条款。未核实（作者评论中的链接）"
+      },
+      "third_party": [
+        {
+          "handle": "advait_ml",
+          "id": "2129983205352878105",
+          "url": "https://x.com/advait_ml/status/2129983205352878105",
+          "quote": "Is this mythos red or normal individual cvp ??",
+          "note": "询问 CVP 类型",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "bbblue29964523",
+          "id": "2130102603195589087",
+          "url": "https://x.com/bbblue29964523/status/2130102603195589087",
+          "quote": "怎么卖",
+          "note": "询价",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "biologmder",
+          "id": "2130212263244210596",
+          "url": "https://x.com/biologmder/status/2130212263244210596",
+          "quote": "联系tg @biologmder也有cvp还有成品",
+          "note": "同行拉客",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "CVP 价格、decision 的含义、2 天从何时起算均未写。"
+      ],
+      "missing": [
+        "落地页为 WAF 验证页；无第一人称买家反馈。",
+        "已读 12 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 12 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 返回 200，但页面是 WAF 验证页（CF_APP_WAF），无店铺正文。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖宣布链动小铺提供「美区 CVP（Cyber Verification Program）」服务，写「过了decision后保2天，2天内无法用mythos模型全额退款」。这条退款只针对 CVP 通过后 2 天内无法使用 mythos 模型，没有写封号赔付，价格也没写。该作者历史已推荐帖（11-17）是白号/成品号/KYC 服务，没有 CVP，属新服务。作者评论给出店铺链接 wzyp.cn/shop/876AVROP 并回答「Defense Access」；该店铺页只读 GET 返回 200 但内容是 WAF 验证页，读不到商品与条款。评论区有多条第三方同行「联系tg @biologmder也有cvp还有成品」拉客，没有买家反馈。\n- 卖家自述：原帖：「本人链动小铺提供\"美区 CVP（Cyber Verification Program ）\"服务了！」「过了decision后保2天，2天内无法用mythos模型全额退款！」「另：本人小铺还提供代充、成品号、KYC认证等各项服务！」\n- 作者评论：作者回复 @advait_ml「Defense Access」；回复 @bbblue29964523「可以看 [店铺链接]」；回复 @Tting06527「可以加我QQ 591124281」；回复 @GarielRSA「搞KYC的挺多的，这个cvp服务的人不多」。\n- 落地页：只读 GET 返回 200，但页面是 WAF 验证页（CF_APP_WAF），无店铺正文。未读到 CVP 商品价格或条款。未核实（作者评论中的链接）"
+    },
+    {
+      "n": 5,
+      "id": "2129968835541479427",
+      "url": "https://x.com/XingYao47854/status/2129968835541479427",
+      "handle": "XingYao47854",
+      "name": "小财鱼",
+      "text": "难道说其他地区的Claude 成品号才是归宿？目前对接了一位印尼老哥，250一个一机一卡一人的Claude pro有人想试试吗？就一个名额噢~来找我下单吧！",
+      "created_at": "2026-12-07T15:58:37.000Z",
+      "created_at_et": "2026-12-07 10:58 ET",
+      "metrics": {
+        "impression_count": 2306,
+        "reply_count": 11,
+        "like_count": 7,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 4
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "印尼区一机一卡一人 Claude Pro 成品号，250 一个（币种未写），称只有一个名额",
+        "cover": "未写售后",
+        "diff": "价格币种未写；是否免 K、售后范围未写。",
+        "price_label": "印尼区 Claude Pro 成品号（一机一卡一人，币种未写） ¥250（币种未写，按人民币记）（原帖）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "印尼区 Claude Pro 成品号（一机一卡一人，币种未写）",
+          "category": "pro",
+          "amount": 250,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ],
+      "warranty_note": "原帖说「目前对接了一位印尼老哥，250一个一机一卡一人的Claude pro」，「就一个名额」，让人来找他下单。没有写售后、质保或是否免 K。该作者历史已推荐帖在 11-29 写「待上架的还有印尼的成品号」，12-05 的三巨头 Pro 售价 340￥，本条是印尼 250 的新报价与新地区。原帖无外链。评论区有第三方 @Xuxning17「和越南人合作要慎重支付完说要服务费，不给还不给退……避雷这个人哈」，但指的是「越南人合作」，没有指明是本帖作者，也没有订单信息，不能当作对本卖家的交易反馈；另有第三方说「230我都卖不出去」。",
+      "seller_post": "原帖：「目前对接了一位印尼老哥，250一个一机一卡一人的Claude pro有人想试试吗？就一个名额噢~来找我下单吧！」",
+      "seller_comment": "作者回复「私我噢」「这样子截流可不行喔」，未补充售后。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无外链，未访问。无落地页。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "Xuxning17",
+          "id": "2129998888438219250",
+          "url": "https://x.com/Xuxning17/status/2129998888438219250",
+          "quote": "和越南人合作要慎重支付完说要服务费，不给还不给退，说了几句就卷钱跑了避雷这个人哈",
+          "note": "第一人称负面自述，针对「越南人合作」，未指明对象，未附订单。未核实",
+          "sentiment": "negative"
+        },
+        {
+          "handle": "Oi_StudioX",
+          "id": "2129984679327485975",
+          "url": "https://x.com/Oi_StudioX/status/2129984679327485975",
+          "quote": "230我都卖不出去🤡",
+          "note": "第三方评论价格",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "ZhengEthan117",
+          "id": "2130074533524803858",
+          "url": "https://x.com/ZhengEthan117/status/2130074533524803858",
+          "quote": "给ip不？是老邮箱注册的不？",
+          "note": "询问，首页未见作者答复",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "价格币种未写；是否免 K、售后范围未写。"
+      ],
+      "missing": [
+        "无落地页。",
+        "已读 14 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 14 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无外链，未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖说「目前对接了一位印尼老哥，250一个一机一卡一人的Claude pro」，「就一个名额」，让人来找他下单。没有写售后、质保或是否免 K。该作者历史已推荐帖在 11-29 写「待上架的还有印尼的成品号」，12-05 的三巨头 Pro 售价 340￥，本条是印尼 250 的新报价与新地区。原帖无外链。评论区有第三方 @Xuxning17「和越南人合作要慎重支付完说要服务费，不给还不给退……避雷这个人哈」，但指的是「越南人合作」，没有指明是本帖作者，也没有订单信息，不能当作对本卖家的交易反馈；另有第三方说「230我都卖不出去」。\n- 卖家自述：原帖：「目前对接了一位印尼老哥，250一个一机一卡一人的Claude pro有人想试试吗？就一个名额噢~来找我下单吧！」\n- 作者评论：作者回复「私我噢」「这样子截流可不行喔」，未补充售后。\n- 落地页：原帖无外链，未访问。无落地页。未核实"
+    },
+    {
+      "n": 6,
+      "id": "2130083685323936060",
+      "url": "https://x.com/kevinsims3087/status/2130083685323936060",
+      "handle": "kevinsims3087",
+      "name": "Kevin",
+      "text": "K哥我已开辟Claude最新市场——澳大利亚🇦🇺🦘🌊\n\n只说重点：澳大利亚Claude pro/max/ultra 成品号❤️‍🔥\n\n顶级免K账号❗️ 一人一实体卡一号❗️ 可以直接上台子❗️\n\n量非常充足，澳洲本地公司直接与我对接🔥🔥🔥 需要的朋友请直接联系我，https://t.co/1rfwotKQ0X 👈 网站里有我所有联系方式🤝 https://t.co/Kv3FJCHNfx",
+      "created_at": "2026-12-07T23:35:00.000Z",
+      "created_at_et": "2026-12-07 18:35 ET",
+      "metrics": {
+        "impression_count": 2002,
+        "reply_count": 5,
+        "like_count": 3,
+        "repost_count": 2,
+        "quote_count": 0,
+        "bookmark_count": 2
+      },
+      "links": [
+        "https://ai-melody.shop"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "澳大利亚 Claude Pro/Max/Ultra 成品号，顶级免 K，一人一实体卡一号，私信联系",
+        "cover": "未写售后（本条未写质保；同作者当晚另一条写「质保全程30天封号及订阅」）",
+        "diff": "本条未写售后；「兜底」一词只出现在同日另一条帖，且没有说明兜底内容。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖宣布开辟澳大利亚市场，出售澳大利亚 Claude Pro/Max/Ultra 成品号，称「顶级免K账号」「一人一实体卡一号」，没有写价格和售后。该作者历史已推荐帖（12-07 交付）是「Claude 美区纯手搓成品号 7天内封号直接安排全额退款」，本条是澳洲新区、无质保文字，内容不同。作者同日另一条 21:57 ET 的帖子写「质保全程30天封号及订阅」（本日第 11 条），但本条本身没有写，不能把那条的 30 天封号质保套到本条。店铺 ai-melody.shop 首页只读到店铺总则，商品目录为脚本加载，读不到澳洲商品条款。评论中作者回答「能不能长期用？能不能续费？」为「当然可以长期用 支持续费」，这是续费说法不是封号保障。",
+      "seller_post": "原帖：「只说重点：澳大利亚Claude pro/max/ultra 成品号」「顶级免K账号❗️ 一人一实体卡一号❗️ 可以直接上台子❗️」「需要的朋友请直接联系我」。",
+      "seller_comment": "作者回复 @Grace95666「当然可以长期用 支持续费」；自回复「我联系你了」。",
+      "landing": {
+        "url": "https://ai-melody.shop",
+        "price": "",
+        "terms": "只读 GET 成功（店铺首页）。首页只读到店铺总则与下单指南：「已查看、兑换或使用的数字商品，能否退款请看对应商品页」「支付宝：店铺原因退款不扣手续费；买错卡密、买后改变主意等客户原因退款，扣 10% 手续费」；商品目录为脚本加载，未读到澳洲 Claude 成品号或质保条款。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "chender006",
+          "id": "2130264584657441024",
+          "url": "https://x.com/chender006/status/2130264584657441024",
+          "quote": "pro多少钱",
+          "note": "询价，首页未见答复",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "annelen05651437",
+          "id": "2130261577828045056",
+          "url": "https://x.com/annelen05651437/status/2130261577828045056",
+          "quote": "Claude可以吗?我被封了两次",
+          "note": "第三方自述被封两次，不是该卖家交易反馈",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "Grace95666",
+          "id": "2130183896679792956",
+          "url": "https://x.com/Grace95666/status/2130183896679792956",
+          "quote": "能不能长期用？能不能续费？",
+          "note": "询问，作者答「当然可以长期用 支持续费」",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "本条未写售后；「兜底」一词只出现在同日另一条帖，且没有说明兜底内容。"
+      ],
+      "missing": [
+        "店铺商品目录为脚本加载；无价格。",
+        "已读 6 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 6 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（店铺首页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖宣布开辟澳大利亚市场，出售澳大利亚 Claude Pro/Max/Ultra 成品号，称「顶级免K账号」「一人一实体卡一号」，没有写价格和售后。该作者历史已推荐帖（12-07 交付）是「Claude 美区纯手搓成品号 7天内封号直接安排全额退款」，本条是澳洲新区、无质保文字，内容不同。作者同日另一条 21:57 ET 的帖子写「质保全程30天封号及订阅」（本日第 11 条），但本条本身没有写，不能把那条的 30 天封号质保套到本条。店铺 ai-melody.shop 首页只读到店铺总则，商品目录为脚本加载，读不到澳洲商品条款。评论中作者回答「能不能长期用？能不能续费？」为「当然可以长期用 支持续费」，这是续费说法不是封号保障。\n- 卖家自述：原帖：「只说重点：澳大利亚Claude pro/max/ultra 成品号」「顶级免K账号❗️ 一人一实体卡一号❗️ 可以直接上台子❗️」「需要的朋友请直接联系我」。\n- 作者评论：作者回复 @Grace95666「当然可以长期用 支持续费」；自回复「我联系你了」。\n- 落地页：只读 GET 成功（店铺首页）。首页只读到店铺总则与下单指南：「已查看、兑换或使用的数字商品，能否退款请看对应商品页」「支付宝：店铺原因退款不扣手续费；买错卡密、买后改变主意等客户原因退款，扣 10% 手续费」；商品目录为脚本加载，未读到澳洲 Claude 成品号或质保条款。未核实"
+    },
+    {
+      "n": 7,
+      "id": "2129834433146744915",
+      "url": "https://x.com/Crypto0xhei/status/2129834433146744915",
+      "handle": "Crypto0xhei",
+      "name": "Crypto 黑（出售Claude）",
+      "text": "出售claude个人账户，1.25x pro，6.25x max\n需要加主页q私聊 https://t.co/Nezg6GBkqu",
+      "created_at": "2026-12-07T07:04:33.000Z",
+      "created_at_et": "2026-12-07 02:04 ET",
+      "metrics": {
+        "impression_count": 1909,
+        "reply_count": 0,
+        "like_count": 3,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 3
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "出售 Claude 个人账户：1.25x Pro、6.25x Max，加主页 QQ 私聊",
+        "cover": "未写售后",
+        "diff": "价格、时长、售后均未写。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖只有一句「出售claude个人账户，1.25x pro，6.25x max 需要加主页q私聊」，没有价格、时长和售后。该作者历史已推荐帖是销售日记和 Team 拼车网站上线帖，没有这条个人账户出售表述。原帖外链只有图片。评论会话搜索只返回原帖本身，没有回复。",
+      "seller_post": "原帖：「出售claude个人账户，1.25x pro，6.25x max」「需要加主页q私聊」。",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+      },
+      "third_party": [],
+      "conflicts": [
+        "价格、时长、售后均未写。"
+      ],
+      "missing": [
+        "无评论、无落地页。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无店铺外链（仅图片），未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖只有一句「出售claude个人账户，1.25x pro，6.25x max 需要加主页q私聊」，没有价格、时长和售后。该作者历史已推荐帖是销售日记和 Team 拼车网站上线帖，没有这条个人账户出售表述。原帖外链只有图片。评论会话搜索只返回原帖本身，没有回复。\n- 卖家自述：原帖：「出售claude个人账户，1.25x pro，6.25x max」「需要加主页q私聊」。\n- 作者评论：评论会话搜索无回复。\n- 落地页：原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+    },
+    {
+      "n": 8,
+      "id": "2129852830974677050",
+      "url": "https://x.com/ThreeLongbd/status/2129852830974677050",
+      "handle": "ThreeLongbd",
+      "name": "拾贰",
+      "text": "整了个Claude专卖店，商品齐全，方便购买咨询，关于Claude的都有\n价格合适！\n\n1.Claude pro 成品号免kyc 售价：￥285\n2.Claude max 美区过k老号（两个月的）1360￥\n3.persona ￥78/portal     ￥138\n4.cvp pro 成品号 ￥2150（目前过了cvp申请相当于过了portal）\n5.cvp代过咨询！（美国资料过）\n\n成品号目前测试过15天，环境配置好，封号概率很低\nhttps://t.co/0Q2ZqwscKT",
+      "created_at": "2026-12-07T08:17:40.000Z",
+      "created_at_et": "2026-12-07 03:17 ET",
+      "metrics": {
+        "impression_count": 1789,
+        "reply_count": 3,
+        "like_count": 4,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 7
+      },
+      "links": [
+        "https://www.16688.com.cn/shop/SHIER"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 专卖店：Pro 成品号免 KYC ￥285；Max 美区过 K 老号（两个月）1360￥；Persona ￥78 / Portal ￥138；CVP Pro 成品号 ￥2150；CVP 代过咨询",
+        "cover": "未写售后；原帖「测试过15天……封号概率很低」是观察，不是保障",
+        "diff": "「封号概率很低」不是保障条款。；KYC 价格与 12-04 已推荐帖相同，新内容在成品号与 CVP 价格。",
+        "price_label": "Claude Pro 成品号免 KYC ¥285（原帖）；Claude Max 美区过 K 老号（两个月） ¥1360（原帖）；Persona KYC ¥78（原帖）；Portal 门户验证 ¥138（原帖）；CVP Pro 成品号 ¥2150（原帖）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Pro 成品号免 KYC",
+          "category": "pro",
+          "amount": 285,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "原帖",
+          "product": "Claude Max 美区过 K 老号（两个月）",
+          "category": "other",
+          "amount": 1360,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "原帖",
+          "product": "Persona KYC",
+          "category": "kyc",
+          "amount": 78,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "原帖",
+          "product": "Portal 门户验证",
+          "category": "kyc",
+          "amount": 138,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "原帖",
+          "product": "CVP Pro 成品号",
+          "category": "other",
+          "amount": 2150,
+          "currency": "CNY",
+          "currency_assumed": false
+        }
+      ],
+      "warranty_note": "原帖宣布开了 Claude 专卖店并列价格，末尾写「成品号目前测试过15天，环境配置好，封号概率很低」，这是卖家自述的测试观察，不是封号赔付承诺。历史已推荐帖中该作者 12-04 交付帖 Persona ￥78、Portal ￥138 价格相同，但本条新增专卖店、Pro 免 KYC 成品号 ￥285、Max 美区过 K 老号 1360￥、CVP Pro 成品号 ￥2150 等新商品和新价格。店铺 16688.com.cn/shop/SHIER 只读 GET 返回 200，但去掉脚本后正文为空，是前端壳页。评论多为闲聊，作者回复「cvp 是啥」为「安全模型」。",
+      "seller_post": "原帖：「整了个Claude专卖店」「1.Claude pro 成品号免kyc 售价：￥285」「2.Claude max 美区过k老号（两个月的）1360￥」「3.persona ￥78/portal ￥138」「4.cvp pro 成品号 ￥2150」「成品号目前测试过15天，环境配置好，封号概率很低」。",
+      "seller_comment": "作者回复 @kakerti「安全模型」；回复 @leodefii「有市场自然有」。未补充售后。",
+      "landing": {
+        "url": "https://www.16688.com.cn/shop/SHIER",
+        "price": "",
+        "terms": "只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未读到商品与售后条款。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "kakerti",
+          "id": "2130057375822586345",
+          "url": "https://x.com/kakerti/status/2130057375822586345",
+          "quote": "cvp 是啥",
+          "note": "询问",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "leodefii",
+          "id": "2129855555137372300",
+          "url": "https://x.com/leodefii/status/2129855555137372300",
+          "quote": "好家伙，模型会员都逛出批发市场了",
+          "note": "闲聊",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "「封号概率很低」不是保障条款。",
+        "KYC 价格与 12-04 已推荐帖相同，新内容在成品号与 CVP 价格。"
+      ],
+      "missing": [
+        "店铺页为壳页。",
+        "已读 5 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 5 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖宣布开了 Claude 专卖店并列价格，末尾写「成品号目前测试过15天，环境配置好，封号概率很低」，这是卖家自述的测试观察，不是封号赔付承诺。历史已推荐帖中该作者 12-04 交付帖 Persona ￥78、Portal ￥138 价格相同，但本条新增专卖店、Pro 免 KYC 成品号 ￥285、Max 美区过 K 老号 1360￥、CVP Pro 成品号 ￥2150 等新商品和新价格。店铺 16688.com.cn/shop/SHIER 只读 GET 返回 200，但去掉脚本后正文为空，是前端壳页。评论多为闲聊，作者回复「cvp 是啥」为「安全模型」。\n- 卖家自述：原帖：「整了个Claude专卖店」「1.Claude pro 成品号免kyc 售价：￥285」「2.Claude max 美区过k老号（两个月的）1360￥」「3.persona ￥78/portal ￥138」「4.cvp pro 成品号 ￥2150」「成品号目前测试过15天，环境配置好，封号概率很低」。\n- 作者评论：作者回复 @kakerti「安全模型」；回复 @leodefii「有市场自然有」。未补充售后。\n- 落地页：只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未读到商品与售后条款。未核实"
+    },
+    {
+      "n": 9,
+      "id": "2129946688983077124",
+      "url": "https://x.com/kano955/status/2129946688983077124",
+      "handle": "kano955",
+      "name": "伏尔（Muse专营店🔥）",
+      "text": "新补货！Claude pro iOS实卡支付成品号，少量现货！🤏🤏🤏\n\n直接下单冲或联系我🚀\n\nClaude成品号｜GPTplus｜Muse手搓成品号，均有哦！\n🛒地址  https://t.co/1rH03jXPrd https://t.co/A2P2GMY6Bh",
+      "created_at": "2026-12-07T14:30:37.000Z",
+      "created_at_et": "2026-12-07 09:30 ET",
+      "metrics": {
+        "impression_count": 1549,
+        "reply_count": 3,
+        "like_count": 8,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 5
+      },
+      "links": [
+        "https://memai.vip"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude Pro iOS 实卡支付成品号，少量现货；价格未写",
+        "cover": "未写售后",
+        "diff": "价格与售后未写。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖是补货帖：「新补货！Claude pro iOS实卡支付成品号，少量现货」，附店铺地址 memai.vip，没有价格和售后。该作者历史已推荐帖（12-01）只是换网址的站点链接，没有这一商品。memai.vip 跳转到 16688.com.cn/shop/S676849，去掉脚本后正文为空，是前端壳页。评论中第三方 @ThanksuTrump 提醒「iOS实卡成品号最近Apple侧关联扫得挺狠……」，是一般性提示；另一第三方说「Pro 刚补就冲了」。",
+      "seller_post": "原帖：「新补货！Claude pro iOS实卡支付成品号，少量现货！」「直接下单冲或联系我」「Claude成品号｜GPTplus｜Muse手搓成品号，均有哦！」",
+      "seller_comment": "作者回复 @5yNMMShAXi5kYQg「老板这手速，抢茅台肯定也是一把好手😂」，未补充价格或售后。",
+      "landing": {
+        "url": "https://memai.vip",
+        "price": "",
+        "terms": "只读 GET 返回 200 并跳转到 https://www.16688.com.cn/shop/S676849，去掉脚本后正文为空（前端壳页）。未读到商品与售后条款。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "ThanksuTrump",
+          "id": "2130138034687660162",
+          "url": "https://x.com/ThanksuTrump/status/2130138034687660162",
+          "quote": "iOS实卡成品号最近Apple侧关联扫得挺狠，下单后先换干净设备登录再测支付记录，别一上来就重操作。",
+          "note": "第三方一般性提示，不是交易反馈",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "5yNMMShAXi5kYQg",
+          "id": "2129950075560534189",
+          "url": "https://x.com/5yNMMShAXi5kYQg/status/2129950075560534189",
+          "quote": "Pro 刚补就冲了，手慢真没了😏",
+          "note": "第三方自述抢到补货，未附订单。未核实",
+          "sentiment": "positive"
+        }
+      ],
+      "conflicts": [
+        "价格与售后未写。"
+      ],
+      "missing": [
+        "店铺页为壳页。",
+        "已读 4 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 4 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 返回 200 并跳转到 https://www.16688.com.cn/shop/S676849，去掉脚本后正文为空（前端壳页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖是补货帖：「新补货！Claude pro iOS实卡支付成品号，少量现货」，附店铺地址 memai.vip，没有价格和售后。该作者历史已推荐帖（12-01）只是换网址的站点链接，没有这一商品。memai.vip 跳转到 16688.com.cn/shop/S676849，去掉脚本后正文为空，是前端壳页。评论中第三方 @ThanksuTrump 提醒「iOS实卡成品号最近Apple侧关联扫得挺狠……」，是一般性提示；另一第三方说「Pro 刚补就冲了」。\n- 卖家自述：原帖：「新补货！Claude pro iOS实卡支付成品号，少量现货！」「直接下单冲或联系我」「Claude成品号｜GPTplus｜Muse手搓成品号，均有哦！」\n- 作者评论：作者回复 @5yNMMShAXi5kYQg「老板这手速，抢茅台肯定也是一把好手😂」，未补充价格或售后。\n- 落地页：只读 GET 返回 200 并跳转到 https://www.16688.com.cn/shop/S676849，去掉脚本后正文为空（前端壳页）。未读到商品与售后条款。未核实"
+    },
+    {
+      "n": 10,
+      "id": "2130049712526914037",
+      "url": "https://x.com/Hypewangyolo/status/2130049712526914037",
+      "handle": "Hypewangyolo",
+      "name": "Hype",
+      "text": "福利回馈粉丝❗️\n美区免 KYC 的 Claude Pro 配 IP 环境配置\n同行卖 400 的货现在网站 250 拍下秒发，还送防封指南\n只要下单就是秒发的现货\n月抛的号，续费需下个月下单一个新号\n所有客户端都能用 CLI、app、网页、桌面\nhttps://t.co/7x80tNsLTe",
+      "created_at": "2026-12-07T21:20:00.000Z",
+      "created_at_et": "2026-12-07 16:20 ET",
+      "metrics": {
+        "impression_count": 1374,
+        "reply_count": 2,
+        "like_count": 4,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 5
+      },
+      "links": [
+        "https://hypeai.cc/p/catalog-claude-pro-us-2"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "美区免 KYC Claude Pro 成品号，配 IP 环境，原帖称网站 250；月抛号",
+        "cover": "落地页只质保首登、明确不保封号；月抛号",
+        "diff": "X 链接卡片描述仍写「¥299/月」，商品页与原帖为 ¥250/月（卡片为旧描述）。；历史已推荐价格表（11-29/11-30）出现过 ¥250 Pro。",
+        "price_label": "Claude Pro 成品号 1 个月（美区免 KYC，配 IP，月抛） ¥250（原帖/商品页）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": true
+      },
+      "warranty_level": "no_ban",
+      "prices": [
+        {
+          "source": "原帖/商品页",
+          "product": "Claude Pro 成品号 1 个月（美区免 KYC，配 IP，月抛）",
+          "category": "pro",
+          "amount": 250,
+          "currency": "CNY",
+          "currency_assumed": false
+        }
+      ],
+      "warranty_note": "原帖「美区免 KYC 的 Claude Pro 配 IP 环境配置 同行卖 400 的货现在网站 250 拍下秒发」，并写「月抛的号，续费需下个月下单一个新号」。商品页 hypeai.cc/p/catalog-claude-pro-us-2 显示免 KYC ¥250/月，已过 KYC ¥350/月（已售罄），并写「质保 保 只质保首登」「风险 只质保首登，封号等情况均不保」「可能用三四天就被封」，FAQ「为什么不质保封号？……故我们无法质保封号」「是月抛的号，续费得找我们按当时的售价去收费换号」。价格与原帖一致，售后限定为首登。该作者历史已推荐的美区 Pro 多为 ¥299，11-29/11-30 价格表中有 ¥250 的 Pro；本条新增「月抛」「网站 250」的明确限定，按新价格/新条件计为新帖，但需注意历史已有 ¥250 Pro。评论中第三方 @Ilovegrokbot「昨天买了咱家的号，求私信」，是购买自述但没有说明售后结果。",
+      "seller_post": "原帖：「美区免 KYC 的 Claude Pro 配 IP 环境配置」「同行卖 400 的货现在网站 250 拍下秒发，还送防封指南」「月抛的号，续费需下个月下单一个新号」。",
+      "seller_comment": "评论首页未见作者回复。",
+      "landing": {
+        "url": "https://hypeai.cc/p/catalog-claude-pro-us-2",
+        "price": "免 KYC ¥250/月；已过 KYC ¥350/月（已售罄）",
+        "terms": "只读 GET 成功（商品页）。「质保 保 只质保首登 请第一时间登录验货，首登失败退款需要视频证明，首次登录验货后即视为交付完成」「风险 可能用三四天就被封」「风险 只质保首登，封号等情况均不保」；FAQ「为什么不质保封号？……故我们无法质保封号」「Claude Pro 成品号到期怎么办？ 是月抛的号，续费得找我们按当时的售价去收费换号」。支付宝 +6.8% 手续费。"
+      },
+      "third_party": [
+        {
+          "handle": "Ilovegrokbot",
+          "id": "2130119132968579567",
+          "url": "https://x.com/Ilovegrokbot/status/2130119132968579567",
+          "quote": "老板好，昨天买了咱家的号，求私信",
+          "note": "第一人称购买自述，未说明售后结果。未核实",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "babyxcatx",
+          "id": "2130132160057340086",
+          "url": "https://x.com/babyxcatx/status/2130132160057340086",
+          "quote": "要新加坡，我有新加坡宽带",
+          "note": "询问其他地区",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "X 链接卡片描述仍写「¥299/月」，商品页与原帖为 ¥250/月（卡片为旧描述）。",
+        "历史已推荐价格表（11-29/11-30）出现过 ¥250 Pro。"
+      ],
+      "missing": [
+        "无第一人称售后结果反馈。",
+        "已读 2 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 2 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（商品页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖「美区免 KYC 的 Claude Pro 配 IP 环境配置 同行卖 400 的货现在网站 250 拍下秒发」，并写「月抛的号，续费需下个月下单一个新号」。商品页 hypeai.cc/p/catalog-claude-pro-us-2 显示免 KYC ¥250/月，已过 KYC ¥350/月（已售罄），并写「质保 保 只质保首登」「风险 只质保首登，封号等情况均不保」「可能用三四天就被封」，FAQ「为什么不质保封号？……故我们无法质保封号」「是月抛的号，续费得找我们按当时的售价去收费换号」。价格与原帖一致，售后限定为首登。该作者历史已推荐的美区 Pro 多为 ¥299，11-29/11-30 价格表中有 ¥250 的 Pro；本条新增「月抛」「网站 250」的明确限定，按新价格/新条件计为新帖，但需注意历史已有 ¥250 Pro。评论中第三方 @Ilovegrokbot「昨天买了咱家的号，求私信」，是购买自述但没有说明售后结果。\n- 卖家自述：原帖：「美区免 KYC 的 Claude Pro 配 IP 环境配置」「同行卖 400 的货现在网站 250 拍下秒发，还送防封指南」「月抛的号，续费需下个月下单一个新号」。\n- 作者评论：评论首页未见作者回复。\n- 落地页：只读 GET 成功（商品页）。「质保 保 只质保首登 请第一时间登录验货，首登失败退款需要视频证明，首次登录验货后即视为交付完成」「风险 可能用三四天就被封」「风险 只质保首登，封号等情况均不保」；FAQ「为什么不质保封号？……故我们无法质保封号」「Claude Pro 成品号到期怎么办？ 是月抛的号，续费得找我们按当时的售价去收费换号」。支付宝 +6.8% 手续费。"
+    },
+    {
+      "n": 11,
+      "id": "2130134520154247574",
+      "url": "https://x.com/kevinsims3087/status/2130134520154247574",
+      "handle": "kevinsims3087",
+      "name": "Kevin",
+      "text": "你没看错❗️质保全程30天封号及订阅‼️‼️\n\n给客户最安心、最细腻的体验是宫园薰代充站的唯一信仰💗\n\n传送门：https://t.co/1rfwotKQ0X （接澳洲、越南Claude 成品号🔥 https://t.co/XQ2NC11SOA",
+      "created_at": "2026-12-08T02:57:00.000Z",
+      "created_at_et": "2026-12-07 21:57 ET",
+      "metrics": {
+        "impression_count": 1309,
+        "reply_count": 2,
+        "like_count": 3,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 1
+      },
+      "links": [
+        "https://ai-melody.shop"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "澳洲、越南 Claude 成品号（宫园薰代充站），价格未写",
+        "cover": "自称「质保全程30天封号及订阅」（卖家自述，店铺页未读到）",
+        "diff": "30 天封号质保的赔付方式（退款/换号/按天）和适用商品未写。；与历史已推荐的 7 天封号全额退款口径不同。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "ban_claim",
+      "prices": [],
+      "warranty_note": "原帖写「你没看错❗️质保全程30天封号及订阅‼️‼️」，并注明「接澳洲、越南Claude 成品号」。这是卖家自述的 30 天封号及订阅质保，但没写封号后是退款、换号还是按天退，也没写价格、适用档位和条件。该作者历史已推荐帖（12-07 交付）是「7天内封号直接安排全额退款」，本条改为「全程30天封号及订阅」，保障时长不同，属实质新条款。店铺 ai-melody.shop 首页只读到总则，商品目录为脚本加载，读不到该条款。评论中作者回答「越南 pro 号基本都不 kyc 啊」为「是的 越南pro不跳kyc」，与封号质保无关。",
+      "seller_post": "原帖：「你没看错❗️质保全程30天封号及订阅‼️‼️」「给客户最安心、最细腻的体验是宫园薰代充站的唯一信仰💗」「传送门：……（接澳洲、越南Claude 成品号🔥」。",
+      "seller_comment": "作者回复 @jay_home39410「是的 越南pro不跳kyc」。",
+      "landing": {
+        "url": "https://ai-melody.shop",
+        "price": "",
+        "terms": "只读 GET 成功（店铺首页）。首页只读到店铺总则：「已查看、兑换或使用的数字商品，能否退款请看对应商品页」「支付宝：店铺原因退款不扣手续费；……客户原因退款，扣 10% 手续费」；商品目录为脚本加载，未读到 30 天封号质保条款。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "jay_home39410",
+          "id": "2130183883182498188",
+          "url": "https://x.com/jay_home39410/status/2130183883182498188",
+          "quote": "越南 pro 号基本都不 kyc 啊",
+          "note": "第三方观点",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "zs1Sf1VyyeprZPV",
+          "id": "2130295455670325511",
+          "url": "https://x.com/zs1Sf1VyyeprZPV/status/2130295455670325511",
+          "quote": "用 Mac 跑 Claude 最怕代理突然断开……",
+          "note": "开源项目推广",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "30 天封号质保的赔付方式（退款/换号/按天）和适用商品未写。",
+        "与历史已推荐的 7 天封号全额退款口径不同。"
+      ],
+      "missing": [
+        "店铺商品目录为脚本加载；无第一人称赔付记录。",
+        "已读 3 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 3 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（店铺首页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖写「你没看错❗️质保全程30天封号及订阅‼️‼️」，并注明「接澳洲、越南Claude 成品号」。这是卖家自述的 30 天封号及订阅质保，但没写封号后是退款、换号还是按天退，也没写价格、适用档位和条件。该作者历史已推荐帖（12-07 交付）是「7天内封号直接安排全额退款」，本条改为「全程30天封号及订阅」，保障时长不同，属实质新条款。店铺 ai-melody.shop 首页只读到总则，商品目录为脚本加载，读不到该条款。评论中作者回答「越南 pro 号基本都不 kyc 啊」为「是的 越南pro不跳kyc」，与封号质保无关。\n- 卖家自述：原帖：「你没看错❗️质保全程30天封号及订阅‼️‼️」「给客户最安心、最细腻的体验是宫园薰代充站的唯一信仰💗」「传送门：……（接澳洲、越南Claude 成品号🔥」。\n- 作者评论：作者回复 @jay_home39410「是的 越南pro不跳kyc」。\n- 落地页：只读 GET 成功（店铺首页）。首页只读到店铺总则：「已查看、兑换或使用的数字商品，能否退款请看对应商品页」「支付宝：店铺原因退款不扣手续费；……客户原因退款，扣 10% 手续费」；商品目录为脚本加载，未读到 30 天封号质保条款。未核实"
+    },
+    {
+      "n": 12,
+      "id": "2129819265117409285",
+      "url": "https://x.com/heerxuan54188/status/2129819265117409285",
+      "handle": "heerxuan54188",
+      "name": "玄（低价AI代冲）看我主页🎒",
+      "text": "上架Claude pro美区成品号\n免k    质保掉订阅\n\nhttps://t.co/IQkczlVMFZ https://t.co/EIdORZK6i2",
+      "created_at": "2026-12-07T06:04:17.000Z",
+      "created_at_et": "2026-12-07 01:04 ET",
+      "metrics": {
+        "impression_count": 1239,
+        "reply_count": 0,
+        "like_count": 2,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 2
+      },
+      "links": [
+        "https://www.16688.com.cn/goods/G33160596"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude Pro 美区成品号，免 K，质保掉订阅；价格未写",
+        "cover": "质保掉订阅（不是封号质保）",
+        "diff": "掉订阅质保不等于封号质保。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖「上架Claude pro美区成品号 免k 质保掉订阅」，只写质保掉订阅，没有写封号。该作者历史已推荐帖（12-02 交付）是「Claude pro一条龙服务 459RMB……【质保封号】✅【质保掉订阅】✅」，本条是新上架的成品号且只写掉订阅，不能说成本条有封号质保。商品页 16688.com.cn/goods/G33160596 只读 GET 返回 200，去掉脚本后正文为空，是前端壳页。评论会话搜索没有回复。",
+      "seller_post": "原帖：「上架Claude pro美区成品号」「免k    质保掉订阅」。",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "https://www.16688.com.cn/goods/G33160596",
+        "price": "",
+        "terms": "只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未读到价格与售后条款。未核实"
+      },
+      "third_party": [],
+      "conflicts": [
+        "掉订阅质保不等于封号质保。"
+      ],
+      "missing": [
+        "商品页为壳页；价格未写；无评论。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖「上架Claude pro美区成品号 免k 质保掉订阅」，只写质保掉订阅，没有写封号。该作者历史已推荐帖（12-02 交付）是「Claude pro一条龙服务 459RMB……【质保封号】✅【质保掉订阅】✅」，本条是新上架的成品号且只写掉订阅，不能说成本条有封号质保。商品页 16688.com.cn/goods/G33160596 只读 GET 返回 200，去掉脚本后正文为空，是前端壳页。评论会话搜索没有回复。\n- 卖家自述：原帖：「上架Claude pro美区成品号」「免k    质保掉订阅」。\n- 作者评论：评论会话搜索无回复。\n- 落地页：只读 GET 返回 200，但页面去掉脚本后正文为空（前端壳页）。未读到价格与售后条款。未核实"
+    },
+    {
+      "n": 13,
+      "id": "2130035680281756067",
+      "url": "https://x.com/Aliadafu/status/2130035680281756067",
+      "handle": "Aliadafu",
+      "name": "Aliada（gpt源头）",
+      "text": "过k的pro成品号换了美区这边的新渠道重新接，美区注册+美区过k，一卡一充。\n\nclaude这边今天的认证和成品号价格：\n订阅kyc：普通地区88，美区148\n门户认证：普通地区180，美区230\n美区cvp认证：1688\n免k成品号：288\n过k成品号：330\n\n成品号有没有货看当天风控，都是先转账预订，没货就退款，能接受再来，别浪费双方时间。环境需要自己配好。\n\n售后规则：成品号质保首登和订阅，不质保封号，认证只认是不是秒封、有没有通过，秒封或者没过都不收费，没有秒封或者通过了认证这次服务就算结束。\n\n之前每次出问题渠道那边结完款，客户这边还补了一部分钱，算账后发现还亏钱，之后不会接受任何方面的扯皮，我也不会再补钱了，做生意提供服务，花时间，最后还要贴钱，换谁都做不下去，下单默认接受售后规则，cc的任何服务都有风险，既然选择做了就要能接受最坏的结果，接受不了就别下单，如果都说的这么清楚了服务结束后还要扯皮直接拉黑处理。",
+      "created_at": "2026-12-07T20:24:14.000Z",
+      "created_at_et": "2026-12-07 15:24 ET",
+      "metrics": {
+        "impression_count": 898,
+        "reply_count": 0,
+        "like_count": 2,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 3
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 认证与成品号：订阅 KYC 普通地区 88 / 美区 148；门户认证 普通 180 / 美区 230；美区 CVP 认证 1688；免 K 成品号 288；过 K 成品号 330",
+        "cover": "成品号质保首登和订阅、不质保封号；认证只认秒封或未通过（不收费），不含后期封号",
+        "diff": "认证「秒封」的时间窗口未写。",
+        "price_label": "订阅 KYC（普通地区） ¥88（币种未写，按人民币记）（原帖）；订阅 KYC（美区） ¥148（币种未写，按人民币记）（原帖）；门户认证（普通地区） ¥180（币种未写，按人民币记）（原帖）；门户认证（美区） ¥230（币种未写，按人民币记）（原帖）；美区 CVP 认证 ¥1688（币种未写，按人民币记）（原帖）；免 K 成品号 ¥288（币种未写，按人民币记）（原帖）；过 K 成品号 ¥330（币种未写，按人民币记）（原帖）"
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": true,
+        "no_ban": true
+      },
+      "warranty_level": "no_ban",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "订阅 KYC（普通地区）",
+          "category": "kyc",
+          "amount": 88,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "订阅 KYC（美区）",
+          "category": "kyc",
+          "amount": 148,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "门户认证（普通地区）",
+          "category": "kyc",
+          "amount": 180,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "门户认证（美区）",
+          "category": "kyc",
+          "amount": 230,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "美区 CVP 认证",
+          "category": "other",
+          "amount": 1688,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "免 K 成品号",
+          "category": "pro",
+          "amount": 288,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖",
+          "product": "过 K 成品号",
+          "category": "pro",
+          "amount": 330,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ],
+      "warranty_note": "原帖是当日价格表，并写明售后规则：「成品号质保首登和订阅，不质保封号，认证只认是不是秒封、有没有通过，秒封或者没过都不收费，没有秒封或者通过了认证这次服务就算结束。」还写「过k的pro成品号换了美区这边的新渠道重新接」。该作者历史已推荐帖（12-05 交付）订阅 KYC 95、门户 200，且 12-03 帖称不再售卖过 K 成品号；本条价格不同并重新接过 K 成品号，属新价格/新条件。原帖无外链。评论会话搜索无回复。",
+      "seller_post": "原帖：「订阅kyc：普通地区88，美区148」「门户认证：普通地区180，美区230」「美区cvp认证：1688」「免k成品号：288」「过k成品号：330」「售后规则：成品号质保首登和订阅，不质保封号，认证只认是不是秒封、有没有通过，秒封或者没过都不收费……」",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无外链，未访问。无落地页。未核实"
+      },
+      "third_party": [],
+      "conflicts": [
+        "认证「秒封」的时间窗口未写。"
+      ],
+      "missing": [
+        "无落地页、无评论。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无外链，未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖是当日价格表，并写明售后规则：「成品号质保首登和订阅，不质保封号，认证只认是不是秒封、有没有通过，秒封或者没过都不收费，没有秒封或者通过了认证这次服务就算结束。」还写「过k的pro成品号换了美区这边的新渠道重新接」。该作者历史已推荐帖（12-05 交付）订阅 KYC 95、门户 200，且 12-03 帖称不再售卖过 K 成品号；本条价格不同并重新接过 K 成品号，属新价格/新条件。原帖无外链。评论会话搜索无回复。\n- 卖家自述：原帖：「订阅kyc：普通地区88，美区148」「门户认证：普通地区180，美区230」「美区cvp认证：1688」「免k成品号：288」「过k成品号：330」「售后规则：成品号质保首登和订阅，不质保封号，认证只认是不是秒封、有没有通过，秒封或者没过都不收费……」\n- 作者评论：评论会话搜索无回复。\n- 落地页：原帖无外链，未访问。无落地页。未核实"
+    },
+    {
+      "n": 14,
+      "id": "2129871751526162908",
+      "url": "https://x.com/WhiteAi66/status/2129871751526162908",
+      "handle": "WhiteAi66",
+      "name": "White",
+      "text": "WhiteAI 的全球客户数量已经突破了 500 人，其中大约百分之60为俄罗斯人，为了感谢近期国内外客户的支持与信任，我们决定开启一轮限时优惠活动。\n\nClaude Max 美区 KYC 已验证账号，限时售价仅需 1488 元。\n\n这段时间，我们不仅在持续扩展全球供应链，已经具备多个主流国家和地区的 Claude Ultra 和max的交付能力，同时也在加速推进 WhiteAI 的国际化发展。\n\n并且，我们的网站已经完成中文、英文、俄文三语优化，并新增了更多加密货币支付方式，让不同国家和地区的客户拥有更加便捷的购买体验。\n\n从最开始服务国内客户，到如今拥有大量俄罗斯及其他国家的长期复购客户，我们的团队、供应链、交付效率和售后服务都在不断进步。\n\n我们不想局限于单一市场，更不想把精力浪费在无休止的价格战上。\n\n我们希望通过全球化的供应链、可靠的交付质量和负责任的售后服务，让更多来自世界各地的客户认识 WhiteAI。\n\n我的网站：https://t.co/w8Ez5n5XRQ\n\n感谢每一位信任我们的朋友。\n\n好的产品值得走向世界，好的服务不应该有国界。\n\nWhiteAI，继续进化。🌍",
+      "created_at": "2026-12-07T09:32:51.000Z",
+      "created_at_et": "2026-12-07 04:32 ET",
+      "metrics": {
+        "impression_count": 769,
+        "reply_count": 1,
+        "like_count": 7,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 5
+      },
+      "links": [
+        "http://whiteaishop.com"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude Max 美区 KYC 已验证账号，限时售价 1488 元",
+        "cover": "原帖未写售后；落地页为 24 小时首登核验保障，未写封号",
+        "diff": "原帖「限时售价仅需 1488 元」与商品页单件 ¥1538、2 件起 ¥1488 不一致。",
+        "price_label": "Claude Max 美区 KYC 已验证账号（限时） ¥1488（原帖）；Claude Max 成品号｜美国 · KYC 已过（单件） ¥1538（商品页）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": false
+      },
+      "warranty_level": "first_login",
+      "prices": [
+        {
+          "source": "原帖",
+          "product": "Claude Max 美区 KYC 已验证账号（限时）",
+          "category": "other",
+          "amount": 1488,
+          "currency": "CNY",
+          "currency_assumed": false
+        },
+        {
+          "source": "商品页",
+          "product": "Claude Max 成品号｜美国 · KYC 已过（单件）",
+          "category": "other",
+          "amount": 1538,
+          "currency": "CNY",
+          "currency_assumed": false
+        }
+      ],
+      "warranty_note": "原帖宣布限时优惠：「Claude Max 美区 KYC 已验证账号，限时售价仅需 1488 元」，没写售后。网站 whiteaishop.com 用 http 访问返回 500，改用 https 访问成功；商品页「Claude Max 成品号｜美国 · KYC 已过」单价 ¥1538.00，同款数量优惠「2 件起，每件 ¥1488.00」，页面写「首登保障 24 小时首登核验免费兜底」。即原帖 1488 元对应页面上 2 件起的单价，单件为 1538 元，存在价格口径差异；落地页保障为首登，不是封号质保。该作者历史已推荐帖多为交付日记，没有 1488 的 Max 报价。",
+      "seller_post": "原帖：「我们决定开启一轮限时优惠活动。」「Claude Max 美区 KYC 已验证账号，限时售价仅需 1488 元。」「我的网站：……」。",
+      "seller_comment": "评论首页只有第三方「开始耍起了」，无作者补充。",
+      "landing": {
+        "url": "https://whiteaishop.com/products/local-white-claude-max-americas",
+        "price": "Claude Max 成品号｜美国 · KYC 已过 ¥1538.00/件；2 件起每件 ¥1488.00",
+        "terms": "http://whiteaishop.com 只读 GET 返回 500；https://whiteaishop.com 及 Max 商品页只读 GET 成功。「首登保障 24 小时首登核验免费兜底」「24 小时首登质保包含什么范围？ 交付后 24 小时内首次登录若发现账号状态、套餐或邮箱异常，免额外费用协助核查或处理」。"
+      },
+      "third_party": [
+        {
+          "handle": "Androidp9bg",
+          "id": "2129963709976248586",
+          "url": "https://x.com/Androidp9bg/status/2129963709976248586",
+          "quote": "开始耍起了",
+          "note": "闲聊",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "原帖「限时售价仅需 1488 元」与商品页单件 ¥1538、2 件起 ¥1488 不一致。"
+      ],
+      "missing": [
+        "未见封号相关售后条款。",
+        "已读 1 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 1 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：http://whiteaishop.com 只读 GET 返回 500；https://whiteaishop.com 及 Max 商品页只读 GET 成功。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖宣布限时优惠：「Claude Max 美区 KYC 已验证账号，限时售价仅需 1488 元」，没写售后。网站 whiteaishop.com 用 http 访问返回 500，改用 https 访问成功；商品页「Claude Max 成品号｜美国 · KYC 已过」单价 ¥1538.00，同款数量优惠「2 件起，每件 ¥1488.00」，页面写「首登保障 24 小时首登核验免费兜底」。即原帖 1488 元对应页面上 2 件起的单价，单件为 1538 元，存在价格口径差异；落地页保障为首登，不是封号质保。该作者历史已推荐帖多为交付日记，没有 1488 的 Max 报价。\n- 卖家自述：原帖：「我们决定开启一轮限时优惠活动。」「Claude Max 美区 KYC 已验证账号，限时售价仅需 1488 元。」「我的网站：……」。\n- 作者评论：评论首页只有第三方「开始耍起了」，无作者补充。\n- 落地页：http://whiteaishop.com 只读 GET 返回 500；https://whiteaishop.com 及 Max 商品页只读 GET 成功。「首登保障 24 小时首登核验免费兜底」「24 小时首登质保包含什么范围？ 交付后 24 小时内首次登录若发现账号状态、套餐或邮箱异常，免额外费用协助核查或处理」。"
+    },
+    {
+      "n": 15,
+      "id": "2129997949476413878",
+      "url": "https://x.com/Jackaback123/status/2129997949476413878",
+      "handle": "Jackaback123",
+      "name": "Jack",
+      "text": "当前的Claude的最新价格，我们做长期续费，希望彼此都保护号的质量，我们可以稳定同号续费，权重你会越用越高。每个号背后都是真柬埔寨人+实名认证+手机卡+实名实体银行卡+家庭IP\n不论Pro，Max, Ultra均已过KYC\n托管方案包一次封号赔偿，适合需求更稳定的用户 https://t.co/8nY1tUzYwx",
+      "created_at": "2026-12-07T17:54:19.000Z",
+      "created_at_et": "2026-12-07 12:54 ET",
+      "metrics": {
+        "impression_count": 696,
+        "reply_count": 3,
+        "like_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 7
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude Pro/Max/Ultra 成品号（均已过 KYC，柬埔寨真人实名），另有托管方案；价格在配图",
+        "cover": "「托管方案包一次封号赔偿」（卖家自述，仅限托管方案；价格在配图中，正文未写）",
+        "diff": "「包一次封号赔偿」仅限托管方案，赔偿内容未写；正文称「最新价格」但价格只在配图。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "ban_claim",
+      "prices": [],
+      "warranty_note": "原帖正文说「当前的Claude的最新价格」，但价格在配图里，正文没有数字；写「不论Pro，Max, Ultra均已过KYC」「托管方案包一次封号赔偿，适合需求更稳定的用户」。封号赔偿只写在「托管方案」上，且是「一次」，没有写赔偿金额、方式和适用条件，不能扩展为所有成品号都包封号。该作者历史已推荐帖（12-05 交付）是 NODERA 首发价格（Pro ¥259 / Max 5x ¥1,149 / Ultra ¥1,999），本条新增「托管方案包一次封号赔偿」表述。原帖外链只有图片。评论中第三方问「托管费是美金，我没看错吧」「max号包ip吗」，首页未见作者答复。",
+      "seller_post": "原帖：「当前的Claude的最新价格，我们做长期续费」「每个号背后都是真柬埔寨人+实名认证+手机卡+实名实体银行卡+家庭IP」「不论Pro，Max, Ultra均已过KYC」「托管方案包一次封号赔偿，适合需求更稳定的用户」。",
+      "seller_comment": "作者回复 @kim123oxo「dm」。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无店铺外链（仅图片），未访问。无落地页。配图未做 OCR。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "Rudy1768780",
+          "id": "2130125294367543557",
+          "url": "https://x.com/Rudy1768780/status/2130125294367543557",
+          "quote": "托管费是美金，我没看错吧",
+          "note": "询问币种，首页未见答复",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "Kevinuvz54",
+          "id": "2130082368266572230",
+          "url": "https://x.com/Kevinuvz54/status/2130082368266572230",
+          "quote": "max号包ip吗，怎么买",
+          "note": "询问",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "kim123oxo",
+          "id": "2130133193382822146",
+          "url": "https://x.com/kim123oxo/status/2130133193382822146",
+          "quote": "怎么买",
+          "note": "询问",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "「包一次封号赔偿」仅限托管方案，赔偿内容未写；正文称「最新价格」但价格只在配图。"
+      ],
+      "missing": [
+        "配图价格未读取；无落地页。",
+        "已读 4 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 4 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无店铺外链（仅图片），未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖正文说「当前的Claude的最新价格」，但价格在配图里，正文没有数字；写「不论Pro，Max, Ultra均已过KYC」「托管方案包一次封号赔偿，适合需求更稳定的用户」。封号赔偿只写在「托管方案」上，且是「一次」，没有写赔偿金额、方式和适用条件，不能扩展为所有成品号都包封号。该作者历史已推荐帖（12-05 交付）是 NODERA 首发价格（Pro ¥259 / Max 5x ¥1,149 / Ultra ¥1,999），本条新增「托管方案包一次封号赔偿」表述。原帖外链只有图片。评论中第三方问「托管费是美金，我没看错吧」「max号包ip吗」，首页未见作者答复。\n- 卖家自述：原帖：「当前的Claude的最新价格，我们做长期续费」「每个号背后都是真柬埔寨人+实名认证+手机卡+实名实体银行卡+家庭IP」「不论Pro，Max, Ultra均已过KYC」「托管方案包一次封号赔偿，适合需求更稳定的用户」。\n- 作者评论：作者回复 @kim123oxo「dm」。\n- 落地页：原帖无店铺外链（仅图片），未访问。无落地页。配图未做 OCR。未核实"
+    },
+    {
+      "n": 16,
+      "id": "2129809641442021882",
+      "url": "https://x.com/cryptoviceke/status/2129809641442021882",
+      "handle": "cryptoviceke",
+      "name": "123",
+      "text": "克劳德KYC\n\nClaude KYC验证结果现已发布！\n\n已完成的验证结果\n\n支持批量交易\n\n只接受真诚的买家\n\n价格合理，欢迎私下谈判\n\n如果您有兴趣购买，请私信我了解详情！\n\n高效的沟通 | 诚实的交易 | 欢迎合作\n\n美国🇺🇸良好的通过率和效率\nALL KYC AVAILABLE \n\n#Claude #KYC #cryptocurrency #claudeAi #web3 https://t.co/b6eKPh9vCZ",
+      "created_at": "2026-12-07T05:26:03.000Z",
+      "created_at_et": "2026-12-07 00:26 ET",
+      "metrics": {
+        "impression_count": 602,
+        "reply_count": 1,
+        "like_count": 3,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude KYC 验证服务（称「已完成的验证结果」，支持批量，价格私下谈判，私信）",
+        "cover": "未写售后",
+        "diff": "「已完成的验证结果」具体指代不明确；无价格与售后。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖「Claude KYC验证结果现已发布！ 已完成的验证结果 支持批量交易」，「价格合理，欢迎私下谈判」，是 KYC 验证服务广告，没有价格和售后条款。同日 @K5fkycrypto（146 浏览）发了同一文案，按同日同文只取浏览最高的本条。该作者在已推荐库中没有历史帖。原帖外链只有图片。评论只有一条第三方「how much」。",
+      "seller_post": "原帖：「Claude KYC验证结果现已发布！」「已完成的验证结果」「支持批量交易」「价格合理，欢迎私下谈判」「如果您有兴趣购买，请私信我了解详情！」。",
+      "seller_comment": "评论首页未见作者回复。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+      },
+      "third_party": [
+        {
+          "handle": "cylyzw",
+          "id": "2129931871383646248",
+          "url": "https://x.com/cylyzw/status/2129931871383646248",
+          "quote": "how much",
+          "note": "询价，首页未见答复",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "「已完成的验证结果」具体指代不明确；无价格与售后。"
+      ],
+      "missing": [
+        "无落地页。",
+        "已读 1 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 1 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无店铺外链（仅图片），未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖「Claude KYC验证结果现已发布！ 已完成的验证结果 支持批量交易」，「价格合理，欢迎私下谈判」，是 KYC 验证服务广告，没有价格和售后条款。同日 @K5fkycrypto（146 浏览）发了同一文案，按同日同文只取浏览最高的本条。该作者在已推荐库中没有历史帖。原帖外链只有图片。评论只有一条第三方「how much」。\n- 卖家自述：原帖：「Claude KYC验证结果现已发布！」「已完成的验证结果」「支持批量交易」「价格合理，欢迎私下谈判」「如果您有兴趣购买，请私信我了解详情！」。\n- 作者评论：评论首页未见作者回复。\n- 落地页：原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+    },
+    {
+      "n": 17,
+      "id": "2129866786795589837",
+      "url": "https://x.com/lipengyouup/status/2129866786795589837",
+      "handle": "lipengyouup",
+      "name": "种植园🪑🐉",
+      "text": "ChatGPT 免费版不够用？Claude 不知道怎么开？\n我这边都能办：ChatGPT 直充自己号，\n质保一个月Claude 成品号，\n质保首登需要的老板私我https://t.co/ZFb3iWISD1\n#ChatGPT #Claude #OpenAI #AI会员 #GPT\n#ChatGPT #Claude #OpenAI #AI会员 #GPT https://t.co/tC6ZR7Bl8p",
+      "created_at": "2026-12-07T09:13:07.000Z",
+      "created_at_et": "2026-12-07 04:13 ET",
+      "metrics": {
+        "impression_count": 550,
+        "reply_count": 4,
+        "like_count": 3,
+        "repost_count": 0,
+        "quote_count": 1,
+        "bookmark_count": 0
+      },
+      "links": [
+        "https://aidaili.cc"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "ChatGPT 直充、Claude 成品号（价格未写）",
+        "cover": "原帖同时出现「质保一个月」与「质保首登」，指向不清；同作者当晚价格帖写「成品号质保首登，不保封号」",
+        "diff": "原帖「质保一个月Claude 成品号」与「质保首登」并列，指向不清。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": false
+      },
+      "warranty_level": "first_login",
+      "prices": [],
+      "warranty_note": "原帖是通用模板广告：「我这边都能办：ChatGPT 直充自己号，质保一个月Claude 成品号，质保首登需要的老板私我」。句子断句不清，「质保一个月」可能指 ChatGPT 直充，也可能指 Claude 成品号；同作者当晚 20:22 ET 的价格帖（本日第 20 条）写「（直充质保一个月，成品号质保首登，不保封号）」，据此 Claude 成品号应为首登质保、不保封号。评论中第三方问「Claude 成品号只保首登的话，用着容易封吗」，作者答「ip网络环境要好点。不然怎么都容易挨。」，没有承诺封号保障。落地页 aidaili.cc 列表显示 Claude Pro 美区成品免 K 号带 IP 408、不带 IP 368，与第 20 条一致，商品页写「质保仅覆盖首次登录」。同日 @fly_in_X（167 浏览）发了几乎相同的模板文案，浏览较低未入选。",
+      "seller_post": "原帖：「我这边都能办：ChatGPT 直充自己号，」「质保一个月Claude 成品号，」「质保首登需要的老板私我」。",
+      "seller_comment": "作者回复 @Pengchenop「ip网络环境要好点。不然怎么都容易挨。」；回复 @NiuNiuGPU「肯定要有售后的」；回复 @CyborgNiuMa「找我就行」。",
+      "landing": {
+        "url": "https://aidaili.cc",
+        "price": "Claude Pro 美区成品免 K 号 带一个月家宽 IP 408.00；不带 IP 368.00",
+        "terms": "只读 GET 成功（店铺列表页）。列表：「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆） — 408.00」「Claude Pro 美区成品免K号 · 不带 IP（质保首次登陆） — 368.00」；商品页「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」。"
+      },
+      "third_party": [
+        {
+          "handle": "Pengchenop",
+          "id": "2129917174026584259",
+          "url": "https://x.com/Pengchenop/status/2129917174026584259",
+          "quote": "Claude 成品号只保首登的话，用着容易封吗",
+          "note": "询问，作者答 IP 环境要好",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "CyborgNiuMa",
+          "id": "2129887951253622984",
+          "url": "https://x.com/CyborgNiuMa/status/2129887951253622984",
+          "quote": "等跑路了找谁质保",
+          "note": "质疑，不是交易反馈",
+          "sentiment": "neutral"
+        },
+        {
+          "handle": "Duolinto",
+          "id": "2129869532802302215",
+          "url": "https://x.com/Duolinto/status/2129869532802302215",
+          "quote": "先收藏了 回头有需要找你",
+          "note": "意向，不是交易反馈",
+          "sentiment": "neutral"
+        }
+      ],
+      "conflicts": [
+        "原帖「质保一个月Claude 成品号」与「质保首登」并列，指向不清。"
+      ],
+      "missing": [
+        "原帖无价格。",
+        "已读 8 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 8 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（店铺列表页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖是通用模板广告：「我这边都能办：ChatGPT 直充自己号，质保一个月Claude 成品号，质保首登需要的老板私我」。句子断句不清，「质保一个月」可能指 ChatGPT 直充，也可能指 Claude 成品号；同作者当晚 20:22 ET 的价格帖（本日第 20 条）写「（直充质保一个月，成品号质保首登，不保封号）」，据此 Claude 成品号应为首登质保、不保封号。评论中第三方问「Claude 成品号只保首登的话，用着容易封吗」，作者答「ip网络环境要好点。不然怎么都容易挨。」，没有承诺封号保障。落地页 aidaili.cc 列表显示 Claude Pro 美区成品免 K 号带 IP 408、不带 IP 368，与第 20 条一致，商品页写「质保仅覆盖首次登录」。同日 @fly_in_X（167 浏览）发了几乎相同的模板文案，浏览较低未入选。\n- 卖家自述：原帖：「我这边都能办：ChatGPT 直充自己号，」「质保一个月Claude 成品号，」「质保首登需要的老板私我」。\n- 作者评论：作者回复 @Pengchenop「ip网络环境要好点。不然怎么都容易挨。」；回复 @NiuNiuGPU「肯定要有售后的」；回复 @CyborgNiuMa「找我就行」。\n- 落地页：只读 GET 成功（店铺列表页）。列表：「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆） — 408.00」「Claude Pro 美区成品免K号 · 不带 IP（质保首次登陆） — 368.00」；商品页「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」。"
+    },
+    {
+      "n": 18,
+      "id": "2129888200101625998",
+      "url": "https://x.com/happycat_wang/status/2129888200101625998",
+      "handle": "happycat_wang",
+      "name": "开发者猫叔",
+      "text": "claude 免kyc成品号 ultra还用max都有，gpt pro 20x成品号也有，有需要的老铁来😀支持大厂和工作室来对接。",
+      "created_at": "2026-12-07T10:38:12.000Z",
+      "created_at_et": "2026-12-07 05:38 ET",
+      "metrics": {
+        "impression_count": 409,
+        "reply_count": 0,
+        "like_count": 3,
+        "repost_count": 0,
+        "quote_count": 1,
+        "bookmark_count": 2
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 免 KYC 成品号（Ultra、Max 等），GPT Pro 20x 成品号，支持对接",
+        "cover": "未写售后",
+        "diff": "价格与售后未写。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "unstated",
+      "prices": [],
+      "warranty_note": "原帖「claude 免kyc成品号 ultra还用max都有，gpt pro 20x成品号也有，有需要的老铁来😀支持大厂和工作室来对接。」，是成品号出售帖，没有价格和售后。该作者在已推荐库中没有历史帖。原帖无外链，评论会话搜索无回复。",
+      "seller_post": "原帖：「claude 免kyc成品号 ultra还用max都有，gpt pro 20x成品号也有，有需要的老铁来😀支持大厂和工作室来对接。」",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无外链，未访问。无落地页。未核实"
+      },
+      "third_party": [],
+      "conflicts": [
+        "价格与售后未写。"
+      ],
+      "missing": [
+        "无评论、无落地页。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无外链，未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖「claude 免kyc成品号 ultra还用max都有，gpt pro 20x成品号也有，有需要的老铁来😀支持大厂和工作室来对接。」，是成品号出售帖，没有价格和售后。该作者在已推荐库中没有历史帖。原帖无外链，评论会话搜索无回复。\n- 卖家自述：原帖：「claude 免kyc成品号 ultra还用max都有，gpt pro 20x成品号也有，有需要的老铁来😀支持大厂和工作室来对接。」\n- 作者评论：评论会话搜索无回复。\n- 落地页：原帖无外链，未访问。无落地页。未核实"
+    },
+    {
+      "n": 19,
+      "id": "2129846745492549793",
+      "url": "https://x.com/ikun_dio/status/2129846745492549793",
+      "handle": "ikun_dio",
+      "name": "ikun_AI",
+      "text": "弹 KYC 不用慌\n\nKYC 不是 A 畜验证\n\n弹门户验证说明你账户被监控了\n\n 不知道怎么 Claude 门户验证的可以去我店铺看看，10 分钟内质保，验证被封包退 https://t.co/IK9kpoAdcP",
+      "created_at": "2026-12-07T07:53:29.000Z",
+      "created_at_et": "2026-12-07 02:53 ET",
+      "metrics": {
+        "impression_count": 274,
+        "reply_count": 0,
+        "like_count": 0,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0
+      },
+      "links": [],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 门户验证代办（店铺），价格未写",
+        "cover": "门户验证：10 分钟内质保，验证被封包退（卖家自述，只限 10 分钟内，不含后期封号）",
+        "diff": "「验证被封」是否包括验证过程中的封号、退款比例未写。",
+        "price_label": ""
+      },
+      "terms": {
+        "refund_promise": true,
+        "first_login_only": false,
+        "no_ban": false
+      },
+      "warranty_level": "instant_refund",
+      "prices": [],
+      "warranty_note": "原帖写「不知道怎么 Claude 门户验证的可以去我店铺看看，10 分钟内质保，验证被封包退」。这是卖家自述的 10 分钟内验证被封包退，属 KYC/门户验证的短时退款，没有说覆盖之后的后期封号；价格没写。原帖外链只有图片，没有店铺链接。该作者在已推荐库中没有历史帖。评论会话搜索无回复。",
+      "seller_post": "原帖：「弹 KYC 不用慌」「弹门户验证说明你账户被监控了」「不知道怎么 Claude 门户验证的可以去我店铺看看，10 分钟内质保，验证被封包退」。",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "",
+        "price": "",
+        "terms": "原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+      },
+      "third_party": [],
+      "conflicts": [
+        "「验证被封」是否包括验证过程中的封号、退款比例未写。"
+      ],
+      "missing": [
+        "无店铺链接、无评论。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 原帖无店铺外链（仅图片），未访问。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖写「不知道怎么 Claude 门户验证的可以去我店铺看看，10 分钟内质保，验证被封包退」。这是卖家自述的 10 分钟内验证被封包退，属 KYC/门户验证的短时退款，没有说覆盖之后的后期封号；价格没写。原帖外链只有图片，没有店铺链接。该作者在已推荐库中没有历史帖。评论会话搜索无回复。\n- 卖家自述：原帖：「弹 KYC 不用慌」「弹门户验证说明你账户被监控了」「不知道怎么 Claude 门户验证的可以去我店铺看看，10 分钟内质保，验证被封包退」。\n- 作者评论：评论会话搜索无回复。\n- 落地页：原帖无店铺外链（仅图片），未访问。无落地页。未核实"
+    },
+    {
+      "n": 20,
+      "id": "2130110735300849751",
+      "url": "https://x.com/lipengyouup/status/2130110735300849751",
+      "handle": "lipengyouup",
+      "name": "种植园🪑🐉",
+      "text": "GPT今日价格（随汇率波动，随用随拍不用囤货）：\nPlus代充：119.9\nPro100：650\nPro200：1080\nPro500：3259\n\nClaude成品号：\nPro不带IP：368\nPro带IP：408\n\n我这里的ChatGPT都是直充到你自己的号，不用换号，自己的邮箱、记录、对话全都在，不怕号丢。自动秒充，独享直充，质保一个月。\n\nClaude都是美区成品免K号，正规渠道一卡一充，质保首登。Pro带IP那款还附送一个月家宽IP，Ultra能下单就是能开。\n\n便宜的号到处都是，但号的成本就在那，我不做那种用两天就掉订阅、封号的号，最后折腾的还是你自己。我这边的号贵一点，胜在稳，售后也一直在。\n\n自助下单地址：https://t.co/mFzyVHY8Ua\n（直充质保一个月，成品号质保首登，不保封号）",
+      "created_at": "2026-12-08T01:22:29.000Z",
+      "created_at_et": "2026-12-07 20:22 ET",
+      "metrics": {
+        "impression_count": 238,
+        "reply_count": 0,
+        "like_count": 1,
+        "repost_count": 0,
+        "quote_count": 0,
+        "bookmark_count": 0
+      },
+      "links": [
+        "https://aidaili.cc"
+      ],
+      "promo": [],
+      "priority": false,
+      "summary": {
+        "service": "Claude 美区成品免 K 号：Pro 不带 IP 368，Pro 带 IP 408；GPT 直充价格另列",
+        "cover": "成品号质保首登，明确不保封号（原帖括号注明）",
+        "diff": "无评论。",
+        "price_label": "Claude Pro 美区成品免 K 号（不带 IP） ¥368（币种未写，按人民币记）（原帖/落地页）；Claude Pro 美区成品免 K 号（带 IP） ¥408（币种未写，按人民币记）（原帖/落地页）"
+      },
+      "terms": {
+        "refund_promise": false,
+        "first_login_only": true,
+        "no_ban": true
+      },
+      "warranty_level": "no_ban",
+      "prices": [
+        {
+          "source": "原帖/落地页",
+          "product": "Claude Pro 美区成品免 K 号（不带 IP）",
+          "category": "pro",
+          "amount": 368,
+          "currency": "CNY",
+          "currency_assumed": true
+        },
+        {
+          "source": "原帖/落地页",
+          "product": "Claude Pro 美区成品免 K 号（带 IP）",
+          "category": "pro",
+          "amount": 408,
+          "currency": "CNY",
+          "currency_assumed": true
+        }
+      ],
+      "warranty_note": "原帖列出 Claude 成品号「Pro不带IP：368」「Pro带IP：408」，并在末尾括号注明「（直充质保一个月，成品号质保首登，不保封号）」。即 Claude 成品号只保首登、不保封号。落地页 aidaili.cc 列表与商品页价格一致（408 / 368），商品页写「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」。该作者历史已推荐帖（12-05 交付）是自助充值站上线帖，没有 Claude 价格，本条有新价格与明确售后限定。评论会话搜索无回复。",
+      "seller_post": "原帖：「Claude成品号： Pro不带IP：368 Pro带IP：408」「Claude都是美区成品免K号，正规渠道一卡一充，质保首登。」「（直充质保一个月，成品号质保首登，不保封号）」。",
+      "seller_comment": "评论会话搜索无回复。",
+      "landing": {
+        "url": "https://aidaili.cc",
+        "price": "Claude Pro 美区成品免 K 号 带一个月家宽 IP 408.00；不带 IP 368.00",
+        "terms": "只读 GET 成功（店铺列表页与商品页）。「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆） — 408.00」「Claude Pro 美区成品免K号 · 不带 IP（质保首次登陆） — 368.00」；商品页「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」"
+      },
+      "third_party": [],
+      "conflicts": [],
+      "missing": [
+        "无评论。",
+        "已读 0 条回复，仍有 next_token，未继续翻页。"
+      ],
+      "coverage": "评论 2026-12-08 09:29 ET–09:31 ET：已读 0 条（conversation_id 搜索首页，最多 25 条），仍有 next_token，未继续翻页；落地页 2026-12-08 09:30 ET 只读 HTTP GET：只读 GET 成功（店铺列表页与商品页）。未登录、未下单、未联系卖家。",
+      "narrative": "- 核查结论：原帖列出 Claude 成品号「Pro不带IP：368」「Pro带IP：408」，并在末尾括号注明「（直充质保一个月，成品号质保首登，不保封号）」。即 Claude 成品号只保首登、不保封号。落地页 aidaili.cc 列表与商品页价格一致（408 / 368），商品页写「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」。该作者历史已推荐帖（12-05 交付）是自助充值站上线帖，没有 Claude 价格，本条有新价格与明确售后限定。评论会话搜索无回复。\n- 卖家自述：原帖：「Claude成品号： Pro不带IP：368 Pro带IP：408」「Claude都是美区成品免K号，正规渠道一卡一充，质保首登。」「（直充质保一个月，成品号质保首登，不保封号）」。\n- 作者评论：评论会话搜索无回复。\n- 落地页：只读 GET 成功（店铺列表页与商品页）。「Claude Pro 美区成品免K号 · 带一个月家宽 IP（质保首次登陆） — 408.00」「Claude Pro 美区成品免K号 · 不带 IP（质保首次登陆） — 368.00」；商品页「质保仅覆盖首次登录；不是全周期售后或永久不封号保证」「免 KYC 是不是保证不封号？ 不是。」"
+    }
+  ]
+}

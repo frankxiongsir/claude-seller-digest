@@ -1,0 +1,239 @@
+{
+  "title": "Claude 公开卖家帖每日汇总",
+  "post_date_et": "2026-12-07",
+  "window": {
+    "label": "ET natural day 2026-12-07 00:00–2026-12-08 00:00",
+    "start_et": "2026-12-07 00:00 ET",
+    "end_et": "2026-12-08 00:00 ET",
+    "start_utc": "2026-12-07T05:00:00Z",
+    "end_utc": "2026-12-08T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "type": "daily_digest",
+  "status": "pending",
+  "github_sync": {
+    "status": "pending"
+  },
+  "delivered_at_et": null,
+  "fetched_at_et": "检索 2026-12-08 09:11–09:15 ET；入选帖全文与指标 2026-12-08 09:28 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
+  "verified_at_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
+  "prices_as_of_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
+  "comments_at_et": "2026-12-08 09:29 ET–09:31 ET",
+  "prepared_at_et": "2026-12-08 09:38 ET",
+  "timezone": "America/New_York (ET, UTC-5)",
+  "post_count": 20,
+  "sort": "impression_count desc, reply_count desc, like_count desc",
+  "notes": "2026-12-07 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Claude (质保封号 OR 封号包赔 OR 封号退款 OR 按天退款 OR 封号就赔 OR 秒封退款 OR 封号包换 OR 不成功退款) -is:retweet",
+      "slices": [
+        [
+          "2026-12-07T05:00:00Z",
+          "2026-12-07T11:00:00Z"
+        ],
+        [
+          "2026-12-07T11:00:00Z",
+          "2026-12-07T17:00:00Z"
+        ],
+        [
+          "2026-12-07T17:00:00Z",
+          "2026-12-07T23:00:00Z"
+        ],
+        [
+          "2026-12-07T23:00:00Z",
+          "2026-12-08T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "Claude (成品号 OR 代充 OR 出号 OR 补货 OR 现货 OR 开号 OR 稳定号) -is:retweet",
+      "slices": [
+        [
+          "2026-12-07T05:00:00Z",
+          "2026-12-07T11:00:00Z"
+        ],
+        [
+          "2026-12-07T11:00:00Z",
+          "2026-12-07T17:00:00Z"
+        ],
+        [
+          "2026-12-07T17:00:00Z",
+          "2026-12-07T23:00:00Z"
+        ],
+        [
+          "2026-12-07T23:00:00Z",
+          "2026-12-08T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Claude (KYC OR 门户验证 OR 过k OR 过K OR Portal) (退款 OR 质保 OR 包过 OR 秒过 OR 验证 OR 代过) -is:retweet",
+      "slices": [
+        [
+          "2026-12-07T05:00:00Z",
+          "2026-12-07T11:00:00Z"
+        ],
+        [
+          "2026-12-07T11:00:00Z",
+          "2026-12-07T17:00:00Z"
+        ],
+        [
+          "2026-12-07T17:00:00Z",
+          "2026-12-07T23:00:00Z"
+        ],
+        [
+          "2026-12-07T23:00:00Z",
+          "2026-12-08T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q4",
+      "query": "Claude (出售 OR 卖号 OR 账号) (Pro OR Max OR Ultra OR 成品 OR 代充) -is:retweet",
+      "slices": [
+        [
+          "2026-12-07T05:00:00Z",
+          "2026-12-07T11:00:00Z"
+        ],
+        [
+          "2026-12-07T11:00:00Z",
+          "2026-12-07T17:00:00Z"
+        ],
+        [
+          "2026-12-07T17:00:00Z",
+          "2026-12-07T23:00:00Z"
+        ],
+        [
+          "2026-12-07T23:00:00Z",
+          "2026-12-08T05:00:00Z"
+        ]
+      ]
+    }
+  ],
+  "pages_log": [
+    "q1ap1:25+",
+    "q1ap2:3+",
+    "q1ap3:0",
+    "q1bp1:25+",
+    "q1bp2:10+",
+    "q1bp3:0",
+    "q1cp1:3+",
+    "q1cp2:0",
+    "q1dp1:25+",
+    "q1dp2:0",
+    "q2ap1:25+",
+    "q2ap2:25+",
+    "q2ap3:25+",
+    "q2ap4:25+",
+    "q2ap5:23+",
+    "q2ap6:25+",
+    "q2ap7:24+",
+    "q2ap8:3+",
+    "q2ap9:0",
+    "q2bp1:25+",
+    "q2bp2:25+",
+    "q2bp3:25+",
+    "q2bp4:25+",
+    "q2bp5:25+",
+    "q2bp6:23+",
+    "q2bp7:20+",
+    "q2bp8:0",
+    "q2cp1:24+",
+    "q2cp2:18+",
+    "q2cp3:0",
+    "q2dp1:25+",
+    "q2dp2:25+",
+    "q2dp3:25+",
+    "q2dp4:25+",
+    "q2dp5:25+",
+    "q2dp6:25+",
+    "q2dp7:20+",
+    "q2dp8:0",
+    "q3ap1:23+",
+    "q3ap2:25+",
+    "q3ap3:24+",
+    "q3ap4:23+",
+    "q3ap5:11+",
+    "q3ap6:0",
+    "q3bp1:24+",
+    "q3bp2:24+",
+    "q3bp3:25+",
+    "q3bp4:0",
+    "q3cp1:25+",
+    "q3cp2:2+",
+    "q3cp3:0",
+    "q3dp1:25+",
+    "q3dp2:23+",
+    "q3dp3:20+",
+    "q3dp4:0",
+    "q4ap1:25+",
+    "q4ap2:25+",
+    "q4ap3:25+",
+    "q4ap4:22+",
+    "q4ap5:0",
+    "q4bp1:25+",
+    "q4bp2:25+",
+    "q4bp3:20+",
+    "q4bp4:0",
+    "q4cp1:24+",
+    "q4cp2:0",
+    "q4dp1:25+",
+    "q4dp2:25+",
+    "q4dp3:25+",
+    "q4dp4:16+",
+    "q4dp5:0"
+  ],
+  "stats": {
+    "pages": 71,
+    "raw_hits": 1202,
+    "unique_in_window": 890,
+    "already_recommended_hit": 0,
+    "recommended_total_before": 504,
+    "rough_ok": 388,
+    "seller_offer": 189,
+    "after_history_dupe": 187,
+    "after_sameday_dupe": 169,
+    "selected": 20
+  },
+  "verification_coverage": {
+    "comments": "每帖 conversation_id 搜索首页最多 25 条（2026-12-08 09:29 ET–09:31 ET）",
+    "landing_ok": [
+      "hypeai.cc/p/catalog-claude-pro-us-2（商品页）",
+      "shop.weremoonlight75.site/products 及 /products/claude-pro-us-account-with-ip",
+      "aidaili.cc 及 Claude Pro 商品页",
+      "whiteaishop.com（https）及 /products/local-white-claude-max-americas"
+    ],
+    "landing_general_only": [
+      "ai-melody.shop（首页总则，商品目录脚本加载）"
+    ],
+    "landing_shell": [
+      "xiaocaoai.vip（Loading…）",
+      "16688.com.cn/shop/SHIER",
+      "16688.com.cn/goods/G33160596",
+      "memai.vip（跳转 16688.com.cn/shop/S676849）"
+    ],
+    "landing_blocked": [
+      "wzyp.cn/shop/876AVROP（WAF 验证页，作者评论链接）",
+      "http://whiteaishop.com (500，https 成功)"
+    ],
+    "other": [],
+    "not_visited": [
+      "QQ/微信/Telegram 私聊",
+      "图片内价格/二维码",
+      "无外链帖：daitu0822、XingYao47854、Crypto0xhei、Aliadafu、Jackaback123、cryptoviceke、happycat_wang、ikun_dio"
+    ]
+  },
+  "files": [
+    "digest.md",
+    "Claude卖家帖日报_2026-12-07_ET.md",
+    "posts.json",
+    "metadata.json",
+    "verification.md",
+    "verification.json",
+    "day.json"
+  ]
+}
