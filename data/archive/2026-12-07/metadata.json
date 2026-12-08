@@ -10,11 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "github_sync": {
-    "status": "pending"
-  },
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-08T09:46:00-05:00",
   "fetched_at_et": "检索 2026-12-08 09:11–09:15 ET；入选帖全文与指标 2026-12-08 09:28 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
   "verified_at_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
   "prices_as_of_et": "评论 2026-12-08 09:29 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-08 09:30 ET 只读 HTTP GET，未做浏览器复查。hypeai.cc 商品页、shop.weremoonlight75.site 商品页、aidaili.cc 店铺列表与商品页、whiteaishop.com（https）首页与 Max 商品页可读；ai-melody.shop 只读到店铺总则（商品目录为脚本加载）；xiaocaoai.vip 为前端壳页（只有 Loading…），16688.com.cn 店铺页/商品页（含 memai.vip 跳转）为前端壳页无正文；wzyp.cn 店铺页为 WAF 验证页；whiteaishop.com 用 http 访问返回 500（https 成功）；QQ/微信/Telegram 私聊、图片内价格未访问/未读取；无外链帖只能核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。各会话评论接口均返回 next_token，未继续翻页。",
@@ -23,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-07 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。",
+  "notes": "2026-12-07 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-08T09:46:00-05:00 完整交付，已追加去重记录。",
   "queries": [
     {
       "id": "q1",
@@ -235,5 +232,15 @@
     "verification.md",
     "verification.json",
     "day.json"
-  ]
+  ],
+  "github_sync": {
+    "status": "pushed_pending",
+    "repo": "https://github.com/frankxiongsir/claude-seller-digest",
+    "branch": "main",
+    "commit": "febb769e31c23e6415ea3ea2a761f87ffea2b36d",
+    "commit_url": "https://github.com/frankxiongsir/claude-seller-digest/commit/febb769e31c23e6415ea3ea2a761f87ffea2b36d",
+    "parent": "af9d64fb43e41e7e1533bed1de695eca435c3bdc",
+    "remote_verified_at_et": "2026-12-08 09:50 ET",
+    "feed_check": "passed"
+  }
 }
