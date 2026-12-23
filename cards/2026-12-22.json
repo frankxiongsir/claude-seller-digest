@@ -1,0 +1,48 @@
+{
+ "day": "2026-12-22",
+ "since": "2026-12-16",
+ "n": 5,
+ "min": 280,
+ "med": 380,
+ "max": 549,
+ "headline": "只有 2 家自称封号包赔",
+ "top": [
+  {
+   "price": 280,
+   "from": false,
+   "level": "unstated",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 299,
+   "from": false,
+   "level": "first_login",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 380,
+   "from": false,
+   "level": "ban_claim",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 468,
+   "from": false,
+   "level": "first_login",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 549,
+   "from": false,
+   "level": "ban_claim",
+   "risk": "high",
+   "conflict": true
+  }
+ ],
+ "line1": "2 家<em>只保首登</em>：能登录一次就算交付，之后被封不管。",
+ "line2": "最贵的标到 <em>¥549</em>，是最低价的 2.0 倍；5 家说法前后矛盾。"
+}
