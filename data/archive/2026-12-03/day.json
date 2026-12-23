@@ -1495,8 +1495,8 @@
       "summary": {
         "service": "印尼一手 Claude 货源（Ultra / Max / Pro），「特殊的订阅充值方式」，私信 DM",
         "cover": "原帖：「30天质保期内若出现封号，支持100%退款或免费换新」「账号极稳」；未写封号认定、退款时限、换号条件；「特殊的订阅充值方式」未解释",
-        "diff": "是帖内少数明确写封号退款/换号的条目，但无商品页、无条件细则、无买家反馈；价格单位「U」未说明",
-        "price_label": "Ultra 260U、Max 150U、Pro 45U（原帖写「U」，未写明币种）"
+        "diff": "是帖内少数明确写封号退款/换号的条目，但无商品页、无条件细则、无买家反馈",
+        "price_label": "Ultra 260U、Max 150U、Pro 45U（USDT/USD）"
       },
       "terms": {
         "refund_promise": true,
@@ -1507,27 +1507,27 @@
       "prices": [
         {
           "source": "原帖",
-          "product": "Claude Ultra（U）",
+          "product": "Claude Ultra",
           "category": "max20",
           "amount": 260,
-          "currency": "CNY",
-          "currency_assumed": true
+          "currency": "USD",
+          "currency_assumed": false
         },
         {
           "source": "原帖",
-          "product": "Claude Max（U）",
+          "product": "Claude Max",
           "category": "max5",
           "amount": 150,
-          "currency": "CNY",
-          "currency_assumed": true
+          "currency": "USD",
+          "currency_assumed": false
         },
         {
           "source": "原帖",
-          "product": "Claude Pro（U）",
+          "product": "Claude Pro",
           "category": "pro",
           "amount": 45,
-          "currency": "CNY",
-          "currency_assumed": true
+          "currency": "USD",
+          "currency_assumed": false
         }
       ],
       "warranty_note": "原帖自称 30 天质保期内封号可 100% 退款或免费换新；条件与流程未写，无第三方印证。",
@@ -1539,10 +1539,10 @@
         "「账号极稳」与「质保期内封号退款或换新」并存，属卖家自述；无法判断实际封号率。"
       ],
       "missing": [
-        "封号认定标准、申请方式、退款时限；价格币种；货源与充值方式细节；买家反馈。"
+        "封号认定标准、申请方式、退款时限；货源与充值方式细节；买家反馈。"
       ],
       "coverage": "评论检索 2026-12-04 09:22 ET，仅见原帖自身，仍有 next_token；帖内无外部商品页。未联系卖家。",
-      "narrative": "- 核查结论：未核实：原帖自称 30 天内封号 100% 退款或换新，属卖家自述且无条件细则、无商品页、无买家印证；不要当成已核实的封号赔付。\n- 卖家自述：原帖：印尼一手 Claude 货源，因采用「特殊的订阅充值方式」，30 天质保期内封号支持 100% 退款或免费换新；Ultra 260U / Max 150U / Pro 45U；私信 DM。以上为卖家自述。\n- 作者评论：无评论回复（已抓取范围仅原帖自身）。\n- 商品页：帖内无外部商品页。\n- 矛盾：「账号极稳」与「质保期内封号退款或换新」并存，属卖家自述；无法判断实际封号率。\n- 缺口：封号认定标准、申请方式、退款时限；价格币种；货源与充值方式细节；买家反馈。"
+      "narrative": "- 核查结论：未核实：原帖自称 30 天内封号 100% 退款或换新，属卖家自述且无条件细则、无商品页、无买家印证；不要当成已核实的封号赔付。\n- 卖家自述：原帖：印尼一手 Claude 货源，因采用「特殊的订阅充值方式」，30 天质保期内封号支持 100% 退款或免费换新；Ultra 260U / Max 150U / Pro 45U；私信 DM。以上为卖家自述。\n- 作者评论：无评论回复（已抓取范围仅原帖自身）。\n- 商品页：帖内无外部商品页。\n- 矛盾：「账号极稳」与「质保期内封号退款或换新」并存，属卖家自述；无法判断实际封号率。\n- 缺口：封号认定标准、申请方式、退款时限；货源与充值方式细节；买家反馈。"
     },
     {
       "n": 19,

@@ -1,0 +1,694 @@
+[
+  {
+    "n": 1,
+    "id": "2135318366684643574",
+    "handle": "lulu47659889738",
+    "url": "https://x.com/lulu47659889738/status/2135318366684643574",
+    "conclusion": "原帖是价目帖：Claude Pro 380，Max「质保 1400、不质保 1100」，送「纯血马来 IP」，写「质保封号 只卖个人开发者」，没有写 5x 还是 20x，也没有外链。作者在评论里补了两句：「1400 质保 400手续费换新」「不质保1100」，也就是质保版的赔付方式是换新号、另收 400 元手续费，不是退款；Pro 是否含质保没有回答（评论「pro包不包封号」在已读首页没有作者回复）。没有落地页可核对。评论区（已读 25 条，另有更多未翻页）里第三方主要是询价和嫌贵（「市场价pro卖240」），另有一条招代理推广。",
+    "service": "Claude Pro ¥380；Claude Max 质保版 ¥1400、不质保版 ¥1100（档位原帖未写 5x/20x）；送马来 IP（限时限量），只卖个人开发者，反代/蒸馏勿扰",
+    "seller_post": "原帖：「claude pro 380」「max质保1400 不质保1100」「送100多的纯血马来ip（限时限量）」「质保封号 只卖个人开发者」「反代 蒸馏勿扰」。",
+    "seller_comment": "作者回复 @ccning5375 @Stephen35181845：「1400 质保 400手续费换新」「不质保1100」。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖只有 2 张图片，无外链，未访问。无落地页。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "chnqin35689632",
+        "id": "2135588034863358436",
+        "url": "https://x.com/chnqin35689632/status/2135588034863358436",
+        "quote": "pro包不包封号",
+        "note": "询问 Pro 是否包封号；已读首页未见作者回复",
+        "sentiment": "neutral"
+      },
+      {
+        "handle": "Michaelimc0",
+        "id": "2135610741646651554",
+        "url": "https://x.com/Michaelimc0/status/2135610741646651554",
+        "quote": "兄弟市场价pro卖240你这么贵",
+        "note": "第三方嫌贵，称市场价 Pro ¥240，未核实",
+        "sentiment": "negative"
+      },
+      {
+        "handle": "zhh1428379",
+        "id": "2135612524703916078",
+        "url": "https://x.com/zhh1428379/status/2135612524703916078",
+        "quote": "美国ip30 号125 kyc 70 你去哪成本300？",
+        "note": "第三方称自己的成本更低，未核实",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「质保封号」的赔付形式只在作者评论里以「400 手续费换新」出现，原帖未写。",
+      "Pro ¥380 是否含质保没有回答。"
+    ],
+    "missing": [
+      "无落地页；2 张价目/说明图片未读取。",
+      "已读 25 条回复，仍有 next_token，未继续翻页；评论里另有 @tiantian1245 的招代理推广，与本条条款无关。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 25 条，接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链，无落地页可读。 未登录、未下单、未联系卖家。",
+    "replies_read": 25
+  },
+  {
+    "n": 2,
+    "id": "2135383104726728761",
+    "handle": "kevinsims3087",
+    "url": "https://x.com/kevinsims3087/status/2135383104726728761",
+    "conclusion": "原帖只写「0 封号率Claude成品号」「max、ultra均已存活20天以上，就是不死」，让客户联系拿货，没有价格、质保、退款条款。落地页 ai-melody.shop 本次只读 GET 返回 504（CDN 回源超时），没读到商品和条款。评论里买家问「跑台子也不死？」「后续续费也稳定吗」，作者只回复「真的特别稳」，没有补条款。",
+    "service": "Claude Max / Ultra 成品号（宣称「0 封号率」「存活 20 天以上」），价格原帖未写，下单站 ai-melody.shop",
+    "seller_post": "原帖：「0 封号率Claude成品号有人需要吗」「目前max、ultra均已存活20天以上，就是不死」「需要的老板联系我拿货」。",
+    "seller_comment": "作者回复 @ikai_freedom00「真的特别稳」；回复 @maddiexxo46399「好了」（对私信请求）。未补质保。",
+    "landing": {
+      "url": "https://ai-melody.shop",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 返回 504（上游回源超时），未读到商品、价格或条款。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "XieTt61973",
+        "id": "2135505945090556119",
+        "url": "https://x.com/XieTt61973/status/2135505945090556119",
+        "quote": "跑台子也不死？",
+        "note": "买家提问，作者未补充条款",
+        "sentiment": "neutral"
+      },
+      {
+        "handle": "eeert6qds",
+        "id": "2135592577365946460",
+        "url": "https://x.com/eeert6qds/status/2135592577365946460",
+        "quote": "后续续费也稳定吗",
+        "note": "买家提问，已读首页未见作者回复",
+        "sentiment": "neutral"
+      },
+      {
+        "handle": "AsscAsscccs",
+        "id": "2135605463278616861",
+        "url": "https://x.com/AsscAsscccs/status/2135605463278616861",
+        "quote": "越南mac m4，一机一ip，质保封号！",
+        "note": "他人在评论区推销自己的服务，非本卖家条款",
+        "sentiment": "neutral"
+      },
+      {
+        "handle": "JunoJude99",
+        "id": "2135430835994234908",
+        "url": "https://x.com/JunoJude99/status/2135430835994234908",
+        "quote": "点进去没有呀",
+        "note": "称链接点不进去，未核实",
+        "sentiment": "negative"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 8 条，最近的已推荐帖日期：2026-12-07；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "「0 封号率」是卖家宣称，帖子没写任何质保。"
+    ],
+    "missing": [
+      "落地页 504，条款读不到；无价格。",
+      "已读 8 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 8 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：ai-melody.shop 本次返回 504。 未登录、未下单、未联系卖家。",
+    "replies_read": 8
+  },
+  {
+    "n": 3,
+    "id": "2135379264157728774",
+    "handle": "FLMdongtianfudi",
+    "url": "https://x.com/FLMdongtianfudi/status/2135379264157728774",
+    "conclusion": "原帖写「官方正规信用卡代充，无需提供账号密码、本人账号直充」「24 小时自助发卡秒兑」「享 29 天订阅质保」「卡密未充值成功原路退」，没有价格。这是订阅质保和充值失败退款，不是封号质保。落地页 fangai.cc 只读到前端壳页（无正文），条款未核实。评论里有人嫌「质保才29天有点短」，另一人质疑帖里 Opus 5.6 的版本说法。",
+    "service": "Claude 官方信用卡代充（直充本人账号，无需账号密码），24 小时自助发卡秒兑；价格原帖未写，站点 fangai.cc",
+    "seller_post": "原帖：「我们提供官方正规信用卡代充，无需提供账号密码、本人账号直充享完整权益」「24 小时自助发卡秒兑」「享 29 天订阅质保」「卡密未充值成功原路退」。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "https://fangai.cc",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200，前端壳页（Vue 打包，无正文），价格与条款未读到。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "ori_526kv",
+        "id": "2135379730438258951",
+        "url": "https://x.com/ori_526kv/status/2135379730438258951",
+        "quote": "这代充质保才29天有点短啊",
+        "note": "第三方认为质保期短，未核实",
+        "sentiment": "negative"
+      },
+      {
+        "handle": "ajs6888",
+        "id": "2135402663340921142",
+        "url": "https://x.com/ajs6888/status/2135402663340921142",
+        "quote": "5.6是哪来的版本号，我怎么没见官宣？",
+        "note": "对帖中版本号的疑问，与条款无关",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 5 条，最近的已推荐帖日期：2026-12-06；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "「订阅质保」不等于封号质保，原帖没写封号。"
+    ],
+    "missing": [
+      "落地页壳页，价格与条款未读到。",
+      "已读 2 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 2 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：fangai.cc 为前端壳页。 未登录、未下单、未联系卖家。",
+    "replies_read": 2
+  },
+  {
+    "n": 4,
+    "id": "2135280331020521949",
+    "handle": "heerxuan54188",
+    "url": "https://x.com/heerxuan54188/status/2135280331020521949",
+    "conclusion": "原帖写「现在市面上就我们一家质保封号质保kyc的了 价格还这么低」，没有写价格。落地页 xuan7891.com（本次 GET 200）写：「目前仅提供加拿大账号」「封号、掉订阅均享质保」「订阅期内如遇账号被封或订阅提前失效，我们会按剩余订阅时长退款，或补发新账号」，Claude Pro 账号（含部署）¥549。所以封号质保有页面条款（退款或补号二选一，页面自述），但原帖说的「质保kyc」在页面上没有读到对应条款。评论区无回复。",
+    "service": "Claude 部署一条龙（Opus 5.6 发布后「爆单」），价格原帖未写；落地页 xuan7891.com：加拿大本地开户 Claude Pro 成品账号（含部署）¥549",
+    "seller_post": "原帖：「Claude部署一条龙又爆单了」「现在市面上就我们一家质保封号质保kyc的了 价格还这么低」「做代理你只管宣传即可」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "https://xuan7891.com",
+      "price": "Claude Pro 账号（含部署，加拿大）¥549",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200。页面：「目前仅提供加拿大账号」「封号、掉订阅均享质保」「订阅期内如遇账号被封或订阅提前失效，我们会按剩余订阅时长退款，或补发新账号」；未读到 KYC 质保条款。"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 7 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "原帖「质保kyc」在页面首页未读到对应条款。",
+      "页面「退款或补发新账号」二选一的决定方、免责条件未写。"
+    ],
+    "missing": [
+      "原帖未写价格，¥549 来自落地页，非发帖当日快照。",
+      "评论区无回复；4 张图片未读取。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：xuan7891.com 首页可读（含 Claude Pro ¥549 与质保条款）。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 5,
+    "id": "2135255575546204328",
+    "handle": "vc0jt",
+    "url": "https://x.com/vc0jt/status/2135255575546204328",
+    "conclusion": "原帖是 Opus 5.6 上线后的代充和成品号预约广告：「有账号的，直接上网站充值」「没账号的，私信我预约成品号，正常24–48小时交货」。没有价格，没有质保、退款条款。落地页 yc5.xyz 只读到前端壳页（无正文）。评论里 @AlexZhang0524 说「我看claude的充值，跳kyc不退」，没有说明是不是指这家；作者在另一条评论里提到站内「有个中转」（API 中转，不在本日报范围）。",
+    "service": "Claude 代充（有账号直接站内充值）+ 成品号预约（私信预约，正常 24–48 小时交货）；另含 GPT、Gemini、Grok 代充；价格原帖未写，站点 yc5.xyz",
+    "seller_post": "原帖：「Claude 代充」「有账号的，直接上网站充值」「没账号的，私信我预约成品号，正常24–48小时交货」「除了 Claude，GPT、Gemini、Grok 等主流 AI 会员也都支持代充」。",
+    "seller_comment": "作者回复 @lll1132569「量大吗？不大直接去链接里，里面有个中转」；回复 @0xQzai「执行命令 出击」。均未涉及质保。",
+    "landing": {
+      "url": "https://yc5.xyz",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200，前端壳页（Vue 打包，无正文），商品与条款未读到。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "AlexZhang0524",
+        "id": "2135418165001916471",
+        "url": "https://x.com/AlexZhang0524/status/2135418165001916471",
+        "quote": "我看claude的充值，跳kyc不退，我是没跳过kyc，但不知道会不会有",
+        "note": "第三方担心充值后弹 KYC 不退，未指明是不是本卖家，非成交记录",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 6 条，最近的已推荐帖日期：2026-12-05；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "评论里「跳 KYC 不退」没有说明对象，不能当作本卖家条款。"
+    ],
+    "missing": [
+      "落地页壳页；无价格、无质保。",
+      "已读 6 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 6 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：yc5.xyz 为前端壳页。 未登录、未下单、未联系卖家。",
+    "replies_read": 6
+  },
+  {
+    "n": 6,
+    "id": "2135388040340357278",
+    "handle": "yulai1228",
+    "url": "https://x.com/yulai1228/status/2135388040340357278",
+    "conclusion": "原帖写 Persona（非门户）59 元、Portal（门户）89 元，「全自动操作，预计 3–5 分钟完成」「支持开发票，验证失败、交付后秒封全额退款」。这是 KYC 失败和秒封的退款，没写后期封号。落地页 yulai.space/categories/claude 本次只读到「Loading…」壳页，价格与条款未核实。评论里只有一条路人留言求代过验证。同作者同日另有一条 59 元重复报价（2135569362232951052，937 浏览），按同文重复只取浏览最高的本条。",
+    "service": "Claude KYC 代验证：Persona（非门户）¥59、Portal（门户）¥89，全自动 3–5 分钟，支持开发票",
+    "seller_post": "原帖：「Persona（非门户）验证｜59 元」「Portal（门户）验证｜89 元」「全自动操作，预计 3–5 分钟完成」「验证失败、交付后秒封全额退款」。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "https://yulai.space/categories/claude",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200，只读到「Loading…」前端壳页，价格与条款未读到。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "kipzIgnatius",
+        "id": "2135409029987897764",
+        "url": "https://x.com/kipzIgnatius/status/2135409029987897764",
+        "quote": "Text me i need your services Claude verification",
+        "note": "路人留言求代过 KYC，非买家反馈",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「秒封」没有时间窗口；与后期封号不是一回事。"
+    ],
+    "missing": [
+      "落地页壳页；原帖附 1 个视频未读取。",
+      "已读 1 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 1 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：yulai.space 为前端壳页。 未登录、未下单、未联系卖家。",
+    "replies_read": 1
+  },
+  {
+    "n": 7,
+    "id": "2135352685062971833",
+    "handle": "Hypewangyolo",
+    "url": "https://x.com/Hypewangyolo/status/2135352685062971833",
+    "conclusion": "原帖只写「Claude Pro 是现货下单秒发的 囤了很多量」，没有价格和质保。落地页 hypeai.cc 商品页（GET 200）写：Claude Pro 成品号（配全套 IP 环境）免 KYC ¥299/月（划线 ¥399），已过 KYC ¥350/月（已售罄）；「质保 只质保首登；请第一时间登录验货，首登失败退款需要视频证明」「风险 可能用三四天就被封」「为什么不质保封号？……我们无法质保封号」「交付时间 付款后最晚一天内发货……急单不接」。所以实际条款是只保首登、明确不保封号，且交付时间与原帖「秒发」不一致。",
+    "service": "Claude Pro 成品号（配全套 IP 环境）：免 KYC ¥299/月（划线 ¥399）；已过 KYC ¥350/月（页面标已售罄）；原帖称「现货下单秒发」",
+    "seller_post": "原帖：「体验 Opus5.6！」「Claude Pro 是现货下单秒发的」「囤了很多量」。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "https://hypeai.cc/p/catalog-claude-pro-us-2",
+      "price": "Claude Pro 成品号 免 KYC ¥299/月（划线 ¥399）；已过 KYC ¥350/月（已售罄）；支付宝另收 6.8% 手续费",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200。页面：「只质保首登；请第一时间登录验货，首登失败退款需要视频证明，首次登录验货后即视为交付完成」「只质保首登，封号等情况均不保」「可能用三四天就被封」「付款后最晚一天内发货……急单不接」。"
+    },
+    "third_party": [
+      {
+        "handle": "augmiTool",
+        "id": "2135370372669419735",
+        "url": "https://x.com/augmiTool/status/2135370372669419735",
+        "quote": "我之前用了一个月的成品 Max，iOS 订阅的，用谷歌邮箱登录在家宽 VPS 上。我前几天过期之后，用接码给成品号邮箱找回来，现在可以正常登录。",
+        "note": "第一人称使用自述：称用过一个月成品 Max，过期后找回邮箱仍可登录，并询问换 IP、转美卡续费的风险；未说明买自谁，未附订单，未核实",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 17 条，最近的已推荐帖日期：2026-12-07；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "原帖「现货下单秒发」与页面「最晚一天内发货」不一致。",
+      "原帖未提的「只质保首登、不保封号」在页面上写得很明确。"
+    ],
+    "missing": [
+      "原帖未写价格，价格来自落地页，非发帖当日快照。",
+      "已读 1 条回复（提问，作者未回），仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 1 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：hypeai.cc 商品页可读（含价格与条款）。 未登录、未下单、未联系卖家。",
+    "replies_read": 1
+  },
+  {
+    "n": 8,
+    "id": "2135275527389016404",
+    "handle": "heerxuan54188",
+    "url": "https://x.com/heerxuan54188/status/2135275527389016404",
+    "conclusion": "原帖只有一句「美区免K Claude pro成品号」加商品链接，没有价格和质保。商品页 16688.com.cn/goods/G90437951 本次只读到前端壳页（无正文）。无评论。同作者自己的网站 xuan7891.com 页面写的是加拿大账号和封号质保，是另一个商品，这里不混用。",
+    "service": "美区免 K Claude Pro 成品号（商品链接 16688.com.cn/goods/G90437951），价格原帖未写",
+    "seller_post": "原帖：「美区免K Claude pro成品号」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "https://www.16688.com.cn/goods/G90437951",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200，前端壳页（无正文），商品、价格、售后条款未读到。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 7 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "本条未写质保；同作者另一条帖的质保口径不能套用。"
+    ],
+    "missing": [
+      "商品页壳页；无价格。",
+      "无评论；1 张图片未读取。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：16688.com.cn 商品页为前端壳页。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 9,
+    "id": "2135395424626409633",
+    "handle": "sben96001",
+    "url": "https://x.com/sben96001/status/2135395424626409633",
+    "conclusion": "原帖写「英区Claude team回归，英国实体卡➕企业住址开号，还是之前的老规矩，现在不垫付不砍价，需要直接主页卡网下单」，没有价格、质保、链接。评论里 @Cythos13 说「网站挂了」，作者回复「ok了ok了，我刚到英国的家」（没有解释）；@Ddddf1v 说「team一直在线，稳不稳另说了」。没有可核对的落地页。",
+    "service": "英区 Claude Team（英国实体卡 + 企业住址开号），不垫付、不砍价，主页卡网下单；价格原帖未写",
+    "seller_post": "原帖：「英区Claude team回归」「英国实体卡➕企业住址开号」「现在不垫付不砍价」「需要直接主页卡网下单」。",
+    "seller_comment": "作者回复 @Cythos13「ok了ok了，我刚到英国的家」；回复 @SuixinXmoments「哈哈，在x上面住欧洲的人很多」。未涉及条款。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖无外链（让客户去主页卡网），未访问。无落地页。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "Cythos13",
+        "id": "2135408040580907144",
+        "url": "https://x.com/Cythos13/status/2135408040580907144",
+        "quote": "网站挂了",
+        "note": "第三方称商店网站打不开，未核实",
+        "sentiment": "negative"
+      },
+      {
+        "handle": "Ddddf1v",
+        "id": "2135410469955596783",
+        "url": "https://x.com/Ddddf1v/status/2135410469955596783",
+        "quote": "team一直在线，稳不稳另说了",
+        "note": "第三方对稳定性的看法，未核实",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「网站挂了」的反馈与作者的回复之间没有说明是否已恢复。"
+    ],
+    "missing": [
+      "无价格、无链接、无质保。",
+      "已读 7 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 7 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 7
+  },
+  {
+    "n": 10,
+    "id": "2135246500292674040",
+    "handle": "zhushi830",
+    "url": "https://x.com/zhushi830/status/2135246500292674040",
+    "conclusion": "原帖是卖家自述的两周部署回顾：Max 32 台阵亡 3 台，Ultra 15 台阵亡约 6 台，Pro 3 台阵亡 1 台（按卖家数字折算约 9%、40%、33%），并写「既然我们承诺了封号全额退，售后就一定会履行到底」「一般封号后我们会先帮忙申诉，申诉不通过就退款」，还说主页网站有「封号包退款服务」的成品号。作者在评论里补充：部署在客户自己的电脑上，价格包含所有，只需自备一台设备。没有价格、没有链接、没有退款期限；2 张图片未读取。",
+    "service": "Claude 部署服务（部署在客户自己的电脑上，价格包含全部，客户自备一台设备）；原帖未写价格；另引导看主页的成品号网站",
+    "seller_post": "原帖：「Max：32 台，阵亡 3 台；Ultra：15 台，阵亡约 6 台；Pro：3 台，阵亡 1 台」「既然我们承诺了封号全额退，售后就一定会履行到底」「一般封号后我们会先帮忙申诉，申诉不通过就退款」。",
+    "seller_comment": "作者回复 @alsoisok「部署在您的电脑上使用，价格包含所有的。您只需要准备一台设备」。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖无外链（2 张图片，主页网站未给链接），未访问。无落地页。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "alsoisok",
+        "id": "2135253545888678375",
+        "url": "https://x.com/alsoisok/status/2135253545888678375",
+        "quote": "部署在我的电脑上，还是你的电脑上，价格包含梯子吗",
+        "note": "潜在买家提问，作者已答",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「封号全额退」没有期限和计算方式；阵亡数字为卖家自述，无法核实。"
+    ],
+    "missing": [
+      "无价格、无落地页；2 张图片未读取。",
+      "已读 2 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 2 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 2
+  },
+  {
+    "n": 11,
+    "id": "2135344603087671656",
+    "handle": "MingXiang652521",
+    "url": "https://x.com/MingXiang652521/status/2135344603087671656",
+    "conclusion": "原帖是一单交付案例：老客户 22:05 要 CVP 成品号，先付款，22:29 交付；写交付标准（门户 Active + Issued 双绿标、官方过审邮件截图、邮箱自动转发、「带 IP」），并说「CVP 成品号 / 代过（先过后付）及 Portal 门户认证」。没有价格，没有质保。链接 portal.anthropic.com 是 Anthropic 官方域名，不是卖家店铺，没有访问。无评论。",
+    "service": "Claude CVP（Defense Access）Pro 成品号交付案例；全线直供 CVP 成品号 / CVP 代过（先过后付）及 Portal 门户认证；价格未写",
+    "seller_post": "原帖：「老客户直接一句：噜噜，来个 cvp 成品号」「扫支付宝先款，22:29 直接把全套现开资料和卡密甩过去」「全线直供 CVP 成品号 / 代过（先过后付）及 Portal 门户认证」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖外链只有 Anthropic 官方域名 portal.anthropic.com 和图片，无卖家店铺链接，未访问。无落地页。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 10 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "交付证明在图片里（3 张），无法交叉核实；案例是卖家自述。"
+    ],
+    "missing": [
+      "无价格、无质保、无店铺链接。",
+      "无评论。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无卖家外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 12,
+    "id": "2135331096292479393",
+    "handle": "mrchenweilai",
+    "url": "https://x.com/mrchenweilai/status/2135331096292479393",
+    "conclusion": "原帖是 GPT/Claude/Gemini 代充广告：「自己的账号直接续费，24小时自动充值，快速到账，无需海外卡」「多种会员套餐可选」，没有价格和质保。落地页 soon.ka8.ai（GET 200）首页是商品列表，读到 Claude 门户认证（韩国）¥103.68、Claude KYC 身份验证（韩国）¥64.80，没读到 Claude 会员代充商品和质保条款。评论里两位第三方称赞，身份未证实。该作者当日还有 3 条同模板广告（2135317013690040427、2135376213933695406、2135546491053941228，352/767/402 浏览），按同文重复只取浏览最高的本条。",
+    "service": "GPT / Claude / Gemini 会员代充（给用户自己的账号续费，24 小时自动充值，无需海外卡）；价格原帖未写，站点 soon.ka8.ai",
+    "seller_post": "原帖：「GPT、Claude、Gemini 热门会员全部搞定」「自己的账号直接续费，24小时自动充值，快速到账，无需海外卡」「多种会员套餐可选」。",
+    "seller_comment": "作者回复 @mylesBaiM「是的省去不少麻烦」；回复 @NeoneBaTha「爱你呦」。未涉及条款。",
+    "landing": {
+      "url": "https://soon.ka8.ai",
+      "price": "首页商品列表：Claude 门户认证（韩国）¥103.68；Claude KYC 身份验证（韩国）¥64.80",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200。首页读到「AI 账号与充值，付款自动发货」及各商品说明；未读到 Claude 会员代充商品与质保条款。"
+    },
+    "third_party": [
+      {
+        "handle": "mylesBaiM",
+        "id": "2135336396110049294",
+        "url": "https://x.com/mylesBaiM/status/2135336396110049294",
+        "quote": "不用倒腾海外卡了",
+        "note": "第三方称赞，身份未证实",
+        "sentiment": "positive"
+      },
+      {
+        "handle": "NeoneBaTha",
+        "id": "2135331830186623119",
+        "url": "https://x.com/NeoneBaTha/status/2135331830186623119",
+        "quote": "说真的续费不用换号这点太贴心了祝你生意越做越顺利",
+        "note": "第三方称赞，身份未证实",
+        "sentiment": "positive"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 3 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "落地页价格是 KYC 商品，不是原帖推的会员代充。"
+    ],
+    "missing": [
+      "原帖无价格、无质保；Claude 会员代充商品未读到。",
+      "已读 4 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 4 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：soon.ka8.ai 首页可读。 未登录、未下单、未联系卖家。",
+    "replies_read": 4
+  },
+  {
+    "n": 13,
+    "id": "2135384170851622995",
+    "handle": "ji8dotai",
+    "url": "https://x.com/ji8dotai/status/2135384170851622995",
+    "conclusion": "原帖写 Claude KYC 59、门户 89，全自动、平均一分钟一个，提醒付款时关闭 VPN，并写「质保5分钟」，没写赔付方式。落地页 ji8.ai（GET 200）商品中心读到「Claude KYC 身份验证（韩国）¥59」「Claude 门户认证（韩国）¥89」，通常约 10 分钟处理，价格与原帖一致；页面没有读到对「5 分钟质保」的展开。无评论。同一套商城模板的 soon.ka8.ai（本日第 12 条的站点）同商品价格是 ¥64.80/¥103.68。",
+    "service": "Claude KYC ¥59、门户 ¥89，全自动，平均一分钟一个；落地页商品为「韩国」规格，约 10 分钟处理",
+    "seller_post": "原帖：「claude kyc 门户全自动 平均一分钟一个」「claude kyc 59」「cluade 门户 89」「质保5分钟」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "https://ji8.ai",
+      "price": "Claude KYC 身份验证（韩国）¥59；Claude 门户认证（韩国）¥89",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200。商品说明：按图文教程提交完整认证链接和联系方式，通常约 10 分钟处理；未读到质保展开。"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「质保5分钟」范围未写，不能当作封号质保。"
+    ],
+    "missing": [
+      "无评论；2 张图片未读取。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：ji8.ai 首页商品列表可读。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 14,
+    "id": "2135334469808820280",
+    "handle": "vc0jt",
+    "url": "https://x.com/vc0jt/status/2135334469808820280",
+    "conclusion": "原帖写「Claude 成品号终于不用等24–48小时了」「Claude Pro：现货秒发」「Max：2小时左右交付」「Ultra：2小时左右交付」，让客户私信。没有价格、质保。同作者本日第 5 条还写「成品号正常 24–48 小时交货」，本条是交付提速的更新。评论只有作者一条「要的速度，滴滴」。",
+    "service": "Claude 成品号极速交付：Pro 现货秒发，Max / Ultra 约 2 小时；价格原帖未写",
+    "seller_post": "原帖：「Claude Pro：现货秒发」「Claude Max：2小时左右交付」「Claude Ultra：2小时左右交付」。",
+    "seller_comment": "作者回复「要的速度，滴滴」。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖外链只有图片，无店铺链接，未访问。无落地页。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 6 条，最近的已推荐帖日期：2026-12-05；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "交付速度宣称无法核实；与本日第 5 条的「24–48 小时」是同作者前后不同的说法。"
+    ],
+    "missing": [
+      "无价格、无质保；1 张图片未读取。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 1 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 1
+  },
+  {
+    "n": 15,
+    "id": "2135314413158912296",
+    "handle": "MingXiang652521",
+    "url": "https://x.com/MingXiang652521/status/2135314413158912296",
+    "conclusion": "原帖是一单日区 Portal 门户验证的成交实录：21:06 咨询，21:30 通知过了，「全程先过后付」「仅配合邮箱收一次验证码（不交密码、不碰主号）」，并写「美区 / 日区 Portal 门户认证（疑难单约 90% 可救）与 CVP（Defense Access）均支持先过后付」。没有价格，没有质保、封号赔付条款。6 张图片未读取。无评论。",
+    "service": "Claude Portal 门户认证代过（日区案例，先过后付；美区 / 日区 Portal 与 CVP「疑难单约 90% 可救」）；价格未写",
+    "seller_post": "原帖：「日区同样稳过」「约 6 分钟光速通关」「全程先过后付」「疑难单约 90% 可救」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖无外链（6 张图片），未访问。无落地页。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 10 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "「约 90% 可救」是卖家自述；成交实录无法交叉核实。"
+    ],
+    "missing": [
+      "无价格、无店铺链接；6 张图片未读取。",
+      "无评论。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 16,
+    "id": "2135325467159011752",
+    "handle": "Insight00009",
+    "url": "https://x.com/Insight00009/status/2135325467159011752",
+    "conclusion": "原帖主体是「长期收 Oai / AWS / claude 官Key / vertex /AZ GPT跑付」，最后一行才是「出claude成品号 openai成品号 gemini成品号」。没有价格、质保、链接。因为含一句出售 Claude 成品号，勉强列入；以 API 资源收购为主，属边缘条目。评论两条：一条问 OAI 官 Key 怎么收，一条是与本帖无关的 AWS 额度言论。",
+    "service": "收 OAI / AWS / Claude 官 Key / Vertex / AZ GPT 跑付；同时「出 claude 成品号、openai 成品号、gemini 成品号」；价格与条款未写",
+    "seller_post": "原帖：「长期收 Oai / AWS / claude 官Key / vertex /AZ GPT跑付」「出claude成品号 openai成品号 gemini成品号」。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖无外链，未访问。无落地页。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "altumensam",
+        "id": "2135372228309172602",
+        "url": "https://x.com/altumensam/status/2135372228309172602",
+        "quote": "oai官key怎么收，小额几十刀的",
+        "note": "询问收 Key 业务，与 Claude 成品号条款无关",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "Claude 成品号只有一句「出」，无价格、无条款；主体是收 Key，不是成品号卖家帖。"
+    ],
+    "missing": [
+      "无价格、无链接、无质保。",
+      "已读 2 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 2 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 2
+  },
+  {
+    "n": 17,
+    "id": "2135300561809395989",
+    "handle": "MingXiang652521",
+    "url": "https://x.com/MingXiang652521/status/2135300561809395989",
+    "conclusion": "原帖写解锁 Claude Mythos 的三步：配合邮箱收一次验证码、在独立隔离环境提交 CVP（Defense Access）审核、后台出现 Active + Issued 双绿标后验收再付款（先过后付，支付宝 / USDT）。不用交密码、不用远程控制、不用交 sk。没有价格，没有质保。评论里一条调侃、一条问折扣，作者没有回复。",
+    "service": "Claude Mythos（5.2 / 5.1）解锁：CVP（Defense Access）审核代提交，先过后付（支付宝 / USDT）；价格未写",
+    "seller_post": "原帖：「不用远程控制、不用交密码、不用交 sk」「后台点亮 Active + Issued 双绿标后，你验收无误再付款（先过后付，支持支付宝 / USDT）」。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖无外链，未访问。无落地页。未核实"
+    },
+    "third_party": [
+      {
+        "handle": "VigorSpark",
+        "id": "2135309651029995901",
+        "url": "https://x.com/VigorSpark/status/2135309651029995901",
+        "quote": "有折扣没",
+        "note": "询价，作者未回复",
+        "sentiment": "neutral"
+      },
+      {
+        "handle": "lulustoryol",
+        "id": "2135380042318483489",
+        "url": "https://x.com/lulustoryol/status/2135380042318483489",
+        "quote": "这词儿听着像魔法卷轴，建议先背下来再信",
+        "note": "调侃式质疑，非买家反馈",
+        "sentiment": "neutral"
+      }
+    ],
+    "cross_check": "该作者在已推荐库共 10 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "无价格、无质保；成功与否的判定（双绿标）只由卖家展示。"
+    ],
+    "missing": [
+      "无价格、无店铺链接。",
+      "已读 2 条回复，仍有 next_token，未继续翻页。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 2 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无外链。 未登录、未下单、未联系卖家。",
+    "replies_read": 2
+  },
+  {
+    "n": 18,
+    "id": "2135457849987813471",
+    "handle": "jjjj2087631",
+    "url": "https://x.com/jjjj2087631/status/2135457849987813471",
+    "conclusion": "原帖是长价目表（见价格行）。售后相关只有两处：CVP KYC 认证「远程 20-30 分钟包过」，以及越南 Pro 用买家自己的越南谷歌邮箱开时「原邮自持不怕找回」。成品号、直充都没有质保或退款条款，也没有落地页，下单只认 Telegram 客服。评论只有 1 条与本帖无关的宗教广告。作者 12-11 已推荐的价目表（2131422207318626438）里单次代过 KYC 是 ¥75，美区免 KYC 裸号/带 IP 是 ¥329/¥369；本条代过 Persona 79、Portal 129，新增越南全系与 CVP 1499。",
+    "service": "每日价目表（12.23）：越南 Claude Pro ¥280/300、Max 5x ¥1199、Ultra ¥2199；美区免 KYC 成品 ¥329/369；新加坡 ¥322；美区/韩区 Ultra ¥2399；Mac mini 托管 ¥3199；Persona 代过 ¥79、Portal ¥129、CVP KYC 认证 ¥1499（远程包过）；另含 ChatGPT 直充",
+    "seller_post": "原帖：「越南 Claude Pro（本地老外纯手搓）：¥280 / ¥300」「Claude CVP KYC 认证（蓝队 Mythos · 1对1 远程 20-30 分钟包过）：¥1499」「全线海外实体卡一卡一独立账单，拒绝虚拟黑卡和多人拼车连坐」；未写成品号质保。",
+    "seller_comment": "作者无回复。",
+    "landing": {
+      "url": "",
+      "price": "",
+      "terms": "原帖只有 Telegram 客服链接，无店铺页，未访问。无落地页。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库共 8 条，最近的已推荐帖日期：2026-12-11；本条为 12-22 新帖，ID 不在已推荐库。",
+    "conflicts": [
+      "「包过」没写失败后的赔付；成品号没有任何质保表述。"
+    ],
+    "missing": [
+      "无落地页；ChatGPT / OpenAI 价格不在本日报范围，未收录。",
+      "评论仅 1 条无关广告。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 1 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：原帖无店铺外链（仅 Telegram）。 未登录、未下单、未联系卖家。",
+    "replies_read": 1
+  },
+  {
+    "n": 19,
+    "id": "2135269452191289679",
+    "handle": "ichardrv",
+    "url": "https://x.com/ichardrv/status/2135269452191289679",
+    "conclusion": "原帖是一句关于 Opus 5.6 的评论加「全网最高质量美区Claude 账号及 kyc 代过源头」和店铺链接，没有价格和质保；帖子引用了 @alexalbert__ 的一条帖子（2135100921264971953，本次接口没有返回）。落地页 shop.agentfixlab.com（站名 AIOPC，GET 200）写：Claude Pro 成品号 ¥468、Max5x ¥1678、Max20x ¥2588；「账号交付后，仅首次登录无法进入账号的情况可申请退款。首次成功登录后，不再支持退款」；Claude KYC 代过服务 ¥188–338，「验证不通过全额退款（提示：仅质保当次验证通过，后续平台风控封号不保）」。所以这家只保首登和验证不过，明确不保后期封号。无评论。",
+    "service": "「全网最高质量美区 Claude 账号及 KYC 代过源头」；落地页 AIOPC：Claude Pro 成品号 ¥468、Max5x ¥1678、Max20x（Ultra）¥2588，KYC 代过 ¥188–338",
+    "seller_post": "原帖：「Claude Opus5.6 确实终结了鹈鹕踩自行车」「全网最高质量美区Claude 账号及 kyc 代过源头」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "https://shop.agentfixlab.com",
+      "price": "Claude Pro 成品号 ¥468；Max5x ¥1678；Max20x（Ultra）¥2588；KYC 代过 ¥188–338",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200。页面：「账号交付后，仅首次登录无法进入账号的情况可申请退款。首次成功登录后，不再支持退款」「验证不通过全额退款！（提示：仅质保当次验证通过，后续平台风控封号不保）」。"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "原帖「最高质量」是自述；页面条款是只保首登、不保封号。"
+    ],
+    "missing": [
+      "原帖无价格，价格来自落地页，非发帖当日快照。",
+      "无评论；被引用帖未返回。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：shop.agentfixlab.com 首页可读（含价格与条款）。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  },
+  {
+    "n": 20,
+    "id": "2135466663470673989",
+    "handle": "suranjanpappu",
+    "url": "https://x.com/suranjanpappu/status/2135466663470673989",
+    "conclusion": "原帖前半是对 Claude 风控的评论（「注册就能拦住90%」「秒弹kyc能拦住99%」「能活过1周算是天选之子」，是评论不是保障），后半是「解决注册到验证kyc到订阅一条龙打包的成品店铺在此」，给 wzyp.cn 店铺链接。没有价格、质保。落地页 wzyp.cn 本次只返回 WAF 验证页，条款未读到。无评论。",
+    "service": "Claude「注册 → KYC → 订阅一条龙打包」成品店铺（wzyp.cn/shop/dagongren）；价格原帖未写",
+    "seller_post": "原帖：「选择大于努力，解决注册到验证kyc到订阅一条龙打包的成品店铺在此」。",
+    "seller_comment": "无评论。",
+    "landing": {
+      "url": "https://wzyp.cn/shop/dagongren",
+      "price": "",
+      "terms": "2026-12-23 01:16 ET 只读 GET 200，只返回 WAF 验证页，商品、价格与条款未读到。未核实"
+    },
+    "third_party": [],
+    "cross_check": "该作者在已推荐库中没有记录，属新卖家。",
+    "conflicts": [
+      "「能活过1周算是天选之子」是对风控的评论，不是质保。"
+    ],
+    "missing": [
+      "店铺页为 WAF 验证页，价格与条款未读到。",
+      "无评论。"
+    ],
+    "coverage": "评论 2026-12-23 01:14–01:15 ET：conversation_id 搜索首页（最多 25 条）已读 0 条（首页未满 25 条），接口仍返回 next_token，未继续翻页；落地页 2026-12-23 01:16–01:18 ET 只读 HTTP GET：wzyp.cn 返回 WAF 验证页。 未登录、未下单、未联系卖家。",
+    "replies_read": 0
+  }
+]
