@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-24T09:38:59-05:00",
   "fetched_at_et": "检索 2026-12-24 09:21–09:28 ET；入选帖全文与指标 2026-12-24 09:30 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
   "verified_at_et": "评论 2026-12-24 09:31 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-24 09:31 ET–09:31 ET 只读 HTTP GET，未做浏览器复查。kyc.mboost.xyz、zhatgpt.com、xuan7891.com（作者主页）商品/规则正文可读；zzaibox.cn、banxian.xyz、ai-melody.shop、aiking88.store、jieganai.com、ikai-freedom.com 仅读到首页/公告壳页（具体商品详情或价格为前端动态加载）；ab5.si、shierai.top、catfk.com/shop/asi、16688.com.cn 商品页为空白或极简前端壳页；t.me/kgcdkai 仅可读频道预览；kgcdk.com 与 ji8.ai 返回 403；wzyp.cn/item/8ts54h 返回 WAF 验证页；QQ/微信/Telegram 私聊与图片/视频内文字未读取；无外链帖仅核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
   "prices_as_of_et": "评论 2026-12-24 09:31 ET–09:31 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-24 09:31 ET–09:31 ET 只读 HTTP GET，未做浏览器复查。kyc.mboost.xyz、zhatgpt.com、xuan7891.com（作者主页）商品/规则正文可读；zzaibox.cn、banxian.xyz、ai-melody.shop、aiking88.store、jieganai.com、ikai-freedom.com 仅读到首页/公告壳页（具体商品详情或价格为前端动态加载）；ab5.si、shierai.top、catfk.com/shop/asi、16688.com.cn 商品页为空白或极简前端壳页；t.me/kgcdkai 仅可读频道预览；kgcdk.com 与 ji8.ai 返回 403；wzyp.cn/item/8ts54h 返回 WAF 验证页；QQ/微信/Telegram 私聊与图片/视频内文字未读取；无外链帖仅核对原帖与评论。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
@@ -20,7 +20,7 @@
   "timezone": "America/New_York (ET, UTC-5)",
   "post_count": 20,
   "sort": "impression_count desc, reply_count desc, like_count desc",
-  "notes": "2026-12-23 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。状态 pending：尚未向用户发送，未追加去重记录。",
+  "notes": "2026-12-23 ET 完整自然日日报。窗口内合格新帖按浏览量取前 20 条，未用其他日期凑数。已于 2026-12-24T09:38:59-05:00 完整交付。",
   "queries": [
     {
       "id": "q1",
