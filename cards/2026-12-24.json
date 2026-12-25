@@ -1,0 +1,48 @@
+{
+ "day": "2026-12-24",
+ "since": "2026-12-18",
+ "n": 12,
+ "min": 135,
+ "med": 258,
+ "max": 468,
+ "headline": "只有 1 家自称封号包赔",
+ "top": [
+  {
+   "price": 135,
+   "from": false,
+   "level": "unstated",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 136,
+   "from": false,
+   "level": "instant_refund",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 144,
+   "from": false,
+   "level": "unstated",
+   "risk": "mid",
+   "conflict": true
+  },
+  {
+   "price": 146,
+   "from": false,
+   "level": "instant_refund",
+   "risk": "high",
+   "conflict": true
+  },
+  {
+   "price": 152,
+   "from": false,
+   "level": "ban_claim",
+   "risk": "high",
+   "conflict": true
+  }
+ ],
+ "line1": "2 家<em>秒封/KYC 失败可退</em>：只管交付当下，用着被封不管。",
+ "line2": "最贵的标到 <em>¥468</em>，是最低价的 3.5 倍；11 家说法前后矛盾。"
+}
