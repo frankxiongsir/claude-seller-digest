@@ -1,0 +1,108 @@
+{
+  "title": "Claude 公开卖家帖每日汇总",
+  "post_date_et": "2026-12-24",
+  "window": {
+    "label": "ET natural day 2026-12-24 00:00–2026-12-25 00:00",
+    "start_et": "2026-12-24 00:00 ET",
+    "end_et": "2026-12-25 00:00 ET",
+    "start_utc": "2026-12-24T05:00:00Z",
+    "end_utc": "2026-12-25T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "type": "daily_digest",
+  "status": "pending",
+  "delivered_at_et": null,
+  "fetched_at_et": "检索 2026-12-25 09:18–09:19 ET；入选帖全文与指标 2026-12-25 09:21 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
+  "verified_at_et": "评论 2026-12-25 09:21–09:22 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-25 09:22–09:23 ET 只读 HTTP GET，未做浏览器复查。zzaibox.cn/item/762、loranai.shop/item/762、www.sistore.top/item/762、kyc.mboost.xyz、zhatgpt.com、banxian.xyz、tiancexai.com、onlyai.pro、ai-melody.shop、007-1.aipi.cc 可读（其中 onlyai.pro、loranai.shop/cat/14、ai-melody.shop、007-1.aipi.cc 为首页/公告壳页，单品实时价需前端加载）；xiaocaoai.vip、nexa-ai.vipagii.com、16688.com.cn/shop/START、banxian.xyz/kyc 为极简前端壳页；linjiai.com/item/597 DNS 无法解析；go.ka8.ai 与 Kgcdk.com 返回 403；api.mboost.xyz 返回 404；t.me 仅可读预览页。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Claude (封号 OR 质保 OR 包赔 OR 退款) -is:retweet -is:reply",
+      "raw_hits": 342,
+      "pages": 15,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-24T05:00:00Z",
+          "2026-12-24T11:00:00Z"
+        ],
+        [
+          "2026-12-24T11:00:00Z",
+          "2026-12-24T17:00:00Z"
+        ],
+        [
+          "2026-12-24T17:00:00Z",
+          "2026-12-24T23:00:00Z"
+        ],
+        [
+          "2026-12-24T23:00:00Z",
+          "2026-12-25T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "Claude (成品号 OR 代充 OR 独享号 OR 现货 OR 开号 OR 出号) -is:retweet -is:reply",
+      "raw_hits": 348,
+      "pages": 15,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-24T05:00:00Z",
+          "2026-12-24T11:00:00Z"
+        ],
+        [
+          "2026-12-24T11:00:00Z",
+          "2026-12-24T17:00:00Z"
+        ],
+        [
+          "2026-12-24T17:00:00Z",
+          "2026-12-24T23:00:00Z"
+        ],
+        [
+          "2026-12-24T23:00:00Z",
+          "2026-12-25T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Claude (KYC OR 门户验证 OR Portal OR CVP OR 过K OR 过k) -is:retweet -is:reply",
+      "raw_hits": 362,
+      "pages": 16,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-24T05:00:00Z",
+          "2026-12-24T11:00:00Z"
+        ],
+        [
+          "2026-12-24T11:00:00Z",
+          "2026-12-24T17:00:00Z"
+        ],
+        [
+          "2026-12-24T17:00:00Z",
+          "2026-12-24T23:00:00Z"
+        ],
+        [
+          "2026-12-24T23:00:00Z",
+          "2026-12-25T05:00:00Z"
+        ]
+      ]
+    }
+  ],
+  "filtering": {
+    "unique_raw_posts": 873,
+    "recommended_db_size_before": 584,
+    "recommended_id_hits": 0,
+    "substantive_dup_excluded": "排除历史同文/近同文重复（@kevinsims3087 存活天数微调帖、@mrchenweilai 模板帖、@jjjj2087631 同价日表）及当日同卖家被降价替代/重复广告（@OnlyCS01 50/65旧价帖、@LORANAI688 50r/60r旧价帖、@MingXiang652521 其余同类门户帖、@mo_hong90381 无价补货帖）",
+    "selected_count": 20,
+    "sort_rule": "impression_count desc, reply_count desc, like_count desc"
+  },
+  "github_sync": {
+    "status": "pending",
+    "repo": "https://github.com/frankxiongsir/claude-seller-digest",
+    "branch": "main"
+  },
+  "notes": "状态 pending：尚未向用户发送，未追加 去重记录。"
+}
