@@ -16,9 +16,18 @@
   "scanned_count": 811,
   "intro": "窗口内 3 组检索合并去重 811 条（已推荐 ID 命中 0 条）。排除泛讨论、教程、羊毛、买家经历、历史同文/近同文及当日同卖家重复广告后，按浏览量→回复数→点赞数降序入选前 20 条，并完成评论区与落地页只读核查。",
   "highlights": [
-    "本批 1 条在落地页写出按剩余天数封号退款（#7 @sub2tok，sub2tok.com），但核查暴露三项原帖未提的关键限定：封号质保需额外付费 +$40/30天、申诉失败按剩余天数退余额须扣 50% 手续费，且平台保留账号凭据、理赔须提交封前 5 小时 Prompt；另 1 条（#2 @kevinsims3087）在评论区口头确认「质保封号 30 天」但承认不在店铺内、需私下交付，无书面细则。",
-    "明确写明退款规则的其余 4 条均为 KYC 认证保障：#4 @ZhaoZhaovfbc（10 分钟内秒封退费，不赔账号价值）、#6 @Defi_SiTu（5 分钟内秒封全额退费，评论区已有第三方自述验证失败及 2 小时封号）、#15 @FateZzoo（10 分钟内被封可退，无外链）、#19 @beicheng14333（美区门户 140 不过/秒封包退，美区 KYC 200 不过或半小时内封号仅退 80）；#16 @maxbk8i 仅写 120「不过不收费」。",
-    "核查发现原帖与落地页直接矛盾：#3 @2267655897H 原帖称「Claude 原号直充、24 小时自动充值」，但落地页 haogpt.vip 实测 Claude Pro 直充（¥135/月）显示「暂未开放/暂不可下单」，仅售手动发货的美区成品号（¥368–¥2555）；#14 @cozyngot 评论区出现第三方连续留言指称诈骗与删评（未核实交易）。"
+    {
+      "title": "本批 1 条在落地页写出按剩余天数封号退款（#7 @sub2tok，sub2tok.com），但核查暴露三项原帖未提的关键限定",
+      "body": "封号质保需额外付费 +$40/30天、申诉失败按剩余天数退余额须扣 50% 手续费，且平台保留账号凭据、理赔须提交封前 5 小时 Prompt；另 1 条（#2 @kevinsims3087）在评论区口头确认「质保封号 30 天」但承认不在店铺内、需私下交付，无书面细则。"
+    },
+    {
+      "title": "明确写明退款规则的其余 4 条均为 KYC 认证保障",
+      "body": "#4 @ZhaoZhaovfbc（10 分钟内秒封退费，不赔账号价值）、#6 @Defi_SiTu（5 分钟内秒封全额退费，评论区已有第三方自述验证失败及 2 小时封号）、#15 @FateZzoo（10 分钟内被封可退，无外链）、#19 @beicheng14333（美区门户 140 不过/秒封包退，美区 KYC 200 不过或半小时内封号仅退 80）；#16 @maxbk8i 仅写 120「不过不收费」。"
+    },
+    {
+      "title": "核查发现原帖与落地页直接矛盾",
+      "body": "#3 @2267655897H 原帖称「Claude 原号直充、24 小时自动充值」，但落地页 haogpt.vip 实测 Claude Pro 直充（¥135/月）显示「暂未开放/暂不可下单」，仅售手动发货的美区成品号（¥368–¥2555）；#14 @cozyngot 评论区出现第三方连续留言指称诈骗与删评（未核实交易）。"
+    }
   ],
   "coverage": "评论 2026-12-26 09:21–09:21 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-26 09:21–09:21 ET 只读 HTTP GET，未做浏览器复查。sub2tok.com、zzaibox.cn/item/762、kyc.mboost.xyz、haogpt.vip、banxian.xyz、ai-melody.shop、maigevip.com、dukouai.top、haiai.vip、angryfish.tech、007-1.aipi.cc 可读（其中 ai-melody.shop、maigevip.com、dukouai.top、haiai.vip、angryfish.tech、banxian.xyz、007-1.aipi.cc 为首页/公告壳页，单品实时价需前端加载）；banxian.xyz/kyc 与 yc5.xyz 为极简前端壳页；wzyp.cn/shop/limaoma 触发阿里云 WAF 验证页；yn.ka8.ai 返回 403 Forbidden。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
   "downloads": [
@@ -39,8 +48,8 @@
       "path": "data/archive/2026-12-25/verification.json"
     }
   ],
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-26T09:34:37-05:00",
   "posts": [
     {
       "n": 1,
@@ -78,18 +87,20 @@
         {
           "source": "原帖",
           "product": "Claude Max 成品号（越南）",
-          "category": "account",
+          "category": "max5",
           "amount": 1499,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种；作者评论确认为 iOS 渠道"
+          "currency": "CNY",
+          "note": "未标币种；作者评论确认为 iOS 渠道",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "Claude Ultra 成品号（越南）",
-          "category": "account",
+          "category": "max20",
           "amount": 2499,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种；作者评论确认为 iOS 渠道"
+          "currency": "CNY",
+          "note": "未标币种；作者评论确认为 iOS 渠道",
+          "currency_assumed": true
         }
       ],
       "warranty_note": "原帖未写质保或退款条款；作者回复称违规使用「那就封号」",
@@ -101,9 +112,32 @@
         "price_check": "无商品页可核对",
         "terms_found": "原帖与评论均未提供公开书面质保/退款条款"
       },
-      "third_party": "抓取 17 条回复（含作者 3 条）：第三方 @justxunchang 质疑价格偏高；@Gunner90forever 自述越南号可报 Max 1200 / Ultra 2100；@PhucHennessy 称 Apple Pay 信用卡月扣；@sangtra50023265 发表负面情绪评论。均无第一人称已成交/售后核实记录。",
-      "conflicts": "原帖未写任何质保、换号或封号退款条款，仅称支持续费；未标币种；私聊交易缺少公开规则约束。",
-      "missing": "缺少币种说明、首登/订阅/封号质保天数、触发 KYC 后的处理规则及退款条件。",
+      "third_party": [
+        {
+          "handle": "justxunchang",
+          "quote": "质疑价格偏高"
+        },
+        {
+          "handle": "Gunner90forever",
+          "quote": "自述越南号可报 Max 1200 / Ultra 2100"
+        },
+        {
+          "handle": "PhucHennessy",
+          "quote": "称 Apple Pay 信用卡月扣"
+        },
+        {
+          "handle": "sangtra50023265",
+          "quote": "发表负面情绪评论"
+        }
+      ],
+      "conflicts": [
+        "原帖未写任何质保、换号或封号退款条款，仅称支持续费",
+        "未标币种",
+        "私聊交易缺少公开规则约束"
+      ],
+      "missing": [
+        "缺少币种说明、首登/订阅/封号质保天数、触发 KYC 后的处理规则及退款条件"
+      ],
       "coverage": "评论抓取 17 条（reply_count=9）；落地页：无外链（私聊交易）",
       "narrative": "私聊售卖越南 iOS 渠道 Claude Max（1499）/Ultra（2499），原帖强调实体卡与支持续费，但未写任何质保或封号退款条款；作者在评论区确认为 iOS 渠道并对违规后果回复「那就封号」。无落地页与公开售后细则，未核实实际成交与续费稳定性。"
     },
@@ -142,7 +176,7 @@
         "first_login_only": false,
         "no_ban": false
       },
-      "warranty_level": "ban_warranty_claim_unverified",
+      "warranty_level": "ban_claim",
       "prices": [],
       "warranty_note": "原帖询盘/试探「质保封号30天Claude」（评论区作者称「确定可以」「不是店铺里的！直接跟我交付」，无公开书面细则与价格）",
       "seller_post": "原帖自述：「质保封号30天Claude会有人需要吗❓❓❓ 其实一直有办法给大家做，但价格确实高一些，但是的确和策哥比还是便宜一些的😇 如果想让我提供的老板，可以评论或者私信我」，附店铺链接 ai-melody.shop。",
@@ -153,9 +187,19 @@
         "price_check": "首页未露出「质保封号30天」商品及价格；评论区第三方指出店铺内写明不质保封号，作者已确认该服务不在店铺内",
         "terms_found": "首页仅见公告（人工客服 10:00 至凌晨、代理招募及退款通过在线客服处理），未见 30 天封号质保条款"
       },
-      "third_party": "抓取 13 条回复（含作者 6 条）：多位用户询价或求私信；@YDeng31202 指出「店铺里写的不质保封号啊」（作者确认属实并称需私下直接交付）；无第一人称已成交/理赔核实反馈。",
-      "conflicts": "原帖虽附 ai-melody.shop 链接，但作者在评论区承认「质保封号 30 天」并非店铺商品（第三方指出店铺内写明不质保封号），需绕开店铺私信直接交付；且未公开价格、理赔方式（换号还是按天退款）及免责条件。",
-      "missing": "缺少公开报价、30 天封号质保的具体赔付方式（全退/按天退/换号）、免责边界及书面承诺。",
+      "third_party": [
+        {
+          "handle": "YDeng31202",
+          "quote": "指出「店铺里写的不质保封号啊」（作者确认属实并称需私下直接交付）"
+        }
+      ],
+      "conflicts": [
+        "原帖虽附 ai-melody.shop 链接，但作者在评论区承认「质保封号 30 天」并非店铺商品（第三方指出店铺内写明不质保封号），需绕开店铺私信直接交付",
+        "且未公开价格、理赔方式（换号还是按天退款）及免责条件"
+      ],
+      "missing": [
+        "缺少公开报价、30 天封号质保的具体赔付方式（全退/按天退/换号）、免责边界及书面承诺"
+      ],
       "coverage": "评论抓取 13 条（reply_count=8）；落地页：200 OK（首页/公告壳页，单品实时价与条款需前端加载）",
       "narrative": "原帖以「质保封号 30 天」吸引私信，但评论区核查显示其附带店铺 ai-melody.shop 并未提供封号质保，作者亲自确认需私下直接交付且未公开价格与退款细则；封号质保条款目前仅停留在卖家口头回复，未见公开书面约定或可核实理赔案例。"
     },
@@ -199,7 +243,7 @@
         {
           "source": "落地页",
           "product": "Claude Pro 成品号（美区，不带 IP / 带 1 个月家宽 IP）",
-          "category": "account",
+          "category": "pro",
           "amount": 368,
           "currency": "CNY",
           "note": "带一个月家宽 IP ¥418；手动发货"
@@ -207,7 +251,7 @@
         {
           "source": "落地页",
           "product": "Claude Max 5× 成品号（美区，不带 IP / 带 IP）",
-          "category": "account",
+          "category": "max5",
           "amount": 1666,
           "currency": "CNY",
           "note": "带 IP ¥1700；手动发货"
@@ -215,7 +259,7 @@
         {
           "source": "落地页",
           "product": "Claude Ultra 20× 成品号（美区，附送开号 IP）",
-          "category": "account",
+          "category": "max20",
           "amount": 2555,
           "currency": "CNY",
           "note": "手动发货"
@@ -223,7 +267,7 @@
         {
           "source": "落地页",
           "product": "Claude Pro 直充（页面标注暂未开放）",
-          "category": "recharge",
+          "category": "pro",
           "amount": 135,
           "currency": "CNY",
           "note": "页面标明「暂未开放」「暂不可下单」"
@@ -238,9 +282,13 @@
         "price_check": "与原帖存在明显矛盾：落地页「Claude 充值报价」栏显示「Claude Pro 暂未开放 ¥135/月 暂不可下单」；当前可拍的仅为「Claude 成品号（美区独立账号·手动发货）」：Pro ¥368（带家宽 IP ¥418）、Max 5× ¥1666（带 IP ¥1700）、Ultra 20× ¥2555（附送开号 IP）。",
         "terms_found": "落地页仅对 ChatGPT Plus/Pro 标明「质保30天订阅」，Claude 成品号栏目未见封号质保或退款条款。"
       },
-      "third_party": "2 条回复中 1 条为表情、1 条为无关 AZGPT 广告，无真实买家反馈。",
-      "conflicts": "原帖宣称「Claude 原号直充」「24小时自动充值」，但落地页 haogpt.vip 实测 Claude 直充「暂未开放/暂不可下单」，实际在售的仅是手动发货的 Claude 美区成品号，且未列封号质保条款。",
-      "missing": "缺少 Claude 成品号的首登/订阅/封号质保及退款规则，以及 Claude 直充何时开放。",
+      "third_party": [],
+      "conflicts": [
+        "原帖宣称「Claude 原号直充」「24小时自动充值」，但落地页 haogpt.vip 实测 Claude 直充「暂未开放/暂不可下单」，实际在售的仅是手动发货的 Claude 美区成品号，且未列封号质保条款"
+      ],
+      "missing": [
+        "缺少 Claude 成品号的首登/订阅/封号质保及退款规则，以及 Claude 直充何时开放"
+      ],
       "coverage": "评论抓取 2 条（reply_count=2）；落地页：200 OK（可读完整首页报价）",
       "narrative": "原帖与落地页存在直接出入：原帖主打「Claude 原号直充、24小时自动充值」，但落地页 haogpt.vip 实测 Claude Pro 直充（¥135/月）状态为「暂未开放/暂不可下单」，仅售手动发货的 Claude 美区成品号（¥368–¥2555），且页面未给 Claude 成品号列出任何封号或退款质保条款。"
     },
@@ -279,7 +327,7 @@
         "first_login_only": false,
         "no_ban": true
       },
-      "warranty_level": "kyc_instant_ban_refund_only",
+      "warranty_level": "instant_refund",
       "prices": [
         {
           "source": "原帖",
@@ -299,9 +347,24 @@
         "price_check": "静态 HTML 未直接露出数字标价，待前端渲染；流程明确为韩国 KCB Phone 通道，激活站 kyc.88888888ai.com。",
         "terms_found": "售后条款明确：① 开通成功后 10 分钟内秒封（以封号邮件时间为准）退费用，不承担赔偿账号价值责任；② 极少数账号 KYC 无法通过退费用；③ 账号未弹 KYC 误下单退款扣 10%；④ 进入「处理中」后不退；⑤ 明确「不提供认证后长期防封，KYC 不改变账号风控策略」。需全程韩国 IP，通过后需保持韩国 IP（步骤 5 写「再保持 1 天」，FAQ 写「至少 2 天」）。"
       },
-      "third_party": "抓取 6 条回复（含作者 2 条）：@hao911519 质疑割韭菜；@jimleelzm168 担忧验证完十几分钟被封；无第一人称已成交/退款核实反馈。",
-      "conflicts": "作者评论简答「包过」，但落地页明确仅保不过退费及 10 分钟内秒封退费（不赔账号价值、不保 10 分钟后封号）；另落地页正文第 5 步写通过后韩国 IP「再保持 1 天」，FAQ 写「至少 2 天」，页面内部存在细微口径差异。",
-      "missing": "静态页面未露出身份认证与门户认证各自实时标价；无第一人称售后核实案例。",
+      "third_party": [
+        {
+          "handle": "hao911519",
+          "quote": "质疑割韭菜"
+        },
+        {
+          "handle": "jimleelzm168",
+          "quote": "担忧验证完十几分钟被封"
+        }
+      ],
+      "conflicts": [
+        "作者评论简答「包过」，但落地页明确仅保不过退费及 10 分钟内秒封退费（不赔账号价值、不保 10 分钟后封号）",
+        "另落地页正文第 5 步写通过后韩国 IP「再保持 1 天」，FAQ 写「至少 2 天」，页面内部存在细微口径差异"
+      ],
+      "missing": [
+        "静态页面未露出身份认证与门户认证各自实时标价",
+        "无第一人称售后核实案例"
+      ],
       "coverage": "评论抓取 6 条（reply_count=4）；落地页：200 OK（可读完整商品说明与售后细则，实时标价需前端加载）",
       "narrative": "原帖与落地页均较坦诚地提示韩国通道存在过验即封风险；落地页售后边界清晰——仅对无法通过或 10 分钟内秒封退还认证费，明确不赔账号价值、不保后期封号，且未弹 KYC 误拍扣 10% 手续费。实时价格需前端加载，未核实实际通过率。"
     },
@@ -350,7 +413,8 @@
           "category": "kyc",
           "amount": 45,
           "currency": "CNY",
-          "note": "未标币种符号；较前日 50 下调"
+          "note": "未标币种符号；较前日 50 下调",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
@@ -358,7 +422,8 @@
           "category": "kyc",
           "amount": 69,
           "currency": "CNY",
-          "note": "未标币种符号；较前日 89 下调"
+          "note": "未标币种符号；较前日 89 下调",
+          "currency_assumed": true
         }
       ],
       "warranty_note": "原帖未写质保或退款条款；落地页仅见首页公告，单品条款未核实",
@@ -370,9 +435,14 @@
         "price_check": "静态 HTML 未直接露出 45/69 实时标价，需前端加载。",
         "terms_found": "banxian.xyz 首页公告称「英国公司运营」「本站不向中国大陆用户开放，已封锁中国大陆 IP 访问商城源站」「价格、库存及售后规则以商品页为准」「退款方式：退回站内余额免手续费」。未见具体 KYC 不过/秒封退款条款。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖以全网最低价（45/69）揽客但只字未提不过/秒封退款规则；落地页首页声明屏蔽中国大陆 IP 且单品条款未在静态页露出。",
-      "missing": "缺少 KYC 失败/秒封退款时间窗口、是否原路退款（首页仅见退回站内余额免手续费）及单品实时价格核实。",
+      "third_party": [],
+      "conflicts": [
+        "原帖以全网最低价（45/69）揽客但只字未提不过/秒封退款规则",
+        "落地页首页声明屏蔽中国大陆 IP 且单品条款未在静态页露出"
+      ],
+      "missing": [
+        "缺少 KYC 失败/秒封退款时间窗口、是否原路退款（首页仅见退回站内余额免手续费）及单品实时价格核实"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（banxian.xyz 为首页公告壳页；banxian.xyz/kyc 为极简前端壳页）",
       "narrative": "相较该账号前日 50/89 报价有实质降价（45/69），但原帖未写任何失败或秒封退款条款，落地页 banxian.xyz 仅可读首页通用公告（含封锁大陆 IP 提示及站内余额退款说明），banxian.xyz/kyc 为前端壳页，单品实时价与售后条款未核实。"
     },
@@ -411,7 +481,7 @@
         "first_login_only": false,
         "no_ban": true
       },
-      "warranty_level": "kyc_instant_ban_refund_only",
+      "warranty_level": "instant_refund",
       "prices": [
         {
           "source": "原帖",
@@ -439,9 +509,24 @@
         "price_check": "页面展示「韩国 · Persona（非门户）Claude KYC 认证服务 · 全自动通道」，预计耗时约 10 分钟。",
         "terms_found": "页面红线明确：「秒封以认证完 5 分钟为界限，超出 5 分钟后不予处理售后」「✓ 退款范围：验证未通过，或认证完成后 5 分钟内秒封（须提供含收件时间的官方封号邮件截图），原路全额退款」「✕ 超时免责：超出 5 分钟后的封号或再次触发验证，不退款、不解封、不重新验证。下单前建议先测 IP 纯净度（ippure.com ≤ 25%）」。"
       },
-      "third_party": "抓取 6 条回复（含作者 2 条）：@StartupBai 自述「验证不成功」（已私信订单号）；@Yongbin8866 自述「坚持了2小时」（按 5 分钟红线属于不予售后范围）。以上为第三方自述，未独立核实交易与退款结果。",
-      "conflicts": "原帖称「无视所有区域，不换常用IP，都能过」，而落地页建议下单前测 IP 纯净度（ippure.com ≤ 25%）且明确 5 分钟后封号或再触发验证一概免责；评论区已有第三方自述「验证不成功」及「坚持了2小时」（均未核实交易）。",
-      "missing": "原帖提及「已售800+」与「包含手续费」在静态落地页中未见对应披露；未核实 @StartupBai 后续是否成功退款。",
+      "third_party": [
+        {
+          "handle": "StartupBai",
+          "quote": "自述「验证不成功」（已私信订单号）"
+        },
+        {
+          "handle": "Yongbin8866",
+          "quote": "自述「坚持了2小时」（按 5 分钟红线属于不予售后范围）"
+        }
+      ],
+      "conflicts": [
+        "原帖称「无视所有区域，不换常用IP，都能过」，而落地页建议下单前测 IP 纯净度（ippure.com ≤ 25%）且明确 5 分钟后封号或再触发验证一概免责",
+        "评论区已有第三方自述「验证不成功」及「坚持了2小时」（均未核实交易）"
+      ],
+      "missing": [
+        "原帖提及「已售800+」与「包含手续费」在静态落地页中未见对应披露",
+        "未核实 @StartupBai 后续是否成功退款"
+      ],
       "coverage": "评论抓取 6 条（reply_count=3）；落地页：200 OK（可读完整条款）",
       "narrative": "原帖与落地页在核心售后红线上高度一致：仅保未通过或认证后 5 分钟内秒封全额退费（需官方封号邮件时间截图），不保 5 分钟后封号。评论区出现第三方自述验证失败及 2 小时后封号案例（未核实交易），提示 5 分钟窗口较短，后续风控风险由买家自担。"
     },
@@ -480,12 +565,12 @@
         "first_login_only": false,
         "no_ban": false
       },
-      "warranty_level": "paid_partial_ban_warranty",
+      "warranty_level": "ban_claim",
       "prices": [
         {
           "source": "落地页",
           "product": "Claude Max 成品号 + 专线（30天）",
-          "category": "account",
+          "category": "max5",
           "amount": 159.98,
           "currency": "USD",
           "note": "Line $14.99 + Account $144.99；预订排队"
@@ -493,7 +578,7 @@
         {
           "source": "落地页",
           "product": "Claude Ultra 成品号 + 专线（30天）",
-          "category": "account",
+          "category": "max20",
           "amount": 349.98,
           "currency": "USD",
           "note": "预订排队"
@@ -501,7 +586,7 @@
         {
           "source": "落地页",
           "product": "自选封号质保（Optional ban warranty）",
-          "category": "warranty_addon",
+          "category": "other",
           "amount": 40,
           "currency": "USD",
           "note": "每 30 天额外收费 $40；申诉失败按剩余天数退余额并扣 50% 手续费"
@@ -516,9 +601,15 @@
         "price_check": "Claude Max + 专线 $159.98/30天（专线 $14.99 + 账号 $144.99，标示剩 4 个名额）；Claude Ultra + 专线 $349.98/30天（剩 1 个名额）；自选封号质保另收 +$40.00/30天。",
         "terms_found": "三大关键限定：① 退款扣 50% 手续费（原文：「if an upstream ban isn't lifted on appeal, we refund your balance by remaining calendar days minus a 50% fee」）；② 账号归平台所有、不交付登录凭据（「We own the account and keep the sign-in credentials」）；③ 理赔须提交封号前 5 小时操作记录与 Prompt 原文（「share your activity and prompt text from the 5 hours before the ban (sensitive parts may be redacted)」）。页面称当前在运行 12 条专线、近 30 天正常使用 0 封号。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖简述「救不回来按剩余时间退钱」，但落地页隐藏了三项重要前提：① 质保非免费，需每 30 天额外付 $40；② 申诉失败并非全额按天退，而是按剩余自然日余额扣除 50% 手续费；③ 并非买断独享登录权，商家保留账号所有权与登录凭据，且理赔要求提供封前 5 小时 Prompt。",
-      "missing": "缺少「正常使用」的界定细则、50% 扣除是否同时涵盖专线费与质保费、以及已验证的理赔实例。",
+      "third_party": [],
+      "conflicts": [
+        "原帖简述「救不回来按剩余时间退钱」，但落地页隐藏了三项重要前提：① 质保非免费，需每 30 天额外付 $40",
+        "② 申诉失败并非全额按天退，而是按剩余自然日余额扣除 50% 手续费",
+        "③ 并非买断独享登录权，商家保留账号所有权与登录凭据，且理赔要求提供封前 5 小时 Prompt"
+      ],
+      "missing": [
+        "缺少「正常使用」的界定细则、50% 扣除是否同时涵盖专线费与质保费、以及已验证的理赔实例"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（可读完整商品、价格与质保条款；附带 X 文章 ID 2136330302997852160 经 API 查询返回 Not Found）",
       "narrative": "本批唯一在落地页公开写出按剩余天数封号退款条款的卖家，但只读核查 sub2tok.com 暴露三项原帖未提的关键限定：封号质保需另付 $40/30天、申诉失败按剩余天数退款须扣 50% 手续费，且平台持有账号凭据、理赔需提交封前 5 小时活动与 Prompt。并非无条件全额按天赔付，须结合隐私与成本综合评估。"
     },
@@ -568,9 +659,14 @@
         "price_check": "静态页未露出 Claude 成品号、KYC、CVP 或 Mac mini 部署价格。",
         "terms_found": "未在静态页读到任何质保或退款条款。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖列出多地区成品号、CVP 及物理机部署，但未给价格与任何质保/退款边界；落地页静态源码仅含声明文字，单品信息未核实。",
-      "missing": "缺少全部商品报价、首登/封号/KYC/CVP 质保规则及买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖列出多地区成品号、CVP 及物理机部署，但未给价格与任何质保/退款边界",
+        "落地页静态源码仅含声明文字，单品信息未核实"
+      ],
+      "missing": [
+        "缺少全部商品报价、首登/封号/KYC/CVP 质保规则及买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（首页静态壳页，含反爬与法律声明，单品价格/条款需前端加载）",
       "narrative": "目录较全（覆盖美/越/韩/老挝区成品号、KYC、CVP 及 Mac mini 部署），但原帖未报任何价格与质保条款，落地页 007-1.aipi.cc 静态抓取无法读取单品价格与售后规则，关键条款均未核实。"
     },
@@ -609,7 +705,7 @@
         "first_login_only": false,
         "no_ban": false
       },
-      "warranty_level": "subscription_30d_claim",
+      "warranty_level": "unstated",
       "prices": [],
       "warranty_note": "原帖写「质保30天」（未区分掉订阅与封号；落地页 yc5.xyz 为前端壳页未核实具体细则）",
       "seller_post": "原帖自述：「先比价，再下单。GPT、Gemini、Claude、Grok都有，质保30天，2分钟内到账：https://yc5.xyz」。",
@@ -620,9 +716,14 @@
         "price_check": "未核实 Claude 套餐价格与库存。",
         "terms_found": "未在静态页读到「质保 30 天」具体覆盖范围（是否仅保掉订阅、是否保 Claude 封号均未核实）。"
       },
-      "third_party": "仅 1 条第三方讨论额度重置，无成交或售后反馈。",
-      "conflicts": "原帖笼统写「质保30天」，未说明适用于 Claude 封号还是仅限订阅掉单；落地页 yc5.xyz 静态不可读具体规则。",
-      "missing": "缺少 Claude 现价、30 天质保是否含封号赔付/退款方式及买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖笼统写「质保30天」，未说明适用于 Claude 封号还是仅限订阅掉单",
+        "落地页 yc5.xyz 静态不可读具体规则"
+      ],
+      "missing": [
+        "缺少 Claude 现价、30 天质保是否含封号赔付/退款方式及买家反馈"
+      ],
       "coverage": "评论抓取 2 条（reply_count=1）；落地页：200 OK（极简前端壳页，标题「悟空商店」，静态 HTML 无商品与条款）",
       "narrative": "原帖仅泛称多平台代充「质保 30 天」，未明示是否包含 Claude 封号赔付，不可误判为封号质保；落地页 yc5.xyz 为纯前端壳页，商品价格与实际质保边界未核实。"
     },
@@ -672,9 +773,13 @@
         "price_check": "403 受限，未核实 Claude 认证价格与在售状态。",
         "terms_found": "403 受限，未核实质保与退款条款。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖仅在多业务清单中提及「Claude认证」且无价格与售后说明，落地页返回 403 无法核实。",
-      "missing": "缺少 Claude 认证类型（身份/门户）、报价、不过/秒封退款规则及落地页核实。",
+      "third_party": [],
+      "conflicts": [
+        "原帖仅在多业务清单中提及「Claude认证」且无价格与售后说明，落地页返回 403 无法核实"
+      ],
+      "missing": [
+        "缺少 Claude 认证类型（身份/门户）、报价、不过/秒封退款规则及落地页核实"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：403 Forbidden（nginx 拦截，无法只读访问）",
       "narrative": "店铺里程碑推广帖，提及提供 Claude 认证但未列任何价格与售后条款；落地页 yn.ka8.ai 返回 403 Forbidden，商品详情与条款均未核实。"
     },
@@ -720,9 +825,13 @@
         "price_check": "无报价与落地页可核对。",
         "terms_found": "无任何质保、退款或流程说明。"
       },
-      "third_party": "仅 1 条第三方回复「dm me」，无成交或售后反馈。",
-      "conflicts": "泛多平台 KYC 广告仅在末尾附带 #Claude 标签，未说明支持 Persona 还是 Portal、国家通道、价格及失败退款规则。",
-      "missing": "缺少 Claude KYC 具体通道、价格、不过/秒封处理规则及可核实交易记录。",
+      "third_party": [],
+      "conflicts": [
+        "泛多平台 KYC 广告仅在末尾附带 #Claude 标签，未说明支持 Persona 还是 Portal、国家通道、价格及失败退款规则"
+      ],
+      "missing": [
+        "缺少 Claude KYC 具体通道、价格、不过/秒封处理规则及可核实交易记录"
+      ],
       "coverage": "评论抓取 1 条（reply_count=1）；落地页：无外链（纯标签引流，需私信）",
       "narrative": "多平台通用 KYC 招揽帖，仅以标签形式提及 #Claude，无报价、无外链、无质保退款说明，且无买家反馈，服务细节完全未核实。"
     },
@@ -772,9 +881,14 @@
         "price_check": "静态页未露出 Claude 充值或 KYC 实时标价。",
         "terms_found": "首页仅见公告（香港公司运营、1 月 25 日前免费开通代理、24 小时客服、QQ 9779640、声明「购买前先看商品详情」），未见具体质保或退款细则。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖以第三方「薅一单」口吻引流但该账号本身为 Claude 号商（历史已收录）；原帖未列真实价格与质保，落地页静态无法核实实际标价。",
-      "missing": "缺少 Claude 充值与 KYC 实时价格、不过/秒封或封号质保规则及买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖以第三方「薅一单」口吻引流但该账号本身为 Claude 号商（历史已收录）",
+        "原帖未列真实价格与质保，落地页静态无法核实实际标价"
+      ],
+      "missing": [
+        "缺少 Claude 充值与 KYC 实时价格、不过/秒封或封号质保规则及买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（首页公告壳页，单品实时价与条款需前端加载）",
       "narrative": "以「开错价」噱头推广 maigevip.com 的 Claude 充值与 KYC，未披露具体数字价格和售后规则；落地页仅可读首页通用公告与代理招募，单品价格及退款条款未核实。"
     },
@@ -824,9 +938,13 @@
         "price_check": "静态页仅显示「正在加载商品列表」，未核实 Claude KYC/成品号/直充标价。",
         "terms_found": "首页公告仅写「具体内容、有效期、发货方式和使用规则，请以下单时的商品说明为准」「没激活都可以退款！！！」，香港公司运营，附 TG @dukouai_dk。未见已激活或验证后封号的退款条款。"
       },
-      "third_party": "5 条回复全为无关垃圾广告，无真实买家或代理反馈。",
-      "conflicts": "原帖称「售后这边兜底」，但落地页静态公告仅承诺「没激活都可以退款」，未见已使用/已核销后的封号或失败退款标准。",
-      "missing": "缺少零售价与代理价、KYC 失败/秒封退款时间窗口及成品号质保规则。",
+      "third_party": [],
+      "conflicts": [
+        "原帖称「售后这边兜底」，但落地页静态公告仅承诺「没激活都可以退款」，未见已使用/已核销后的封号或失败退款标准"
+      ],
+      "missing": [
+        "缺少零售价与代理价、KYC 失败/秒封退款时间窗口及成品号质保规则"
+      ],
       "coverage": "评论抓取 5 条（reply_count=5）；落地页：200 OK（首页公告壳页，商品列表需前端加载）",
       "narrative": "以招代理为主的 Claude KYC/成品号/直充推广帖，原帖「售后兜底」缺少书面细则；落地页 dukouai.top 仅见「没激活可退款」的通用公告，商品目录需前端加载，激活或认证后的实际质保条款未核实。"
     },
@@ -872,9 +990,18 @@
         "price_check": "无商品页或公开价格可核对。",
         "terms_found": "无任何质保、退款或售后条款。"
       },
-      "third_party": "抓取 8 条回复（含作者 2 条）：第三方 @Tipstri84292539 连续发出 3 条指控（『Scam be aware』『Fuck your are scammer』『Why you delete comments every time scammer fuck you』），作者未回应。以上属第三方单方面自述，未独立核实交易真实性。",
-      "conflicts": "原帖无价无条款且全部引流至私信，评论区存在多条第三方诈骗控诉且作者未公开澄清。",
-      "missing": "缺少报价、账号来源、质保退款规则以及第三方指控的交易凭证核实。",
+      "third_party": [
+        {
+          "handle": "Tipstri84292539",
+          "quote": "连续发出 3 条指控（『Scam be aware』『Fuck your are scammer』『Why you delete comments every time scammer fuck you』），作者未回应"
+        }
+      ],
+      "conflicts": [
+        "原帖无价无条款且全部引流至私信，评论区存在多条第三方诈骗控诉且作者未公开澄清"
+      ],
+      "missing": [
+        "缺少报价、账号来源、质保退款规则以及第三方指控的交易凭证核实"
+      ],
       "coverage": "评论抓取 8 条（reply_count=6）；落地页：无外链（纯私信交易）",
       "narrative": "纯英文私信兜售已过 KYC 的 Claude Pro/Max/Ultra 成品号，无外链、无价格、无质保说明；评论区出现第三方连续留言指称诈骗及删评（第三方自述未核实交易），作者未回应，风险信息缺口较大。"
     },
@@ -909,23 +1036,25 @@
         "first_login_only": false,
         "no_ban": true
       },
-      "warranty_level": "kyc_instant_ban_refund_only",
+      "warranty_level": "instant_refund",
       "prices": [
         {
           "source": "原帖",
           "product": "Claude 美区 KYC",
           "category": "kyc",
           "amount": 80,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种符号；原帖称不过或 10min 内被封均可退款"
+          "currency": "CNY",
+          "note": "未标币种符号；原帖称不过或 10min 内被封均可退款",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "Claude 韩区 KYC",
           "category": "kyc",
           "amount": 60,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种符号；原帖称不过或 10min 内被封均可退款"
+          "currency": "CNY",
+          "note": "未标币种符号；原帖称不过或 10min 内被封均可退款",
+          "currency_assumed": true
         }
       ],
       "warranty_note": "原帖写明：KYC 不通过或 10 分钟内被封均可退款（不保 10 分钟后封号；无外链核实）",
@@ -937,9 +1066,14 @@
         "price_check": "无链接可核对。",
         "terms_found": "仅有原帖一句「不过，10min内被封均可退款」，未说明是否区分身份验证与门户验证、是否赔账号价值及退款渠道。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖提及「网站kyc恢复」但未在帖内贴出网址；未写币种、未区分 Persona 与 Portal，且退款保障仅限 10 分钟内秒封，不保后期封号。",
-      "missing": "缺少网站链接、币种、Portal 门户是否同价、退款是否含手续费及任何买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖提及「网站kyc恢复」但未在帖内贴出网址",
+        "未写币种、未区分 Persona 与 Portal，且退款保障仅限 10 分钟内秒封，不保后期封号"
+      ],
+      "missing": [
+        "缺少网站链接、币种、Portal 门户是否同价、退款是否含手续费及任何买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：原帖未附网址（无法核实落地页条款与实时价）",
       "narrative": "较该账号 12 月初报价（80/138）调整为美区 80 / 韩区 60，并明确不过或 10 分钟内秒封可退（属 KYC 秒封退费而非后期封号质保）；但原帖未附网站链接且无评论反馈，落地页条款与服务稳定性均未核实。"
     },
@@ -978,23 +1112,25 @@
         "first_login_only": false,
         "no_ban": false
       },
-      "warranty_level": "kyc_pass_only",
+      "warranty_level": "instant_refund",
       "prices": [
         {
           "source": "原帖",
           "product": "Claude 普号",
-          "category": "account",
+          "category": "other",
           "amount": 108,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种；未说明是否含订阅或已过 KYC"
+          "currency": "CNY",
+          "note": "未标币种；未说明是否含订阅或已过 KYC",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "Claude 验证协助",
           "category": "kyc",
           "amount": 120,
-          "currency": "UNSPECIFIED",
-          "note": "未标币种；原帖写「不过不收费」"
+          "currency": "CNY",
+          "note": "未标币种；原帖写「不过不收费」",
+          "currency_assumed": true
         }
       ],
       "warranty_note": "原帖写明：120 验证协助「不过不收费」（未写过验后秒封或后期封号退款）；108 Claude 普号未写质保",
@@ -1006,9 +1142,14 @@
         "price_check": "WAF 拦截，未核实 108/120 实时标价与商品规格。",
         "terms_found": "WAF 拦截，未核实普号与验证协助的详细售后规则。"
       },
-      "third_party": "除作者自评外无第三方评论。",
-      "conflicts": "「120 不过不收费」仅明确覆盖验证未通过，未说明过验后秒封或后期封号是否退款；「108 的 Claude 普号」未说明是否含 Pro 订阅、是否过 KYC 及有无首登质保。",
-      "missing": "因落地页触发 WAF，未能核实商品规格、币种、秒封/封号售后规则及库存。",
+      "third_party": [],
+      "conflicts": [
+        "「120 不过不收费」仅明确覆盖验证未通过，未说明过验后秒封或后期封号是否退款",
+        "「108 的 Claude 普号」未说明是否含 Pro 订阅、是否过 KYC 及有无首登质保"
+      ],
+      "missing": [
+        "因落地页触发 WAF，未能核实商品规格、币种、秒封/封号售后规则及库存"
+      ],
       "coverage": "评论抓取 1 条（reply_count=1）；落地页：200 OK 但触发阿里云 WAF 验证页（CF_APP_WAF / waf-nc-h5-mask），无法只读获取商品详情",
       "narrative": "原帖报价明确（普号 108、验证协助 120「不过不收费」），但「不过不收费」不等于保秒封或保后期封号，普号也未写质保；作者评论附上的店铺链接 wzyp.cn/shop/limaoma 触发阿里云 WAF 无法只读查看，实时条款未核实。"
     },
@@ -1048,7 +1189,7 @@
         {
           "source": "原帖",
           "product": "Claude Ultra（包上台子 + 8GB 住宅 IP）",
-          "category": "account",
+          "category": "max20",
           "amount": 290,
           "currency": "USD",
           "note": "原帖明确写「290刀」（美元），不可误标为人民币；未写质保"
@@ -1063,9 +1204,13 @@
         "price_check": "无商品页可核对。",
         "terms_found": "原帖仅对前文 Gemini Pro / GitHub 写明「包首登/质保首登」，Claude Ultra 项未写任何质保或退款条款。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "Claude Ultra 报价单位为美元（290 刀），且明确「包上台子」，但未写是否保首登、保 KYC、保订阅或封号退款，且全部通过微信线下成交，缺乏公开条款。",
-      "missing": "缺少 Claude Ultra 的质保范围、账号归属、续费规则及公开交易反馈。",
+      "third_party": [],
+      "conflicts": [
+        "Claude Ultra 报价单位为美元（290 刀），且明确「包上台子」，但未写是否保首登、保 KYC、保订阅或封号退款，且全部通过微信线下成交，缺乏公开条款"
+      ],
+      "missing": [
+        "缺少 Claude Ultra 的质保范围、账号归属、续费规则及公开交易反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：无外链（微信私聊交易）",
       "narrative": "原帖明确标注 Claude Ultra 报价为 290 美元（含上台子与 8GB 住宅 IP），但未对 Claude Ultra 项给出任何质保或退款承诺（首登质保仅针对前文 Gemini/GitHub 项），且仅留微信号无落地页与评论，售后条款完全未核实。"
     },
@@ -1115,9 +1260,13 @@
         "price_check": "静态页显示「没找到相关商品」及「加微信下单 / 详询主理人」，未核实 Claude 成品号与 KYC 标价。",
         "terms_found": "首页仅见「无需账号密码」「可开发票」及「客户怎么说」展示栏，未见 Claude 成品号或 KYC 的质保与退款细则。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖与落地页均未公开 Claude 成品号及 KYC 的具体报价与质保条款，实际引导加微信咨询。",
-      "missing": "缺少全部 Claude 商品价格、过验/秒封/封号质保规则及独立第三方买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖与落地页均未公开 Claude 成品号及 KYC 的具体报价与质保条款，实际引导加微信咨询"
+      ],
+      "missing": [
+        "缺少全部 Claude 商品价格、过验/秒封/封号质保规则及独立第三方买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（首页壳页，商品列表需前端加载且主打加微信下单）",
       "narrative": "综合 AI 代充业务介绍帖，涵盖 Claude 成品号与 KYC 验证但未公开价格和售后规则；落地页 haiai.vip 静态无法读取商品目录且引导加微信下单，价格与质保条款均未核实。"
     },
@@ -1152,55 +1301,61 @@
         "first_login_only": false,
         "no_ban": true
       },
-      "warranty_level": "kyc_partial_or_instant_ban_refund",
+      "warranty_level": "instant_refund",
       "prices": [
         {
           "source": "原帖",
           "product": "Claude Pro 成品号（美区免K / 美区过K / 德国免K）",
-          "category": "account",
+          "category": "pro",
           "amount": 300,
-          "currency": "UNSPECIFIED",
-          "note": "美区免K 300、美区过K 360、德国免K 320；未标币种"
+          "currency": "CNY",
+          "note": "美区免K 300、美区过K 360、德国免K 320；未标币种",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "Claude Max 成品号（美区免K / 美区过K / 德国免K）",
-          "category": "account",
+          "category": "max5",
           "amount": 1200,
-          "currency": "UNSPECIFIED",
-          "note": "美区免K 1250、美区过K 1250（圣诞特价 1200）、德国免K 1200；未标币种"
+          "currency": "CNY",
+          "note": "美区免K 1250、美区过K 1250（圣诞特价 1200）、德国免K 1200；未标币种",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "Claude Ultra 成品号（越南免K / 美区免K / 美区过K）",
-          "category": "account",
+          "category": "max20",
           "amount": 2100,
-          "currency": "UNSPECIFIED",
-          "note": "越南免K 2100、美区免K 2350、美区过K 2400；未标币种"
+          "currency": "CNY",
+          "note": "越南免K 2100、美区免K 2350、美区过K 2400；未标币种",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "美区身份验证 KYC",
           "category": "kyc",
           "amount": 200,
-          "currency": "UNSPECIFIED",
-          "note": "不通过或半小时内封号退 80（仅退 40%，非全额）"
+          "currency": "CNY",
+          "note": "不通过或半小时内封号退 80（仅退 40%，非全额）",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "美区门户验证 Portal",
           "category": "kyc",
           "amount": 140,
-          "currency": "UNSPECIFIED",
-          "note": "不过包退，秒封包退（未写秒封分钟数）"
+          "currency": "CNY",
+          "note": "不过包退，秒封包退（未写秒封分钟数）",
+          "currency_assumed": true
         },
         {
           "source": "原帖",
           "product": "美区 CVP 代过",
           "category": "kyc",
           "amount": 1200,
-          "currency": "UNSPECIFIED",
-          "note": "写明「含CVP权益质保」，未说明是否含封号质保"
+          "currency": "CNY",
+          "note": "写明「含CVP权益质保」，未说明是否含封号质保",
+          "currency_assumed": true
         }
       ],
       "warranty_note": "原帖明确细分：美区门户 140 不过包退/秒封包退；美区 KYC 200 不过或半小时内封号仅退 80（非全额）；CVP 1200 含 CVP 权益质保；成品号未写封号质保",
@@ -1212,9 +1367,15 @@
         "price_check": "无落地页可交叉核对。",
         "terms_found": "原帖对不同品类写明了差异化退款标准，但成品号部分完全未写质保，门户「秒封」未写具体分钟数，CVP 权益质保未写天数与是否保封号。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "需注意关键细节：美区 KYC 收费 200，但不过或半小时内封号仅退 80（买家仍承担 120 成本）；门户 140 虽写「秒封包退」但未界定秒封时长；成品号全部未写首登或封号质保。",
-      "missing": "缺少币种说明、落地页链接、门户秒封时间定义、成品号质保细则及买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "需注意关键细节：美区 KYC 收费 200，但不过或半小时内封号仅退 80（买家仍承担 120 成本）",
+        "门户 140 虽写「秒封包退」但未界定秒封时长",
+        "成品号全部未写首登或封号质保"
+      ],
+      "missing": [
+        "缺少币种说明、落地页链接、门户秒封时间定义、成品号质保细则及买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：无外链（未附商品页链接）",
       "narrative": "相较该账号 12 月 7 日旧价表有全面更新，且清晰区分了不同认证服务的退款比例——美区门户 140 不过/秒封包退，而美区 KYC 200 不过或半小时内封号仅退 80（非全额），成品号未写任何封号质保。因无外链与评论，条款仅来自卖家自述，未核实实际履约。"
     },
@@ -1273,9 +1434,13 @@
         "price_check": "静态页未直接露出 KYC 50 块起实时标价及通道类型。",
         "terms_found": "首页公告仅见通用发货与售后指引（在线客服时间 11:00–凌晨 1:00、订单页有售后按钮、提醒「避免因违规操作造成账号异常」），未见 KYC 失败或秒封退款规则。"
       },
-      "third_party": "评论数为 0，无第三方反馈。",
-      "conflicts": "原帖文案与 #4 @ZhaoZhaovfbc 高度相似（同为「50 块起」低价引流），但未披露是韩国通道还是其他通道，也未像 #4 那样提示过验后可能秒封风险或写出退款条款。",
-      "missing": "缺少 KYC 通道地区、不过/秒封退款规则、单品实时价格及买家反馈。",
+      "third_party": [],
+      "conflicts": [
+        "原帖文案与 #4 @ZhaoZhaovfbc 高度相似（同为「50 块起」低价引流），但未披露是韩国通道还是其他通道，也未像 #4 那样提示过验后可能秒封风险或写出退款条款"
+      ],
+      "missing": [
+        "缺少 KYC 通道地区、不过/秒封退款规则、单品实时价格及买家反馈"
+      ],
       "coverage": "评论抓取 0 条（reply_count=0）；落地页：200 OK（首页公告壳页，标题「鱼牌AI军火库」，单品价格与条款需前端加载）",
       "narrative": "以「昨天卖了 10 多单」「50 块起」推销 Claude KYC，但原帖未写通道类型、风险提示及任何不过/秒封退款条款；落地页 angryfish.tech 仅可读首页通用公告，单品实时价与售后条款未核实。"
     }
