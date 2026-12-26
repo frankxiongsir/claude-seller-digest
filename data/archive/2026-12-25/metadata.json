@@ -1,0 +1,108 @@
+{
+  "title": "Claude 公开卖家帖每日汇总",
+  "post_date_et": "2026-12-25",
+  "window": {
+    "label": "ET natural day 2026-12-25 00:00–2026-12-26 00:00",
+    "start_et": "2026-12-25 00:00 ET",
+    "end_et": "2026-12-26 00:00 ET",
+    "start_utc": "2026-12-25T05:00:00Z",
+    "end_utc": "2026-12-26T05:00:00Z",
+    "timezone": "America/New_York (ET, UTC-5)"
+  },
+  "type": "daily_digest",
+  "status": "pending",
+  "delivered_at_et": null,
+  "fetched_at_et": "检索 2026-12-26 09:16–09:18 ET；入选帖全文与指标 2026-12-26 09:20 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
+  "verified_at_et": "评论 2026-12-26 09:21–09:21 ET（每帖 conversation_id 搜索首页最多 25 条）；落地页 2026-12-26 09:21–09:21 ET 只读 HTTP GET，未做浏览器复查。sub2tok.com、zzaibox.cn/item/762、kyc.mboost.xyz、haogpt.vip、banxian.xyz、ai-melody.shop、maigevip.com、dukouai.top、haiai.vip、angryfish.tech、007-1.aipi.cc 可读（其中 ai-melody.shop、maigevip.com、dukouai.top、haiai.vip、angryfish.tech、banxian.xyz、007-1.aipi.cc 为首页/公告壳页，单品实时价需前端加载）；banxian.xyz/kyc 与 yc5.xyz 为极简前端壳页；wzyp.cn/shop/limaoma 触发阿里云 WAF 验证页；yn.ka8.ai 返回 403 Forbidden。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Claude (封号 OR 质保 OR 包赔 OR 退款) -is:retweet -is:reply",
+      "raw_hits": 329,
+      "pages": 15,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-25T05:00:00Z",
+          "2026-12-25T11:00:00Z"
+        ],
+        [
+          "2026-12-25T11:00:00Z",
+          "2026-12-25T17:00:00Z"
+        ],
+        [
+          "2026-12-25T17:00:00Z",
+          "2026-12-25T23:00:00Z"
+        ],
+        [
+          "2026-12-25T23:00:00Z",
+          "2026-12-26T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "Claude (成品号 OR 代充 OR 独享号 OR 现货 OR 开号 OR 出号) -is:retweet -is:reply",
+      "raw_hits": 333,
+      "pages": 15,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-25T05:00:00Z",
+          "2026-12-25T11:00:00Z"
+        ],
+        [
+          "2026-12-25T11:00:00Z",
+          "2026-12-25T17:00:00Z"
+        ],
+        [
+          "2026-12-25T17:00:00Z",
+          "2026-12-25T23:00:00Z"
+        ],
+        [
+          "2026-12-25T23:00:00Z",
+          "2026-12-26T05:00:00Z"
+        ]
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "Claude (KYC OR 门户验证 OR Portal OR CVP OR 过K OR 过k) -is:retweet -is:reply",
+      "raw_hits": 329,
+      "pages": 15,
+      "truncated_slices": 3,
+      "slices": [
+        [
+          "2026-12-25T05:00:00Z",
+          "2026-12-25T11:00:00Z"
+        ],
+        [
+          "2026-12-25T11:00:00Z",
+          "2026-12-25T17:00:00Z"
+        ],
+        [
+          "2026-12-25T17:00:00Z",
+          "2026-12-25T23:00:00Z"
+        ],
+        [
+          "2026-12-25T23:00:00Z",
+          "2026-12-26T05:00:00Z"
+        ]
+      ]
+    }
+  ],
+  "filtering": {
+    "unique_raw_posts": 811,
+    "recommended_db_size_before": 604,
+    "recommended_id_hits": 0,
+    "substantive_dup_excluded": "排除历史同文/近同文重复（@mrchenweilai 模板帖、@Hypewangyolo 同链无新条款 Pro 帖、@vc0jt 通用代充模板帖、@TedRef46750 通用代充模板帖、@MingXiang652521 重复 Portal/成品号帖）、非 Claude 卖家或非服务帖（@LocationCk 客户纠纷吐槽帖、@haoniuo 仅售 GPT/Grok/接码不含 Claude 账号或 KYC、@xcstar666 运营随笔、@BrynleeFlo0ydg 行业感想）及当日同卖家其余重复广告。",
+    "selected_count": 20,
+    "sort_rule": "impression_count desc, reply_count desc, like_count desc"
+  },
+  "github_sync": {
+    "status": "pending",
+    "repo": "https://github.com/frankxiongsir/claude-seller-digest",
+    "branch": "main"
+  },
+  "notes": "状态 pending：尚未向用户发送，未追加 recommended.json。"
+}
