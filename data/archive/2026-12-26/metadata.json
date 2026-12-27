@@ -10,8 +10,8 @@
     "timezone": "America/New_York (ET, UTC-5)"
   },
   "type": "daily_digest",
-  "status": "pending",
-  "delivered_at_et": null,
+  "status": "delivered",
+  "delivered_at_et": "2026-12-27T09:25:12-05:00",
   "fetched_at_et": "检索 2026-12-27 09:14–09:16 ET；入选帖全文与指标 2026-12-27 09:18 ET（get_posts_by_ids 读数，不以随后复查覆盖）",
   "verified_at_et": "评论 2026-12-27 09:18–09:18 ET（每帖 conversation_id 搜索首页最多 25 条；reply_count 为 0 的条目未额外检索）；落地页 2026-12-27 09:19–09:19 ET 只读 HTTP GET，未做浏览器复查。loranai.shop、onlyai.pro、zzaibox.com、ai-melody.shop、aiking88.store、dukouai.top 首页/公告与通用售后条款可读（单品实时价与独立商品说明需前端脚本加载）；007-1.aipi.cc、liuliushop.aipi.cc 为前端壳页（含对 AI 助手的声明文字，仅作资料未执行）；jiangtaiai.bond、ffa8.org（跳转 shop.ffa8.org）、16688.store/shop/S744042（跳转 www.16688.com.cn/shop/S744042）、vb.shop.kaopuai.io 为极简前端壳页，静态 HTML 仅见标题；si5.pro 返回 403 Forbidden；t.me/aisj666 与 t.me/fala_ai_daichong_bot 为 Telegram 联系入口，未发起私聊或交互。未登录、未注册、未下单、未联系卖家。落地页条款为本次访问所见，不代表发帖当日页面。",
   "queries": [
@@ -93,7 +93,6 @@
   ],
   "filtering": {
     "unique_raw_posts": 993,
-    "recommended_db_size_before": 624,
     "recommended_id_hits": 0,
     "substantive_dup_excluded": "排除历史同文/近同文重复（@MingXiang652521 重复 Portal/CVP 宣传帖、@mrchenweilai 模板帖、@vc0jt 通用代充模板帖、@dukou_dk 重复招代理帖、@Ai3yl 重复代充模板帖）、非 Claude 卖家或非服务帖（@zaydmiami 仅在标签带 #Claude 实际未售 Claude、@aoteman1can 比价聚合页、@tutuMochi/@linxuKieran/@xuxiaoxiao666/@xding777 等行业讨论/羊毛/U卡/教程帖）及当日同卖家其余重复广告（@kevinsims3087 次高帖、@dagefacai 较早版本置顶帖）。",
     "selected_count": 20,
